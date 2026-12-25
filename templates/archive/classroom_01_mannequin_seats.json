@@ -1,0 +1,392 @@
+{
+  "template": "classroom_01_mannequin.png",
+  "image_size": {
+    "width": 1672,
+    "height": 941
+  },
+  "method": "auto_color_segmentation",
+  "conventions": {
+    "units": "piksel, orijinal şablon çözünürlüğü",
+    "left_right": "görüntüye bakan kişiye göre (left_eye = görüntünün solundaki göz)",
+    "tilt_deg": "kafa ekseninin dikeyle açısı; pozitif = tepe görüntüde sağa yatık",
+    "head_bbox": "[x, y, genişlik, yükseklik], kafa elipsini çevreleyen kutu",
+    "landmarks": "yüzsüz kafada tahmini hedef noktalar (face_proportions ile hesaplandı)"
+  },
+  "face_proportions": {
+    "eye_v": 0.5,
+    "eye_u": 0.21,
+    "nose_v": 0.68,
+    "mouth_v": 0.78,
+    "chin_v": 1.0
+  },
+  "seats": [
+    {
+      "seat_id": "seat_01",
+      "row": "front",
+      "row_index": 0,
+      "head_center": [
+        411.7,
+        516.4
+      ],
+      "head_width": 94.2,
+      "head_height": 122.8,
+      "tilt_deg": 6.46,
+      "head_bbox": [
+        364.3,
+        455.1,
+        94.6,
+        122.5
+      ],
+      "eye_level_y": 516.4,
+      "chin_y": 577.4,
+      "landmarks": {
+        "head_top": [
+          418.6,
+          455.4
+        ],
+        "left_eye": [
+          392.0,
+          514.2
+        ],
+        "right_eye": [
+          431.3,
+          518.6
+        ],
+        "nose": [
+          409.2,
+          538.3
+        ],
+        "mouth": [
+          407.8,
+          550.6
+        ],
+        "chin": [
+          404.7,
+          577.4
+        ]
+      }
+    },
+    {
+      "seat_id": "seat_02",
+      "row": "front",
+      "row_index": 0,
+      "head_center": [
+        793.0,
+        517.9
+      ],
+      "head_width": 88.1,
+      "head_height": 113.5,
+      "tilt_deg": -1.27,
+      "head_bbox": [
+        748.9,
+        461.1,
+        88.1,
+        113.5
+      ],
+      "eye_level_y": 517.9,
+      "chin_y": 574.6,
+      "landmarks": {
+        "head_top": [
+          791.7,
+          461.1
+        ],
+        "left_eye": [
+          774.5,
+          518.3
+        ],
+        "right_eye": [
+          811.5,
+          517.4
+        ],
+        "nose": [
+          793.5,
+          538.3
+        ],
+        "mouth": [
+          793.7,
+          549.6
+        ],
+        "chin": [
+          794.3,
+          574.6
+        ]
+      }
+    },
+    {
+      "seat_id": "seat_03",
+      "row": "front",
+      "row_index": 0,
+      "head_center": [
+        1262.6,
+        519.7
+      ],
+      "head_width": 90.9,
+      "head_height": 119.4,
+      "tilt_deg": -3.71,
+      "head_bbox": [
+        1217.1,
+        460.0,
+        91.0,
+        119.3
+      ],
+      "eye_level_y": 519.7,
+      "chin_y": 579.3,
+      "landmarks": {
+        "head_top": [
+          1258.7,
+          460.1
+        ],
+        "left_eye": [
+          1243.6,
+          520.9
+        ],
+        "right_eye": [
+          1281.7,
+          518.5
+        ],
+        "nose": [
+          1264.0,
+          541.2
+        ],
+        "mouth": [
+          1264.8,
+          553.1
+        ],
+        "chin": [
+          1266.5,
+          579.3
+        ]
+      }
+    },
+    {
+      "seat_id": "seat_04",
+      "row": "middle",
+      "row_index": 1,
+      "head_center": [
+        544.2,
+        390.2
+      ],
+      "head_width": 70.7,
+      "head_height": 88.8,
+      "tilt_deg": -1.09,
+      "head_bbox": [
+        508.8,
+        345.8,
+        70.7,
+        88.8
+      ],
+      "eye_level_y": 390.2,
+      "chin_y": 434.6,
+      "landmarks": {
+        "head_top": [
+          543.3,
+          345.8
+        ],
+        "left_eye": [
+          529.3,
+          390.5
+        ],
+        "right_eye": [
+          559.0,
+          389.9
+        ],
+        "nose": [
+          544.5,
+          406.2
+        ],
+        "mouth": [
+          544.7,
+          415.1
+        ],
+        "chin": [
+          545.0,
+          434.6
+        ]
+      }
+    },
+    {
+      "seat_id": "seat_05",
+      "row": "middle",
+      "row_index": 1,
+      "head_center": [
+        856.8,
+        401.8
+      ],
+      "head_width": 70.7,
+      "head_height": 90.0,
+      "tilt_deg": 1.45,
+      "head_bbox": [
+        821.5,
+        356.8,
+        70.8,
+        90.0
+      ],
+      "eye_level_y": 401.8,
+      "chin_y": 446.7,
+      "landmarks": {
+        "head_top": [
+          858.0,
+          356.8
+        ],
+        "left_eye": [
+          842.0,
+          401.4
+        ],
+        "right_eye": [
+          871.7,
+          402.1
+        ],
+        "nose": [
+          856.4,
+          418.0
+        ],
+        "mouth": [
+          856.2,
+          426.9
+        ],
+        "chin": [
+          855.7,
+          446.7
+        ]
+      }
+    },
+    {
+      "seat_id": "seat_06",
+      "row": "middle",
+      "row_index": 1,
+      "head_center": [
+        1158.1,
+        402.5
+      ],
+      "head_width": 71.1,
+      "head_height": 87.2,
+      "tilt_deg": 0.72,
+      "head_bbox": [
+        1122.6,
+        358.9,
+        71.1,
+        87.2
+      ],
+      "eye_level_y": 402.5,
+      "chin_y": 446.2,
+      "landmarks": {
+        "head_top": [
+          1158.7,
+          358.9
+        ],
+        "left_eye": [
+          1143.2,
+          402.4
+        ],
+        "right_eye": [
+          1173.1,
+          402.7
+        ],
+        "nose": [
+          1157.9,
+          418.2
+        ],
+        "mouth": [
+          1157.8,
+          427.0
+        ],
+        "chin": [
+          1157.6,
+          446.2
+        ]
+      }
+    },
+    {
+      "seat_id": "seat_07",
+      "row": "back",
+      "row_index": 2,
+      "head_center": [
+        645.5,
+        311.0
+      ],
+      "head_width": 55.6,
+      "head_height": 70.1,
+      "tilt_deg": 2.08,
+      "head_bbox": [
+        617.6,
+        276.0,
+        55.7,
+        70.1
+      ],
+      "eye_level_y": 311.0,
+      "chin_y": 346.1,
+      "landmarks": {
+        "head_top": [
+          646.7,
+          276.0
+        ],
+        "left_eye": [
+          633.8,
+          310.6
+        ],
+        "right_eye": [
+          657.1,
+          311.5
+        ],
+        "nose": [
+          645.0,
+          323.6
+        ],
+        "mouth": [
+          644.8,
+          330.6
+        ],
+        "chin": [
+          644.2,
+          346.1
+        ]
+      }
+    },
+    {
+      "seat_id": "seat_08",
+      "row": "back",
+      "row_index": 2,
+      "head_center": [
+        981.1,
+        323.2
+      ],
+      "head_width": 54.0,
+      "head_height": 70.1,
+      "tilt_deg": 0.99,
+      "head_bbox": [
+        954.1,
+        288.2,
+        54.0,
+        70.1
+      ],
+      "eye_level_y": 323.2,
+      "chin_y": 358.3,
+      "landmarks": {
+        "head_top": [
+          981.7,
+          288.2
+        ],
+        "left_eye": [
+          969.8,
+          323.0
+        ],
+        "right_eye": [
+          992.4,
+          323.4
+        ],
+        "nose": [
+          980.9,
+          335.8
+        ],
+        "mouth": [
+          980.7,
+          342.8
+        ],
+        "chin": [
+          980.5,
+          358.3
+        ]
+      }
+    }
+  ]
+}

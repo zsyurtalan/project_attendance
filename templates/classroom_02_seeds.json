@@ -1,0 +1,15 @@
+{
+  "template": "classroom_02.png",
+  "note": "Bir defalık şablon tanımı: her öğrencinin boş yüz bölgesinin yaklaşık merkezi (piksel). Yüz sınırları define_face_targets.py tarafından otomatik bulunur; koltuk numaraları konuma göre verilir.",
+  "rows": [3, 3, 2],
+  "face_seeds": [
+    [248, 478],
+    [761, 498],
+    [1376, 508],
+    [443, 315],
+    [863, 332],
+    [1284, 313],
+    [577, 175],
+    [1028, 203]
+  ]
+}

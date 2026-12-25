@@ -1,0 +1,13 @@
+# Sanal ortam ve Python önbelleği
+.venv/
+__pycache__/
+*.pyc
+
+# Ham veri setleri, ara çıktılar ve büyük dosyalar
+data/
+models/
+outputs/
+
+# İsteğe bağlı: yerel araç/editör ayarları
+.claude/
+.vscode/

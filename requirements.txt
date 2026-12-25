@@ -1,0 +1,13 @@
+# Otomatik yoklama projesi — Python 3.14 ile test edildi.
+# Kurulum: pip install -r requirements.txt
+#
+# OpenCV'nin yalnızca contrib sürümü kurulmalı: opencv-python ile aynı
+# ortamda çakışır. LBPH (Faz 6) için de contrib sürümü gerekir.
+
+numpy==2.5.4
+opencv-contrib-python==5.0.0.93
+mediapipe==1.2.2
+matplotlib==3.11.2
+pandas==3.1.1
+onnxruntime==1.32.0      # SCRFD ve ArcFace modelleri (face_models.py)
+scipy==1.18.1            # WIDER FACE resmî değerlendirme .mat dosyaları
