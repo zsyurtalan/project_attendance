@@ -1,0 +1,70 @@
+{
+  "template": "templates/classroom_01.png",
+  "seed": 73,
+  "people": [
+    {
+      "seat_id": "seat_01",
+      "identity": "Kirk Douglas",
+      "test_image": "data/raw/MTF_face_recognition/test/Kirk Douglas/Kirk Douglas_0.jpg"
+    },
+    {
+      "seat_id": "seat_02",
+      "identity": "Emma Watson",
+      "test_image": "data/raw/MTF_face_recognition/test/Emma Watson/Emma Watson_13.jpg"
+    },
+    {
+      "seat_id": "seat_03",
+      "identity": "Fan Bingbing",
+      "test_image": "data/raw/MTF_face_recognition/test/Fan Bingbing/Fan Bingbing_0.jpg"
+    },
+    {
+      "seat_id": "seat_04",
+      "identity": "Choi Soo Jong",
+      "test_image": "data/raw/MTF_face_recognition/test/Choi Soo Jong/Choi Soo Jong_0.jpg"
+    },
+    {
+      "seat_id": "seat_05",
+      "identity": "Chun Ho Jin",
+      "test_image": "data/raw/MTF_face_recognition/test/Chun Ho Jin/Chun Ho Jin_1.jpg"
+    },
+    {
+      "seat_id": "seat_06",
+      "identity": "Kim Yoon-jin",
+      "test_image": "data/raw/MTF_face_recognition/test/Kim Yoon-jin/Kim Yoon-jin_1.jpg"
+    },
+    {
+      "seat_id": "seat_07",
+      "identity": "Jet Li",
+      "test_image": "data/raw/MTF_face_recognition/test/Jet Li/Jet Li_0.jpg"
+    },
+    {
+      "seat_id": "seat_08",
+      "identity": "Kim Yoo-jung",
+      "test_image": "data/raw/MTF_face_recognition/test/Kim Yoo-jung/Kim Yoo-jung_1.jpg"
+    }
+  ],
+  "empty_seats": [],
+  "keep_source_hair": false,
+  "seat_fits": {
+    "seat_01": "full_ellipse",
+    "seat_03": "full_ellipse",
+    "seat_07": "full_ellipse",
+    "seat_08": "full_ellipse"
+  },
+  "seat_scales": {
+    "seat_01": 1.03,
+    "seat_03": 1.03,
+    "seat_07": 1.03,
+    "seat_08": 1.03
+  },
+  "excluded_identities": [
+    "Anupam Kher",
+    "Charlize Theron",
+    "Chris Tucker",
+    "Daniel Gillies",
+    "Dustin Hoffman",
+    "Queen Latifah",
+    "Taapsee Pannu",
+    "Zhang Ziyi"
+  ]
+}

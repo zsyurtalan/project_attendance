@@ -1,0 +1,100 @@
+{
+  "image": "outputs/mtf_composite/class_001_back_v3.png",
+  "template": "templates/classroom_01.png",
+  "image_size": {
+    "width": 1672,
+    "height": 941
+  },
+  "face_bbox_format": "xywh",
+  "people": [
+    {
+      "seat_id": "seat_01",
+      "identity": "Chris Tucker",
+      "test_image": "data/raw/MTF_face_recognition/test/Chris Tucker/Chris Tucker_1.jpg",
+      "face_bbox": [
+        206,
+        428,
+        107,
+        130
+      ]
+    },
+    {
+      "seat_id": "seat_02",
+      "identity": "Zhang Ziyi",
+      "test_image": "data/raw/MTF_face_recognition/test/Zhang Ziyi/Zhang Ziyi_1.jpg",
+      "face_bbox": [
+        739,
+        459,
+        101,
+        126
+      ]
+    },
+    {
+      "seat_id": "seat_03",
+      "identity": "Taapsee Pannu",
+      "test_image": "data/raw/MTF_face_recognition/test/Taapsee Pannu/Taapsee Pannu_2.jpg",
+      "face_bbox": [
+        1380,
+        449,
+        99,
+        136
+      ]
+    },
+    {
+      "seat_id": "seat_04",
+      "identity": "Daniel Gillies",
+      "test_image": "data/raw/MTF_face_recognition/test/Daniel Gillies/Daniel Gillies_1.jpg",
+      "face_bbox": [
+        425,
+        287,
+        81,
+        90
+      ]
+    },
+    {
+      "seat_id": "seat_05",
+      "identity": "Anupam Kher",
+      "test_image": "data/raw/MTF_face_recognition/test/Anupam Kher/Anupam Kher_0.jpg",
+      "face_bbox": [
+        825,
+        285,
+        83,
+        94
+      ]
+    },
+    {
+      "seat_id": "seat_06",
+      "identity": "Charlize Theron",
+      "test_image": "data/raw/MTF_face_recognition/test/Charlize Theron/Charlize Theron_1.jpg",
+      "face_bbox": [
+        1249,
+        290,
+        78,
+        102
+      ]
+    },
+    {
+      "seat_id": "seat_07",
+      "identity": "Dustin Hoffman",
+      "test_image": "data/raw/MTF_face_recognition/test/Dustin Hoffman/Dustin Hoffman_1.jpg",
+      "face_bbox": [
+        576,
+        176,
+        66,
+        74
+      ]
+    },
+    {
+      "seat_id": "seat_08",
+      "identity": "Queen Latifah",
+      "test_image": "data/raw/MTF_face_recognition/test/Queen Latifah/Queen Latifah_4.jpg",
+      "face_bbox": [
+        1042,
+        184,
+        59,
+        74
+      ]
+    }
+  ],
+  "empty_seats": []
+}
