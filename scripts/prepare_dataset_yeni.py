@@ -129,7 +129,7 @@ def main():
     parser.add_argument("--num-unknown", type=int, default=2, help="Kayıt dışı (Unknown) ayrılacak kişi sayısı")
     args = parser.parse_args()
 
-    dataset_dir = ROOT / "data" / "raw" / args.dataset_name
+    dataset_dir = ROOT / "data" / args.dataset_name
     splits_dir = ROOT / "data" / "splits" / args.dataset_name
     splits_dir.mkdir(parents=True, exist_ok=True)
 
