@@ -1,0 +1,52 @@
+{
+  "template": "templates/classroom_01.png",
+  "seed": 42,
+  "people": [
+    {
+      "seat_id": "seat_01",
+      "identity": "Chris Tucker",
+      "test_image": "data/raw/MTF_face_recognition/test/Chris Tucker/Chris Tucker_1.jpg"
+    },
+    {
+      "seat_id": "seat_02",
+      "identity": "Zhang Ziyi",
+      "test_image": "data/raw/MTF_face_recognition/test/Zhang Ziyi/Zhang Ziyi_1.jpg"
+    },
+    {
+      "seat_id": "seat_03",
+      "identity": "Taapsee Pannu",
+      "test_image": "data/raw/MTF_face_recognition/test/Taapsee Pannu/Taapsee Pannu_2.jpg"
+    },
+    {
+      "seat_id": "seat_04",
+      "identity": "Daniel Gillies",
+      "test_image": "data/raw/MTF_face_recognition/test/Daniel Gillies/Daniel Gillies_1.jpg"
+    },
+    {
+      "seat_id": "seat_05",
+      "identity": "Anupam Kher",
+      "test_image": "data/raw/MTF_face_recognition/test/Anupam Kher/Anupam Kher_0.jpg"
+    },
+    {
+      "seat_id": "seat_06",
+      "identity": "Charlize Theron",
+      "test_image": "data/raw/MTF_face_recognition/test/Charlize Theron/Charlize Theron_1.jpg"
+    },
+    {
+      "seat_id": "seat_07",
+      "identity": "Dustin Hoffman",
+      "test_image": "data/raw/MTF_face_recognition/test/Dustin Hoffman/Dustin Hoffman_1.jpg"
+    },
+    {
+      "seat_id": "seat_08",
+      "identity": "Queen Latifah",
+      "test_image": "data/raw/MTF_face_recognition/test/Queen Latifah/Queen Latifah_4.jpg"
+    }
+  ],
+  "empty_seats": [],
+  "keep_source_hair": false,
+  "seat_fits": {
+    "seat_06": "full_ellipse",
+    "seat_07": "full_ellipse"
+  }
+}
