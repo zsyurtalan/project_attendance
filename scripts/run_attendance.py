@@ -40,7 +40,9 @@ import matplotlib.pyplot as plt
 import numpy as np
 
 import face_models as fm
-from build_reference_db import DB_DIR, DEBUG_DIR
+from build_reference_db import DATASET_DIR, DB_DIR, DEBUG_DIR, ROOT
+from prepare_mtf_composite_sources import DATASET as MTF_DATASET_DIR
+from prepare_mtf_composite_sources import sha256
 
 IOU_THRESHOLD = 0.4   # tespit ile gerçek yüz bu oranda örtüşürse aynı yüz sayılır
 TOP_K = 3             # kontrol görselinde gösterilen en benzer öğrenci sayısı
@@ -75,13 +77,49 @@ def load_db(name):
     return data, info
 
 
-def check_leakage(annotation, db_paths):
-    """Görüntüde kullanılan bir fotoğraf referansta da varsa testi durdurur."""
-    used = {Path(p["source_image"]).name for p in annotation["people"]}
-    leaked = sorted(used & {Path(p).name for p in db_paths})
-    if leaked:
-        raise SystemExit(f"Veri sızıntısı: şu fotoğraflar hem görüntüde hem referans veri tabanında: {leaked}\n"
-                         "build_reference_db.py'yi bu görüntünün anotasyonuyla yeniden çalıştırın.")
+def annotation_dataset_dir(annotation, annotation_path):
+    if not any("identity_id" in person for person in annotation["people"]):
+        return DATASET_DIR
+
+    relative_dataset = MTF_DATASET_DIR.relative_to(ROOT)
+    for parent in annotation_path.resolve().parents:
+        candidate = parent / relative_dataset
+        if (candidate / "train").is_dir() and (candidate / "test").is_dir():
+            return candidate
+    return MTF_DATASET_DIR
+
+
+def dataset_photo_path(path, dataset_dir):
+    """Kompozit ve galeri yollarını aynı veri seti kökü altında çözer."""
+    relative = PurePosixPath(str(path).replace("\\", "/"))
+    parts = relative.parts
+    if len(parts) >= 3 and parts[-3].casefold() in {"train", "val", "test", "gallery", "probe"}:
+        return dataset_dir.joinpath(*parts[-3:])
+    return dataset_dir / Path(relative.as_posix())
+
+
+def check_leakage(annotation, db_paths, dataset_dir=DATASET_DIR):
+    """Aynı fotoğraf içeriği hem kompozitte hem referansta varsa testi durdurur."""
+    def photo_hashes(paths):
+        hashes = {}
+        resolved_paths = {dataset_photo_path(path, dataset_dir) for path in paths}
+        for path in sorted(resolved_paths):
+            try:
+                hashes[sha256(path)] = path
+            except OSError as error:
+                raise SystemExit(
+                    f"Veri sızıntısı kontrolü için fotoğraf okunamadı: {path}\n"
+                    "--dataset-dir ile veri setinin kök klasörünü belirtin."
+                ) from error
+        return hashes
+
+    used = photo_hashes(person["source_image"] for person in annotation["people"])
+    reference = photo_hashes(db_paths)
+    shared = used.keys() & reference.keys()
+    if shared:
+        pairs = sorted(f"{used[digest]} ↔ {reference[digest]}" for digest in shared)
+        raise SystemExit("Veri sızıntısı: kompozit ve referansta birebir aynı fotoğraf içeriği (SHA-256):\n"
+                         + "\n".join(pairs))
 
 
 def mtf_reference_ids(db):
@@ -404,12 +442,14 @@ def main():
     parser.add_argument("--threshold", type=float, help="Elle eşik (varsayılan: tune_threshold.py sonucu)")
     parser.add_argument("--det-size", type=int, default=640, help="SCRFD girdi boyutu")
     parser.add_argument("--det-threshold", type=float, default=0.5, help="SCRFD yüz skoru eşiği")
+    parser.add_argument("--dataset-dir", type=Path, help="Kaynak fotoğrafların bulunduğu veri seti kökü")
     args = parser.parse_args()
 
     image = cv2.imread(str(args.image))
     annotation = json.loads(args.annotation.read_text(encoding="utf-8"))
     db, db_info = load_db(args.db)
-    check_leakage(annotation, db["image_paths"])
+    dataset_dir = args.dataset_dir or annotation_dataset_dir(annotation, args.annotation)
+    check_leakage(annotation, db["image_paths"], dataset_dir)
     threshold = args.threshold if args.threshold is not None else db_info.get("threshold", {}).get("value")
     if threshold is None:
         raise SystemExit("Eşik yok: önce tune_threshold.py çalıştırın ya da --threshold verin.")

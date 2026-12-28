@@ -1,0 +1,6 @@
+﻿image,gt_faces,detections,matched_detections,missed_faces,correct_identity,wrong_identity,unknown,false_detections,end_to_end_accuracy,correct_per_detection
+composite_008_near_15p_template_05.png,15,15,15,0,15,0,0,0,1.0,1.0
+composite_009_near_15p_template_05.png,15,15,15,0,15,0,0,0,1.0,1.0
+composite_010_near_15p_template_06.png,15,15,15,0,15,0,0,0,1.0,1.0
+composite_011_near_15p_template_06.png,15,15,15,0,15,0,0,0,1.0,1.0
+composite_012_near_15p_template_06.png,15,15,15,0,15,0,0,0,1.0,1.0

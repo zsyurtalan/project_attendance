@@ -1,0 +1,76 @@
+﻿image,seat_id,true_identity,predicted_identity,cosine_similarity,result,detection_id,scrfd_score,iou,gallery_reference
+composite_008_near_15p_template_05.png,seat_01,Robert De Niro,Robert De Niro,0.5538728833198547,correct,3,0.9120389819145203,0.9360286450384646,train/Robert De Niro/Robert De Niro_0.jpg
+composite_008_near_15p_template_05.png,seat_02,Ruby Dee,Ruby Dee,0.5170387029647827,correct,1,0.923703670501709,0.955072310703338,train/Ruby Dee/Ruby Dee_1.jpg
+composite_008_near_15p_template_05.png,seat_03,Hugh Dancy,Hugh Dancy,0.5761896371841431,correct,2,0.9207028746604919,0.8971593000179203,train/Hugh Dancy/Hugh Dancy_3.jpg
+composite_008_near_15p_template_05.png,seat_04,Kim Soo Hyun,Kim Soo Hyun,0.6089915037155151,correct,4,0.9019686579704285,0.9518025694179626,train/Kim Soo Hyun/Kim Soo Hyun_38.jpg
+composite_008_near_15p_template_05.png,seat_05,Jennifer Hudson,Jennifer Hudson,0.3575320839881897,correct,5,0.8937300443649292,0.9586618582015061,train/Jennifer Hudson/Jennifer Hudson_16.jpg
+composite_008_near_15p_template_05.png,seat_06,Shaquille O_Neal,Shaquille O_Neal,0.5829298496246338,correct,7,0.8924958109855652,0.9519216965884384,train/Shaquille O_Neal/Shaquille O_Neal_0.jpg
+composite_008_near_15p_template_05.png,seat_07,Natalie Portman,Natalie Portman,0.521882176399231,correct,8,0.8808861970901489,0.9363364365305589,train/Natalie Portman/Natalie Portman_32.jpg
+composite_008_near_15p_template_05.png,seat_08,Jon Voight,Jon Voight,0.4820525646209717,correct,10,0.8577799201011658,0.930439383334064,train/Jon Voight/Jon Voight_1.jpg
+composite_008_near_15p_template_05.png,seat_09,Scarlett Johansson,Scarlett Johansson,0.5254969596862793,correct,11,0.8535441160202026,0.8707017811914539,train/Scarlett Johansson/Scarlett Johansson_13.jpg
+composite_008_near_15p_template_05.png,seat_10,Oprah Winfrey,Oprah Winfrey,0.6015589237213135,correct,9,0.861046552658081,0.9342741724007781,train/Oprah Winfrey/Oprah Winfrey_32.jpg
+composite_008_near_15p_template_05.png,seat_11,Paul Wesley,Paul Wesley,0.5247173309326172,correct,15,0.8170557618141174,0.7982927407239822,train/Paul Wesley/Paul Wesley_7.jpg
+composite_008_near_15p_template_05.png,seat_12,Rajkummar Rao,Rajkummar Rao,0.5596843957901001,correct,13,0.8304319381713867,0.8896251951882357,train/Rajkummar Rao/Rajkummar Rao_1.jpg
+composite_008_near_15p_template_05.png,seat_13,Anne Hathaway,Anne Hathaway,0.5962537527084351,correct,12,0.8462727069854736,0.8509422975921637,train/Anne Hathaway/Anne Hathaway_31.jpg
+composite_008_near_15p_template_05.png,seat_14,Joseph Morgan,Joseph Morgan,0.4941869378089905,correct,14,0.8189576864242554,0.8610002295003651,train/Joseph Morgan/Joseph Morgan_1.jpg
+composite_008_near_15p_template_05.png,seat_15,Steven R. McQueen,Steven R. McQueen,0.47814762592315674,correct,6,0.8928982019424438,0.9302242371548147,train/Steven R. McQueen/Steven R. McQueen_0.jpg
+composite_009_near_15p_template_05.png,seat_01,Tom Selleck,Tom Selleck,0.6765401363372803,correct,5,0.9017730951309204,0.9307145028574234,train/Tom Selleck/Tom Selleck_1.jpg
+composite_009_near_15p_template_05.png,seat_02,Kareena Kapoor,Kareena Kapoor,0.6471390724182129,correct,2,0.9069951772689819,0.9563153809869946,train/Kareena Kapoor/Kareena Kapoor_28.jpg
+composite_009_near_15p_template_05.png,seat_03,Steve Martin,Steve Martin,0.47273194789886475,correct,1,0.9227668642997742,0.8908528546164582,train/Steve Martin/Steve Martin_5.jpg
+composite_009_near_15p_template_05.png,seat_04,Jensen Ackles,Jensen Ackles,0.5969762802124023,correct,4,0.9043545722961426,0.9636737277556016,train/Jensen Ackles/Jensen Ackles_16.jpg
+composite_009_near_15p_template_05.png,seat_05,Vidya Balan,Vidya Balan,0.5494124889373779,correct,3,0.9069004058837891,0.9662295938346972,train/Vidya Balan/Vidya Balan_0.jpg
+composite_009_near_15p_template_05.png,seat_06,Jeong Bo Seok,Jeong Bo Seok,0.6861541271209717,correct,7,0.8789407014846802,0.9524594053315456,train/Jeong Bo Seok/Jeong Bo Seok_1.jpg
+composite_009_near_15p_template_05.png,seat_07,Octavia Spencer,Octavia Spencer,0.7294067740440369,correct,6,0.8827754259109497,0.9432240823678656,train/Octavia Spencer/Octavia Spencer_20.jpg
+composite_009_near_15p_template_05.png,seat_08,Michael Fassbender,Michael Fassbender,0.5275688171386719,correct,11,0.8569658994674683,0.9067346430410517,train/Michael Fassbender/Michael Fassbender_5.jpg
+composite_009_near_15p_template_05.png,seat_09,Liu Wen,Liu Wen,0.405109703540802,correct,8,0.8691057562828064,0.8902573948628485,train/Liu Wen/Liu Wen_7.jpg
+composite_009_near_15p_template_05.png,seat_10,Shraddha Kapoor,Shraddha Kapoor,0.4543520212173462,correct,10,0.8604609370231628,0.9271292443773138,train/Shraddha Kapoor/Shraddha Kapoor_4.jpg
+composite_009_near_15p_template_05.png,seat_11,Kim Woo Bin,Kim Woo Bin,0.4918140172958374,correct,15,0.7760074734687805,0.8430572300629975,train/Kim Woo Bin/Kim Woo Bin_39.jpg
+composite_009_near_15p_template_05.png,seat_12,Ryan Reynolds,Ryan Reynolds,0.42511311173439026,correct,12,0.8520848751068115,0.8506200193871576,train/Ryan Reynolds/Ryan Reynolds_2.jpg
+composite_009_near_15p_template_05.png,seat_13,Priyanka Chopra Jonas,Priyanka Chopra Jonas,0.5428749322891235,correct,13,0.8431926369667053,0.9034775364609617,train/Priyanka Chopra Jonas/Priyanka Chopra Jonas_5.jpg
+composite_009_near_15p_template_05.png,seat_14,Jamie Foxx,Jamie Foxx,0.7231190204620361,correct,14,0.8204764127731323,0.8479235404638975,train/Jamie Foxx/Jamie Foxx_3.jpg
+composite_009_near_15p_template_05.png,seat_15,Tyler Hoechlin,Tyler Hoechlin,0.5450912117958069,correct,9,0.8666463494300842,0.9009284980739791,train/Tyler Hoechlin/Tyler Hoechlin_12.jpg
+composite_010_near_15p_template_06.png,seat_01,Han Ji-min,Han Ji-min,0.4583524167537689,correct,6,0.896859884262085,0.9842204693725284,train/Han Ji-min/Han Ji-min_10.jpg
+composite_010_near_15p_template_06.png,seat_02,Chris Evans,Chris Evans,0.41517797112464905,correct,1,0.923087477684021,0.8964434407824343,train/Chris Evans/Chris Evans_6.jpg
+composite_010_near_15p_template_06.png,seat_03,Jennifer Lawrence,Jennifer Lawrence,0.45000046491622925,correct,4,0.9030444622039795,0.8291864094909189,train/Jennifer Lawrence/Jennifer Lawrence_35.jpg
+composite_010_near_15p_template_06.png,seat_04,Angela Bassett,Angela Bassett,0.6644986867904663,correct,9,0.8834618330001831,0.9377963514039274,train/Angela Bassett/Angela Bassett_2.jpg
+composite_010_near_15p_template_06.png,seat_05,Hrithik Roshan,Hrithik Roshan,0.5815867185592651,correct,5,0.9023059010505676,0.921505031268843,train/Hrithik Roshan/Hrithik Roshan_9.jpg
+composite_010_near_15p_template_06.png,seat_06,Gong Li,Gong Li,0.551770806312561,correct,2,0.9121600985527039,0.91189967861827,train/Gong Li/Gong Li_5.jpg
+composite_010_near_15p_template_06.png,seat_07,Ileana D_Cruz,Ileana D_Cruz,0.4258735775947571,correct,3,0.9072171449661255,0.9015998004658246,train/Ileana D_Cruz/Ileana D_Cruz_6.jpg
+composite_010_near_15p_template_06.png,seat_08,William Shatner,William Shatner,0.5527069568634033,correct,7,0.89052414894104,0.9444628387180153,train/William Shatner/William Shatner_15.jpg
+composite_010_near_15p_template_06.png,seat_09,Tamannaah Bhatia,Tamannaah Bhatia,0.5821129083633423,correct,8,0.8863760232925415,0.9233418721084475,train/Tamannaah Bhatia/Tamannaah Bhatia_17.jpg
+composite_010_near_15p_template_06.png,seat_10,Logan Lerman,Logan Lerman,0.6051578521728516,correct,13,0.865159273147583,0.9103635373039117,train/Logan Lerman/Logan Lerman_4.jpg
+composite_010_near_15p_template_06.png,seat_11,Alfre Woodard,Alfre Woodard,0.5928325653076172,correct,11,0.8677300214767456,0.90412095920474,train/Alfre Woodard/Alfre Woodard_3.jpg
+composite_010_near_15p_template_06.png,seat_12,Regina Hall,Regina Hall,0.606706440448761,correct,14,0.8503690958023071,0.8817344680586079,train/Regina Hall/Regina Hall_4.jpg
+composite_010_near_15p_template_06.png,seat_13,Ben Kingsley,Ben Kingsley,0.5736140012741089,correct,12,0.8672674894332886,0.9425406800397238,train/Ben Kingsley/Ben Kingsley_0.jpg
+composite_010_near_15p_template_06.png,seat_14,Nargis Fakhri,Nargis Fakhri,0.5592013597488403,correct,10,0.878166675567627,0.9368475352881495,train/Nargis Fakhri/Nargis Fakhri_0.jpg
+composite_010_near_15p_template_06.png,seat_15,Cha Eun Woo,Cha Eun Woo,0.6059145927429199,correct,15,0.8493781089782715,0.8414716521941633,train/Cha Eun Woo/Cha Eun Woo_6.jpg
+composite_011_near_15p_template_06.png,seat_01,Esha Gupta,Esha Gupta,0.5320389866828918,correct,4,0.9024564027786255,0.9847283623827126,train/Esha Gupta/Esha Gupta_0.jpg
+composite_011_near_15p_template_06.png,seat_02,Anthony Hopkins,Anthony Hopkins,0.4355807304382324,correct,1,0.9321929216384888,0.8955455266169162,train/Anthony Hopkins/Anthony Hopkins_5.jpg
+composite_011_near_15p_template_06.png,seat_03,Seo Ye-ji,Seo Ye-ji,0.42965051531791687,correct,3,0.9063107967376709,0.8644181593479449,train/Seo Ye-ji/Seo Ye-ji_3.jpg
+composite_011_near_15p_template_06.png,seat_04,Bhanurekha Ganesan,Bhanurekha Ganesan,0.5236208438873291,correct,9,0.8897863626480103,0.9704270956527759,train/Bhanurekha Ganesan/Bhanurekha Ganesan_5.jpg
+composite_011_near_15p_template_06.png,seat_05,Cha In Pyo,Cha In Pyo,0.5044102668762207,correct,8,0.8933734893798828,0.9262847664884984,train/Cha In Pyo/Cha In Pyo_10.jpg
+composite_011_near_15p_template_06.png,seat_06,Emily Blunt,Emily Blunt,0.3973544239997864,correct,2,0.9229134917259216,0.9033036994090405,train/Emily Blunt/Emily Blunt_13.jpg
+composite_011_near_15p_template_06.png,seat_07,Lee Sung-kyung,Lee Sung-kyung,0.36837297677993774,correct,6,0.8996388912200928,0.9091166037334384,train/Lee Sung-kyung/Lee Sung-kyung_2.jpg
+composite_011_near_15p_template_06.png,seat_08,Kit Harington,Kit Harington,0.5922079086303711,correct,10,0.8797537684440613,0.9576678249469849,train/Kit Harington/Kit Harington_7.jpg
+composite_011_near_15p_template_06.png,seat_09,Jun Ji-hyun,Jun Ji-hyun,0.38500678539276123,correct,5,0.9000744819641113,0.9260108747618698,train/Jun Ji-hyun/Jun Ji-hyun_1.jpg
+composite_011_near_15p_template_06.png,seat_10,Michael Douglas,Michael Douglas,0.515464723110199,correct,13,0.8638341426849365,0.9335743033527971,train/Michael Douglas/Michael Douglas_0.jpg
+composite_011_near_15p_template_06.png,seat_11,Gabrielle Union,Gabrielle Union,0.450588196516037,correct,11,0.8670487403869629,0.9486500940298509,train/Gabrielle Union/Gabrielle Union_8.jpg
+composite_011_near_15p_template_06.png,seat_12,Sandra Bullock,Sandra Bullock,0.5762006044387817,correct,14,0.8486392498016357,0.8822835609273733,train/Sandra Bullock/Sandra Bullock_17.jpg
+composite_011_near_15p_template_06.png,seat_13,Ian McKellen,Ian McKellen,0.5445617437362671,correct,12,0.863860011100769,0.9555244214947819,train/Ian McKellen/Ian McKellen_3.jpg
+composite_011_near_15p_template_06.png,seat_14,Hwasa,Hwasa,0.36319977045059204,correct,7,0.8972423076629639,0.9598278918568806,train/Hwasa/Hwasa_0.jpg
+composite_011_near_15p_template_06.png,seat_15,Nawazuddin Siddiqui,Nawazuddin Siddiqui,0.5107602477073669,correct,15,0.8282867670059204,0.756630956704289,train/Nawazuddin Siddiqui/Nawazuddin Siddiqui_0.jpg
+composite_012_near_15p_template_06.png,seat_01,Jessica Chastain,Jessica Chastain,0.4236994981765747,correct,6,0.8930459022521973,0.9490828032780805,train/Jessica Chastain/Jessica Chastain_28.jpg
+composite_012_near_15p_template_06.png,seat_02,Mark Sheppard,Mark Sheppard,0.5679649114608765,correct,1,0.9300183057785034,0.8937907725474601,train/Mark Sheppard/Mark Sheppard_3.jpg
+composite_012_near_15p_template_06.png,seat_03,Alia Bhatt,Alia Bhatt,0.51727694272995,correct,4,0.9079644083976746,0.809153616432607,train/Alia Bhatt/Alia Bhatt_11.jpg
+composite_012_near_15p_template_06.png,seat_04,Lee Mi Sook,Lee Mi Sook,0.5720351338386536,correct,8,0.8846560716629028,0.9416338365363645,train/Lee Mi Sook/Lee Mi Sook_15.jpg
+composite_012_near_15p_template_06.png,seat_05,Troy Baker,Troy Baker,0.53121018409729,correct,5,0.9021527767181396,0.9123345771883421,train/Troy Baker/Troy Baker_0.jpg
+composite_012_near_15p_template_06.png,seat_06,Winona Ryder,Winona Ryder,0.41202008724212646,correct,2,0.9175705909729004,0.890536640692395,train/Winona Ryder/Winona Ryder_0.jpg
+composite_012_near_15p_template_06.png,seat_07,Robin Wright,Robin Wright,0.4190378189086914,correct,3,0.9131206274032593,0.8969754281047521,train/Robin Wright/Robin Wright_0.jpg
+composite_012_near_15p_template_06.png,seat_08,Will Smith,Will Smith,0.5467045307159424,correct,10,0.8760381937026978,0.9492845258578178,train/Will Smith/Will Smith_0.jpg
+composite_012_near_15p_template_06.png,seat_09,Kangana Ranaut,Kangana Ranaut,0.36157160997390747,correct,9,0.8833591938018799,0.9155291765518678,train/Kangana Ranaut/Kangana Ranaut_3.jpg
+composite_012_near_15p_template_06.png,seat_10,Michael Caine,Michael Caine,0.49903684854507446,correct,11,0.8659411668777466,0.909369121168147,train/Michael Caine/Michael Caine_0.jpg
+composite_012_near_15p_template_06.png,seat_11,Jo Bo-ah,Jo Bo-ah,0.4234389066696167,correct,14,0.8567663431167603,0.9334339844793966,train/Jo Bo-ah/Jo Bo-ah_9.jpg
+composite_012_near_15p_template_06.png,seat_12,Park Shin-hye,Park Shin-hye,0.5656288266181946,correct,12,0.8652416467666626,0.8640861990341849,train/Park Shin-hye/Park Shin-hye_7.jpg
+composite_012_near_15p_template_06.png,seat_13,Kim Hyun-Joong,Kim Hyun-Joong,0.6011450290679932,correct,13,0.863646388053894,0.9532546284098383,train/Kim Hyun-Joong/Kim Hyun-Joong_29.jpg
+composite_012_near_15p_template_06.png,seat_14,Bae Suzy,Bae Suzy,0.543502926826477,correct,7,0.885596752166748,0.9579795945629246,train/Bae Suzy/Bae Suzy_6.jpg
+composite_012_near_15p_template_06.png,seat_15,Eddie Murphy,Eddie Murphy,0.5415282249450684,correct,15,0.8117921352386475,0.9005828299467067,train/Eddie Murphy/Eddie Murphy_3.jpg

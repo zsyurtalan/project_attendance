@@ -1,0 +1,5 @@
+
+[compose_mtf_classroom.py](C:/Users/aa/Desktop/project/scripts/compose_mtf_classroom.py) hazır. Script, onaylı maske JSON’undan koltuk sayısını okuyor ve tek komutla fotoğraf seçimi, hizalama, birleştirme, Ground Truth üretimi ve doğrulamayı yapıyor.
+Yeni şablonla kullanım
+Şablonu templates klasörüne koy, yüz maskelerini önizle ve onayladığın JSON’da review_status değerini approved olarak kaydet. Ardından proje klasöründen çalıştır:
+powershell de python scripts/compose_mtf_classroom.py --template templates/classroom_05.jpeg --masks templates/classroom_05_faces_approved.json --output outputs/mtf_composite_classroom_05 --count 1

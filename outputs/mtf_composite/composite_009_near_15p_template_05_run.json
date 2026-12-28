@@ -1,0 +1,93 @@
+{
+  "image_name": "composite_009_near_15p_template_05.png",
+  "ground_truth": "composite_009_near_15p_template_05_ground_truth.json",
+  "created_utc": "2026-12-28T12:00:44+00:00",
+  "template_sha256": "e17afc4bd637054a2ad74c0b0d8a2099bca2e5f886f79e842a2572b85119144b",
+  "approved_layout_sha256": "5bb092ea3dd2df39ccc2fa15f288f2ab0e2cd9ca566ae15446081f3d70dc2680",
+  "placement_archive": "C:\\Users\\aa\\Desktop\\ICFD_yoklama_arsivi",
+  "landmarker_model": "C:\\Users\\aa\\Desktop\\ICFD_yoklama_arsivi\\models\\face_landmarker.task",
+  "reference_gallery": "data/raw/MTF_face_recognition/train",
+  "history_registry": "data/mtf_composite/composite_history.sqlite3",
+  "previous_records": [
+    "data/mtf_composite/class_001_back_selection.json",
+    "data/mtf_composite/class_001_back_v2_selection.json",
+    "data/mtf_composite/class_001_back_v3_selection.json",
+    "data/mtf_composite/class_001_front_v4_selection.json",
+    "data/mtf_composite/class_001_middle_v2_selection.json",
+    "data/mtf_composite/class_001_middle_v3_selection.json",
+    "data/mtf_composite/class_001_selection.json",
+    "data/mtf_composite/class_002_back_selection.json",
+    "data/mtf_composite/class_002_back_v3_selection.json",
+    "data/mtf_composite/class_002_front_selection.json",
+    "data/mtf_composite/class_002_front_v2_selection.json",
+    "data/mtf_composite/class_002_front_v3_selection.json",
+    "data/mtf_composite/class_002_front_v4_selection.json",
+    "data/mtf_composite/class_002_front_v5_selection.json",
+    "data/mtf_composite/class_002_middle_selection.json",
+    "outputs/mtf_composite/composite_001_near_08p_template_01_ground_truth.json",
+    "outputs/mtf_composite/composite_002_near_08p_template_01_ground_truth.json",
+    "outputs/mtf_composite/composite_003_near_08p_template_02_ground_truth.json",
+    "outputs/mtf_composite/composite_004_near_08p_template_02_ground_truth.json",
+    "outputs/mtf_composite/composite_005_near_08p_template_03_ground_truth.json",
+    "outputs/mtf_composite/composite_006_near_08p_template_04_ground_truth.json",
+    "outputs/mtf_composite/composite_007_near_08p_template_04_test_ground_truth.json",
+    "outputs/mtf_composite/composite_008_near_15p_template_05_ground_truth.json",
+    "outputs/mtf_composite_classroom_05/classroom_05_composite_02_ground_truth.json"
+  ],
+  "previous_identity_count": 93,
+  "previous_source_count": 95,
+  "layout_rejected_source_count": 0,
+  "validation": {
+    "seat_count": 15,
+    "unique_identities": 15,
+    "unique_source_photos": 15,
+    "source_history_check_passed": true,
+    "boxes_match_masks": true,
+    "outside_masks_unchanged": true,
+    "sources_checked_against_train": true,
+    "new_source_count": 2,
+    "unchanged_seat_count": 12,
+    "revised_seats": [
+      "seat_06",
+      "seat_07",
+      "seat_11"
+    ],
+    "unedited_pixels_match_base": true
+  },
+  "warnings": [
+    "seat_07: raw mask coverage 96.6%; maximum edge fill 8.0 px."
+  ],
+  "revision": {
+    "base_image": "classroom_05_composite_02.png",
+    "base_ground_truth": "classroom_05_composite_02_ground_truth.json",
+    "changes": {
+      "seat_06": {
+        "operation": "source_replacement",
+        "previous_identity_id": "Christopher Lloyd",
+        "previous_source_sha256": "bf577f92d6c2476bc6807add6fd0901b88bf203bb6eaa2ce6202d8a6fd2cd957",
+        "scale_before": 1.1,
+        "scale_after": 1.11,
+        "template_color_error_before": 44.72,
+        "template_color_error_after": 34.31
+      },
+      "seat_07": {
+        "operation": "scale_reduction",
+        "previous_identity_id": "Octavia Spencer",
+        "previous_source_sha256": "87d176ca84e80134f4b15f234c7c2b4370c3972f6d5e8760ab1d9e85d4b87da4",
+        "scale_before": 1.11,
+        "scale_after": 1.03,
+        "template_color_error_before": 19.92,
+        "template_color_error_after": 24.49
+      },
+      "seat_11": {
+        "operation": "source_replacement",
+        "previous_identity_id": "Salman Khan",
+        "previous_source_sha256": "63ea547bf11afdd7b8d96452ff826cb919c972b56d351b108b1f48c024c30834",
+        "scale_before": 1.11,
+        "scale_after": 1.11,
+        "template_color_error_before": 34.15,
+        "template_color_error_after": 24.2
+      }
+    }
+  }
+}
