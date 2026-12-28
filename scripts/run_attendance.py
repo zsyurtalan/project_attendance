@@ -31,7 +31,7 @@ Kullanım:
 
 import argparse
 import json
-from pathlib import Path
+from pathlib import Path, PurePosixPath
 
 import cv2
 import matplotlib
@@ -84,17 +84,64 @@ def check_leakage(annotation, db_paths):
                          "build_reference_db.py'yi bu görüntünün anotasyonuyla yeniden çalıştırın.")
 
 
-def ground_truth(annotation, db_info):
-    """Gerçek yüzler; her biri için referansla aynı çekim oturumu riski de işaretlenir."""
+def mtf_reference_ids(db):
+    """MTF klasör adlarını, referans veritabanındaki kimliklerle ilişkilendirir."""
+    student_ids = db["student_ids"].tolist()
+    train_names = {student_id: set() for student_id in student_ids}
+    named_references = {}
+    for student_id, image_path in zip(student_ids, db["image_paths"].tolist(), strict=True):
+        path = PurePosixPath(str(image_path).replace("\\", "/"))
+        if path.parent.parent.name.casefold() == "train":
+            identity = path.parent.name
+            train_names[student_id].add(identity)
+            named_references.setdefault(identity, set()).add(student_id)
+    return train_names, named_references
+
+
+def ground_truth(annotation, db_info, db=None):
+    """ICFD ve MTF anotasyonlarını değerlendirme için xyxy kutularına dönüştürür."""
+    entries = annotation["people"]
+    if any("identity_id" in p for p in entries):
+        if db is None:
+            raise ValueError("MTF Ground Truth için referans veri tabanı gerekli.")
+        train_names, named_references = mtf_reference_ids(db)
+
     people = []
-    for p in annotation["people"]:
-        student = db_info["students"].get(p["student_id"], {})
-        x, y, w, h = p["face_bbox"]
+    for p in entries:
+        if "identity_id" in p:
+            identity = p["identity_id"]
+            student_id = identity
+            is_registered = p.get("is_registered", True)
+            if is_registered:
+                matches = named_references.get(identity, set())
+                if identity in train_names:
+                    matches = matches | {identity}
+                if not matches:
+                    raise ValueError(f"{p['seat_id']}: {identity!r} için MTF referansı veri tabanında bulunamadı.")
+                if len(matches) != 1:
+                    raise ValueError(f"{p['seat_id']}: {identity!r} birden fazla referans kimliğiyle eşleşiyor.")
+                student_id = next(iter(matches))
+                if train_names[student_id] - {identity}:
+                    raise ValueError(f"{p['seat_id']}: {student_id!r} referans kimliği farklı MTF kişilerine ait.")
+            try:
+                box = [p["bbox"][key] for key in ("x1", "y1", "x2", "y2")]
+            except (KeyError, TypeError) as error:
+                raise ValueError(f"{p['seat_id']}: MTF yüz kutusunda x1, y1, x2, y2 gerekli.") from error
+            if (not all(isinstance(value, (int, float)) and np.isfinite(value) for value in box)
+                    or box[0] >= box[2] or box[1] >= box[3]):
+                raise ValueError(f"{p['seat_id']}: geçersiz MTF yüz kutusu.")
+        else:
+            student_id = p["student_id"]
+            is_registered = p["is_registered"]
+            x, y, w, h = p["face_bbox"]
+            box = [x, y, x + w, y + h]
+
+        student = db_info["students"].get(student_id, {})
         people.append({
             "seat_id": p["seat_id"],
-            "student_id": p["student_id"],
-            "is_registered": p["is_registered"],
-            "box": [x, y, x + w, y + h],
+            "student_id": student_id,
+            "is_registered": is_registered,
+            "box": box,
             "source_image": p["source_image"],
             "session_overlap": bool(student.get("same_session_as_composite")),
         })
@@ -366,7 +413,10 @@ def main():
     threshold = args.threshold if args.threshold is not None else db_info.get("threshold", {}).get("value")
     if threshold is None:
         raise SystemExit("Eşik yok: önce tune_threshold.py çalıştırın ya da --threshold verin.")
-    people = ground_truth(annotation, db_info)
+    try:
+        people = ground_truth(annotation, db_info, db)
+    except ValueError as error:
+        raise SystemExit(str(error)) from error
 
     # 1. Tespit
     detector = fm.SCRFD(input_size=args.det_size, score_threshold=args.det_threshold)
