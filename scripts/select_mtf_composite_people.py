@@ -10,7 +10,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 SOURCE_LIST = ROOT / "data" / "mtf_composite" / "eligible_test_images.csv"
-TEST_DIR = ROOT / "data" / "raw" / "MTF_face_recognition" / "test"
+TEST_DIR = ROOT / "data" / "MTF_Samples" / "test"
 
 
 def select_people(template, count, seed):

@@ -1,27 +1,27 @@
 identity,test_image,matching_train_image
-Choi Ji-woo,data/raw/MTF_face_recognition/test/Choi Ji-woo/Choi Ji-woo_0.jpg,data/raw/MTF_face_recognition/train/Choi Ji-woo/Choi Ji-woo_0.jpg
-Lee Dong Wook,data/raw/MTF_face_recognition/test/Lee Dong Wook/Lee Dong Wook_0.jpg,data/raw/MTF_face_recognition/train/Lee Dong Wook/Lee Dong Wook_37.jpg
-Lee Dong Wook,data/raw/MTF_face_recognition/test/Lee Dong Wook/Lee Dong Wook_1.jpg,data/raw/MTF_face_recognition/train/Lee Dong Wook/Lee Dong Wook_1.jpg
-Lee Dong Wook,data/raw/MTF_face_recognition/test/Lee Dong Wook/Lee Dong Wook_2.jpg,data/raw/MTF_face_recognition/train/Lee Dong Wook/Lee Dong Wook_5.jpg
-Lee Dong Wook,data/raw/MTF_face_recognition/test/Lee Dong Wook/Lee Dong Wook_3.jpg,data/raw/MTF_face_recognition/train/Lee Dong Wook/Lee Dong Wook_8.jpg
-Lee Dong Wook,data/raw/MTF_face_recognition/test/Lee Dong Wook/Lee Dong Wook_4.jpg,data/raw/MTF_face_recognition/train/Lee Dong Wook/Lee Dong Wook_10.jpg
-Lee Dong Wook,data/raw/MTF_face_recognition/test/Lee Dong Wook/Lee Dong Wook_5.jpg,data/raw/MTF_face_recognition/train/Lee Dong Wook/Lee Dong Wook_15.jpg
-Lee Dong Wook,data/raw/MTF_face_recognition/test/Lee Dong Wook/Lee Dong Wook_6.jpg,data/raw/MTF_face_recognition/train/Lee Dong Wook/Lee Dong Wook_17.jpg
-Lee Dong Wook,data/raw/MTF_face_recognition/test/Lee Dong Wook/Lee Dong Wook_7.jpg,data/raw/MTF_face_recognition/train/Lee Dong Wook/Lee Dong Wook_22.jpg
-Lee Dong Wook,data/raw/MTF_face_recognition/test/Lee Dong Wook/Lee Dong Wook_8.jpg,data/raw/MTF_face_recognition/train/Lee Dong Wook/Lee Dong Wook_30.jpg
-Lee Dong Wook,data/raw/MTF_face_recognition/test/Lee Dong Wook/Lee Dong Wook_9.jpg,data/raw/MTF_face_recognition/train/Lee Dong Wook/Lee Dong Wook_27.jpg
-Nam Joo Hyuk,data/raw/MTF_face_recognition/test/Nam Joo Hyuk/Nam Joo Hyuk_0.jpg,data/raw/MTF_face_recognition/train/Nam Joo Hyuk/Nam Joo Hyuk_3.jpg
-Nam Joo Hyuk,data/raw/MTF_face_recognition/test/Nam Joo Hyuk/Nam Joo Hyuk_1.jpg,data/raw/MTF_face_recognition/train/Nam Joo Hyuk/Nam Joo Hyuk_5.jpg
-Nam Joo Hyuk,data/raw/MTF_face_recognition/test/Nam Joo Hyuk/Nam Joo Hyuk_10.jpg,data/raw/MTF_face_recognition/train/Nam Joo Hyuk/Nam Joo Hyuk_23.jpg
-Nam Joo Hyuk,data/raw/MTF_face_recognition/test/Nam Joo Hyuk/Nam Joo Hyuk_11.jpg,data/raw/MTF_face_recognition/train/Nam Joo Hyuk/Nam Joo Hyuk_24.jpg
-Nam Joo Hyuk,data/raw/MTF_face_recognition/test/Nam Joo Hyuk/Nam Joo Hyuk_12.jpg,data/raw/MTF_face_recognition/train/Nam Joo Hyuk/Nam Joo Hyuk_28.jpg
-Nam Joo Hyuk,data/raw/MTF_face_recognition/test/Nam Joo Hyuk/Nam Joo Hyuk_2.jpg,data/raw/MTF_face_recognition/train/Nam Joo Hyuk/Nam Joo Hyuk_7.jpg
-Nam Joo Hyuk,data/raw/MTF_face_recognition/test/Nam Joo Hyuk/Nam Joo Hyuk_3.jpg,data/raw/MTF_face_recognition/train/Nam Joo Hyuk/Nam Joo Hyuk_9.jpg
-Nam Joo Hyuk,data/raw/MTF_face_recognition/test/Nam Joo Hyuk/Nam Joo Hyuk_4.jpg,data/raw/MTF_face_recognition/train/Nam Joo Hyuk/Nam Joo Hyuk_12.jpg
-Nam Joo Hyuk,data/raw/MTF_face_recognition/test/Nam Joo Hyuk/Nam Joo Hyuk_5.jpg,data/raw/MTF_face_recognition/train/Nam Joo Hyuk/Nam Joo Hyuk_13.jpg
-Nam Joo Hyuk,data/raw/MTF_face_recognition/test/Nam Joo Hyuk/Nam Joo Hyuk_6.jpg,data/raw/MTF_face_recognition/train/Nam Joo Hyuk/Nam Joo Hyuk_15.jpg
-Nam Joo Hyuk,data/raw/MTF_face_recognition/test/Nam Joo Hyuk/Nam Joo Hyuk_7.jpg,data/raw/MTF_face_recognition/train/Nam Joo Hyuk/Nam Joo Hyuk_17.jpg
-Nam Joo Hyuk,data/raw/MTF_face_recognition/test/Nam Joo Hyuk/Nam Joo Hyuk_8.jpg,data/raw/MTF_face_recognition/train/Nam Joo Hyuk/Nam Joo Hyuk_19.jpg
-Nam Joo Hyuk,data/raw/MTF_face_recognition/test/Nam Joo Hyuk/Nam Joo Hyuk_9.jpg,data/raw/MTF_face_recognition/train/Nam Joo Hyuk/Nam Joo Hyuk_22.jpg
-Nicole Kidman,data/raw/MTF_face_recognition/test/Nicole Kidman/Nicole Kidman_12.jpg,data/raw/MTF_face_recognition/train/Nicole Kidman/Nicole Kidman_8.jpg
-Sandra Bullock,data/raw/MTF_face_recognition/test/Sandra Bullock/Sandra Bullock_2.jpg,data/raw/MTF_face_recognition/train/Sandra Bullock/Sandra Bullock_17.jpg
+Choi Ji-woo,data/MTF_Samples/test/Choi Ji-woo/Choi Ji-woo_0.jpg,data/MTF_Samples/train/Choi Ji-woo/Choi Ji-woo_0.jpg
+Lee Dong Wook,data/MTF_Samples/test/Lee Dong Wook/Lee Dong Wook_0.jpg,data/MTF_Samples/train/Lee Dong Wook/Lee Dong Wook_37.jpg
+Lee Dong Wook,data/MTF_Samples/test/Lee Dong Wook/Lee Dong Wook_1.jpg,data/MTF_Samples/train/Lee Dong Wook/Lee Dong Wook_1.jpg
+Lee Dong Wook,data/MTF_Samples/test/Lee Dong Wook/Lee Dong Wook_2.jpg,data/MTF_Samples/train/Lee Dong Wook/Lee Dong Wook_5.jpg
+Lee Dong Wook,data/MTF_Samples/test/Lee Dong Wook/Lee Dong Wook_3.jpg,data/MTF_Samples/train/Lee Dong Wook/Lee Dong Wook_8.jpg
+Lee Dong Wook,data/MTF_Samples/test/Lee Dong Wook/Lee Dong Wook_4.jpg,data/MTF_Samples/train/Lee Dong Wook/Lee Dong Wook_10.jpg
+Lee Dong Wook,data/MTF_Samples/test/Lee Dong Wook/Lee Dong Wook_5.jpg,data/MTF_Samples/train/Lee Dong Wook/Lee Dong Wook_15.jpg
+Lee Dong Wook,data/MTF_Samples/test/Lee Dong Wook/Lee Dong Wook_6.jpg,data/MTF_Samples/train/Lee Dong Wook/Lee Dong Wook_17.jpg
+Lee Dong Wook,data/MTF_Samples/test/Lee Dong Wook/Lee Dong Wook_7.jpg,data/MTF_Samples/train/Lee Dong Wook/Lee Dong Wook_22.jpg
+Lee Dong Wook,data/MTF_Samples/test/Lee Dong Wook/Lee Dong Wook_8.jpg,data/MTF_Samples/train/Lee Dong Wook/Lee Dong Wook_30.jpg
+Lee Dong Wook,data/MTF_Samples/test/Lee Dong Wook/Lee Dong Wook_9.jpg,data/MTF_Samples/train/Lee Dong Wook/Lee Dong Wook_27.jpg
+Nam Joo Hyuk,data/MTF_Samples/test/Nam Joo Hyuk/Nam Joo Hyuk_0.jpg,data/MTF_Samples/train/Nam Joo Hyuk/Nam Joo Hyuk_3.jpg
+Nam Joo Hyuk,data/MTF_Samples/test/Nam Joo Hyuk/Nam Joo Hyuk_1.jpg,data/MTF_Samples/train/Nam Joo Hyuk/Nam Joo Hyuk_5.jpg
+Nam Joo Hyuk,data/MTF_Samples/test/Nam Joo Hyuk/Nam Joo Hyuk_10.jpg,data/MTF_Samples/train/Nam Joo Hyuk/Nam Joo Hyuk_23.jpg
+Nam Joo Hyuk,data/MTF_Samples/test/Nam Joo Hyuk/Nam Joo Hyuk_11.jpg,data/MTF_Samples/train/Nam Joo Hyuk/Nam Joo Hyuk_24.jpg
+Nam Joo Hyuk,data/MTF_Samples/test/Nam Joo Hyuk/Nam Joo Hyuk_12.jpg,data/MTF_Samples/train/Nam Joo Hyuk/Nam Joo Hyuk_28.jpg
+Nam Joo Hyuk,data/MTF_Samples/test/Nam Joo Hyuk/Nam Joo Hyuk_2.jpg,data/MTF_Samples/train/Nam Joo Hyuk/Nam Joo Hyuk_7.jpg
+Nam Joo Hyuk,data/MTF_Samples/test/Nam Joo Hyuk/Nam Joo Hyuk_3.jpg,data/MTF_Samples/train/Nam Joo Hyuk/Nam Joo Hyuk_9.jpg
+Nam Joo Hyuk,data/MTF_Samples/test/Nam Joo Hyuk/Nam Joo Hyuk_4.jpg,data/MTF_Samples/train/Nam Joo Hyuk/Nam Joo Hyuk_12.jpg
+Nam Joo Hyuk,data/MTF_Samples/test/Nam Joo Hyuk/Nam Joo Hyuk_5.jpg,data/MTF_Samples/train/Nam Joo Hyuk/Nam Joo Hyuk_13.jpg
+Nam Joo Hyuk,data/MTF_Samples/test/Nam Joo Hyuk/Nam Joo Hyuk_6.jpg,data/MTF_Samples/train/Nam Joo Hyuk/Nam Joo Hyuk_15.jpg
+Nam Joo Hyuk,data/MTF_Samples/test/Nam Joo Hyuk/Nam Joo Hyuk_7.jpg,data/MTF_Samples/train/Nam Joo Hyuk/Nam Joo Hyuk_17.jpg
+Nam Joo Hyuk,data/MTF_Samples/test/Nam Joo Hyuk/Nam Joo Hyuk_8.jpg,data/MTF_Samples/train/Nam Joo Hyuk/Nam Joo Hyuk_19.jpg
+Nam Joo Hyuk,data/MTF_Samples/test/Nam Joo Hyuk/Nam Joo Hyuk_9.jpg,data/MTF_Samples/train/Nam Joo Hyuk/Nam Joo Hyuk_22.jpg
+Nicole Kidman,data/MTF_Samples/test/Nicole Kidman/Nicole Kidman_12.jpg,data/MTF_Samples/train/Nicole Kidman/Nicole Kidman_8.jpg
+Sandra Bullock,data/MTF_Samples/test/Sandra Bullock/Sandra Bullock_2.jpg,data/MTF_Samples/train/Sandra Bullock/Sandra Bullock_17.jpg

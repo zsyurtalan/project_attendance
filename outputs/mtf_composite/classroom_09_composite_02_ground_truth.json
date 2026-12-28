@@ -1,0 +1,1666 @@
+{
+  "image_name": "classroom_09_composite_02.png",
+  "template": "templates/classroom_09.jpeg",
+  "approved_layout": "templates/classroom_09_faces_approved.json",
+  "image_size": {
+    "width": 2688,
+    "height": 1512
+  },
+  "bbox_format": "xyxy; x1, y1 inclusive; x2, y2 exclusive",
+  "identity_id_convention": "MTF identity folder name",
+  "person_count": 59,
+  "people": [
+    {
+      "seat_id": "seat_01",
+      "row": "front",
+      "identity_id": "Hema Malini",
+      "source_image": "data/MTF_Samples/test/Hema Malini/Hema Malini_1.jpg",
+      "bbox": {
+        "x1": 308,
+        "y1": 1009,
+        "x2": 367,
+        "y2": 1076
+      },
+      "placement": {
+        "alignment": "full_ellipse",
+        "scale": 1.06,
+        "source_pose_deg": {
+          "yaw_deg": -5.7,
+          "pitch_deg": -0.1,
+          "roll_deg": -6.3
+        },
+        "interior_coverage": 1.0,
+        "anchor_error_fraction_of_face_height": 0.1028,
+        "raw_mask_coverage": 1.0,
+        "max_edge_extension_px": 0.0
+      },
+      "source_image_absolute": "C:\\Users\\zsyur\\OneDrive\\Masaüstü\\project - Kopya\\data\\MTF_Samples\\test\\Hema Malini\\Hema Malini_1.jpg",
+      "source_sha256": "26ae3d21c3fb846c6975ee790220934cdea0290ecd766526f3e1d6286989af9b",
+      "identity_previously_used": false
+    },
+    {
+      "seat_id": "seat_02",
+      "row": "front",
+      "identity_id": "Christopher Lloyd",
+      "source_image": "data/MTF_Samples/test/Christopher Lloyd/Christopher Lloyd_0.jpg",
+      "bbox": {
+        "x1": 614,
+        "y1": 982,
+        "x2": 677,
+        "y2": 1062
+      },
+      "placement": {
+        "alignment": "landmarks",
+        "scale": 1.05,
+        "source_pose_deg": {
+          "yaw_deg": 0.2,
+          "pitch_deg": -4.0,
+          "roll_deg": -2.0
+        },
+        "interior_coverage": 1.0,
+        "anchor_error_fraction_of_face_height": 0.0163,
+        "raw_mask_coverage": 0.9995,
+        "max_edge_extension_px": 1.0
+      },
+      "source_image_absolute": "C:\\Users\\zsyur\\OneDrive\\Masaüstü\\project - Kopya\\data\\MTF_Samples\\test\\Christopher Lloyd\\Christopher Lloyd_0.jpg",
+      "source_sha256": "bf577f92d6c2476bc6807add6fd0901b88bf203bb6eaa2ce6202d8a6fd2cd957",
+      "identity_previously_used": false
+    },
+    {
+      "seat_id": "seat_03",
+      "row": "front",
+      "identity_id": "Taraji Henson",
+      "source_image": "data/MTF_Samples/test/Taraji Henson/Taraji Henson_0.jpg",
+      "bbox": {
+        "x1": 909,
+        "y1": 974,
+        "x2": 967,
+        "y2": 1045
+      },
+      "placement": {
+        "alignment": "full_ellipse",
+        "scale": 1.06,
+        "source_pose_deg": {
+          "yaw_deg": -2.9,
+          "pitch_deg": -9.4,
+          "roll_deg": 0.1
+        },
+        "interior_coverage": 1.0,
+        "anchor_error_fraction_of_face_height": 0.0616,
+        "raw_mask_coverage": 0.9819,
+        "max_edge_extension_px": 5.0
+      },
+      "source_image_absolute": "C:\\Users\\zsyur\\OneDrive\\Masaüstü\\project - Kopya\\data\\MTF_Samples\\test\\Taraji Henson\\Taraji Henson_0.jpg",
+      "source_sha256": "f0fdc1f97dab526f0221fb5d0b149482fe847249915f3aa68d923fdde54eb972",
+      "identity_previously_used": false
+    },
+    {
+      "seat_id": "seat_04",
+      "row": "front",
+      "identity_id": "Liu Xiaoqing",
+      "source_image": "data/MTF_Samples/test/Liu Xiaoqing/Liu Xiaoqing_0.jpg",
+      "bbox": {
+        "x1": 1181,
+        "y1": 977,
+        "x2": 1239,
+        "y2": 1047
+      },
+      "placement": {
+        "alignment": "landmarks",
+        "scale": 1.14,
+        "source_pose_deg": {
+          "yaw_deg": 2.6,
+          "pitch_deg": 4.6,
+          "roll_deg": -4.8
+        },
+        "interior_coverage": 1.0,
+        "anchor_error_fraction_of_face_height": 0.0493,
+        "raw_mask_coverage": 0.9602,
+        "max_edge_extension_px": 4.0
+      },
+      "source_image_absolute": "C:\\Users\\zsyur\\OneDrive\\Masaüstü\\project - Kopya\\data\\MTF_Samples\\test\\Liu Xiaoqing\\Liu Xiaoqing_0.jpg",
+      "source_sha256": "c93e6547366f76efcc41960626ccd6b8417254f09ff4b3b72607199cee115e76",
+      "identity_previously_used": false
+    },
+    {
+      "seat_id": "seat_05",
+      "row": "front",
+      "identity_id": "Salman Khan",
+      "source_image": "data/MTF_Samples/test/Salman Khan/Salman Khan_8.jpg",
+      "bbox": {
+        "x1": 1462,
+        "y1": 966,
+        "x2": 1521,
+        "y2": 1040
+      },
+      "placement": {
+        "alignment": "full_ellipse",
+        "scale": 1.06,
+        "source_pose_deg": {
+          "yaw_deg": -5.0,
+          "pitch_deg": 0.1,
+          "roll_deg": 6.8
+        },
+        "interior_coverage": 1.0,
+        "anchor_error_fraction_of_face_height": 0.0644,
+        "raw_mask_coverage": 0.9759,
+        "max_edge_extension_px": 4.39
+      },
+      "source_image_absolute": "C:\\Users\\zsyur\\OneDrive\\Masaüstü\\project - Kopya\\data\\MTF_Samples\\test\\Salman Khan\\Salman Khan_8.jpg",
+      "source_sha256": "63ea547bf11afdd7b8d96452ff826cb919c972b56d351b108b1f48c024c30834",
+      "identity_previously_used": false
+    },
+    {
+      "seat_id": "seat_06",
+      "row": "front",
+      "identity_id": "Park Bo-gum",
+      "source_image": "data/MTF_Samples/test/Park Bo-gum/Park Bo-gum_1.jpg",
+      "bbox": {
+        "x1": 1733,
+        "y1": 974,
+        "x2": 1794,
+        "y2": 1046
+      },
+      "placement": {
+        "alignment": "full_ellipse",
+        "scale": 1.11,
+        "source_pose_deg": {
+          "yaw_deg": -0.7,
+          "pitch_deg": 1.2,
+          "roll_deg": -1.7
+        },
+        "interior_coverage": 1.0,
+        "anchor_error_fraction_of_face_height": 0.0572,
+        "raw_mask_coverage": 0.9959,
+        "max_edge_extension_px": 1.4
+      },
+      "source_image_absolute": "C:\\Users\\zsyur\\OneDrive\\Masaüstü\\project - Kopya\\data\\MTF_Samples\\test\\Park Bo-gum\\Park Bo-gum_1.jpg",
+      "source_sha256": "722e0a427a0120b57fe5819ec3f24f7358d43b5ac19238c9c850fad6595b5f75",
+      "identity_previously_used": false
+    },
+    {
+      "seat_id": "seat_07",
+      "row": "front",
+      "identity_id": "Rachel McAdams",
+      "source_image": "data/MTF_Samples/test/Rachel McAdams/Rachel McAdams_6.jpg",
+      "bbox": {
+        "x1": 2034,
+        "y1": 998,
+        "x2": 2091,
+        "y2": 1065
+      },
+      "placement": {
+        "alignment": "full_ellipse",
+        "scale": 1.06,
+        "source_pose_deg": {
+          "yaw_deg": -6.9,
+          "pitch_deg": -2.0,
+          "roll_deg": -8.7
+        },
+        "interior_coverage": 1.0,
+        "anchor_error_fraction_of_face_height": 0.0883,
+        "raw_mask_coverage": 0.9868,
+        "max_edge_extension_px": 4.39
+      },
+      "source_image_absolute": "C:\\Users\\zsyur\\OneDrive\\Masaüstü\\project - Kopya\\data\\MTF_Samples\\test\\Rachel McAdams\\Rachel McAdams_6.jpg",
+      "source_sha256": "ea135a83add31c15888b7caa3e8d4251f989f0891f4f1e73e58c34086361d92d",
+      "identity_previously_used": false
+    },
+    {
+      "seat_id": "seat_08",
+      "row": "front_middle",
+      "identity_id": "Jung Hae-in",
+      "source_image": "data/MTF_Samples/test/Jung Hae-in/Jung Hae-in_1.jpg",
+      "bbox": {
+        "x1": 239,
+        "y1": 858,
+        "x2": 294,
+        "y2": 921
+      },
+      "placement": {
+        "alignment": "full_ellipse",
+        "scale": 1.06,
+        "source_pose_deg": {
+          "yaw_deg": 5.3,
+          "pitch_deg": 0.3,
+          "roll_deg": -0.7
+        },
+        "interior_coverage": 1.0,
+        "anchor_error_fraction_of_face_height": 0.0526,
+        "raw_mask_coverage": 0.9984,
+        "max_edge_extension_px": 1.0
+      },
+      "source_image_absolute": "C:\\Users\\zsyur\\OneDrive\\Masaüstü\\project - Kopya\\data\\MTF_Samples\\test\\Jung Hae-in\\Jung Hae-in_1.jpg",
+      "source_sha256": "135c6d5b8937a51ed216e4b817f2a4deae8c6fc401adf4593b5e08d376d7eace",
+      "identity_previously_used": false
+    },
+    {
+      "seat_id": "seat_09",
+      "row": "front_middle",
+      "identity_id": "Song Ok-sook",
+      "source_image": "data/MTF_Samples/test/Song Ok-sook/Song Ok-sook_0.jpg",
+      "bbox": {
+        "x1": 493,
+        "y1": 848,
+        "x2": 547,
+        "y2": 911
+      },
+      "placement": {
+        "alignment": "full_ellipse",
+        "scale": 1.06,
+        "source_pose_deg": {
+          "yaw_deg": -8.4,
+          "pitch_deg": 5.9,
+          "roll_deg": -5.8
+        },
+        "interior_coverage": 1.0,
+        "anchor_error_fraction_of_face_height": 0.1123,
+        "raw_mask_coverage": 0.9984,
+        "max_edge_extension_px": 1.0
+      },
+      "source_image_absolute": "C:\\Users\\zsyur\\OneDrive\\Masaüstü\\project - Kopya\\data\\MTF_Samples\\test\\Song Ok-sook\\Song Ok-sook_0.jpg",
+      "source_sha256": "da25b8d6b60fac3f91d1dd99556b987cdfbf0c4ac5a9dc57ba6fd25c9db52c3b",
+      "identity_previously_used": false
+    },
+    {
+      "seat_id": "seat_10",
+      "row": "front_middle",
+      "identity_id": "Lee Young-ae",
+      "source_image": "data/MTF_Samples/test/Lee Young-ae/Lee Young-ae_4.jpg",
+      "bbox": {
+        "x1": 744,
+        "y1": 834,
+        "x2": 803,
+        "y2": 903
+      },
+      "placement": {
+        "alignment": "full_ellipse",
+        "scale": 1.11,
+        "source_pose_deg": {
+          "yaw_deg": 4.6,
+          "pitch_deg": -5.8,
+          "roll_deg": -4.0
+        },
+        "interior_coverage": 1.0,
+        "anchor_error_fraction_of_face_height": 0.0495,
+        "raw_mask_coverage": 0.9838,
+        "max_edge_extension_px": 5.0
+      },
+      "source_image_absolute": "C:\\Users\\zsyur\\OneDrive\\Masaüstü\\project - Kopya\\data\\MTF_Samples\\test\\Lee Young-ae\\Lee Young-ae_4.jpg",
+      "source_sha256": "29bd75b1e567c545751e770f3630800b3b5aa025d5e8e77ef059bf23dfbe2ef5",
+      "identity_previously_used": false
+    },
+    {
+      "seat_id": "seat_11",
+      "row": "front_middle",
+      "identity_id": "Katrina Kaif",
+      "source_image": "data/MTF_Samples/test/Katrina Kaif/Katrina Kaif_1.jpg",
+      "bbox": {
+        "x1": 985,
+        "y1": 847,
+        "x2": 1025,
+        "y2": 897
+      },
+      "placement": {
+        "alignment": "full_ellipse",
+        "scale": 1.06,
+        "source_pose_deg": {
+          "yaw_deg": 5.4,
+          "pitch_deg": 9.7,
+          "roll_deg": 4.6
+        },
+        "interior_coverage": 1.0,
+        "anchor_error_fraction_of_face_height": 0.0861,
+        "raw_mask_coverage": 0.9967,
+        "max_edge_extension_px": 1.0
+      },
+      "source_image_absolute": "C:\\Users\\zsyur\\OneDrive\\Masaüstü\\project - Kopya\\data\\MTF_Samples\\test\\Katrina Kaif\\Katrina Kaif_1.jpg",
+      "source_sha256": "ab4c47d1ae77f278a67a4bfdcfe1dced5fa3af937cebd4a735f8749342eccbba",
+      "identity_previously_used": false
+    },
+    {
+      "seat_id": "seat_12",
+      "row": "front_middle",
+      "identity_id": "Yoo Joon Sang",
+      "source_image": "data/MTF_Samples/test/Yoo Joon Sang/Yoo Joon Sang_1.jpg",
+      "bbox": {
+        "x1": 1211,
+        "y1": 831,
+        "x2": 1258,
+        "y2": 886
+      },
+      "placement": {
+        "alignment": "full_ellipse",
+        "scale": 1.11,
+        "source_pose_deg": {
+          "yaw_deg": -7.4,
+          "pitch_deg": 8.5,
+          "roll_deg": -8.7
+        },
+        "interior_coverage": 1.0,
+        "anchor_error_fraction_of_face_height": 0.0895,
+        "raw_mask_coverage": 0.9925,
+        "max_edge_extension_px": 1.4
+      },
+      "source_image_absolute": "C:\\Users\\zsyur\\OneDrive\\Masaüstü\\project - Kopya\\data\\MTF_Samples\\test\\Yoo Joon Sang\\Yoo Joon Sang_1.jpg",
+      "source_sha256": "be8ef3fb5fc0d015eefd7e71b333850e15c22b74d972f4718048877a9e11bc59",
+      "identity_previously_used": false
+    },
+    {
+      "seat_id": "seat_13",
+      "row": "front_middle",
+      "identity_id": "Sunny Leone",
+      "source_image": "data/MTF_Samples/test/Sunny Leone/Sunny Leone_0.jpg",
+      "bbox": {
+        "x1": 1437,
+        "y1": 835,
+        "x2": 1482,
+        "y2": 889
+      },
+      "placement": {
+        "alignment": "landmarks",
+        "scale": 1.14,
+        "source_pose_deg": {
+          "yaw_deg": -4.6,
+          "pitch_deg": 10.1,
+          "roll_deg": 0.2
+        },
+        "interior_coverage": 1.0,
+        "anchor_error_fraction_of_face_height": 0.0563,
+        "raw_mask_coverage": 0.9581,
+        "max_edge_extension_px": 5.0
+      },
+      "source_image_absolute": "C:\\Users\\zsyur\\OneDrive\\Masaüstü\\project - Kopya\\data\\MTF_Samples\\test\\Sunny Leone\\Sunny Leone_0.jpg",
+      "source_sha256": "a38a1f9f0de9a8ed71a53cebea90dd21933251142a7c963e7e26324268a4728a",
+      "identity_previously_used": false
+    },
+    {
+      "seat_id": "seat_14",
+      "row": "front_middle",
+      "identity_id": "Angelababy",
+      "source_image": "data/MTF_Samples/test/Angelababy/Angelababy_0.jpg",
+      "bbox": {
+        "x1": 1679,
+        "y1": 837,
+        "x2": 1725,
+        "y2": 892
+      },
+      "placement": {
+        "alignment": "full_ellipse",
+        "scale": 1.06,
+        "source_pose_deg": {
+          "yaw_deg": 4.6,
+          "pitch_deg": 14.9,
+          "roll_deg": 6.8
+        },
+        "interior_coverage": 1.0,
+        "anchor_error_fraction_of_face_height": 0.1005,
+        "raw_mask_coverage": 0.9786,
+        "max_edge_extension_px": 4.0
+      },
+      "source_image_absolute": "C:\\Users\\zsyur\\OneDrive\\Masaüstü\\project - Kopya\\data\\MTF_Samples\\test\\Angelababy\\Angelababy_0.jpg",
+      "source_sha256": "958e9795b763c7d66dcea0df248ad741bf3ab33ab5f1a8f7ab09b41466326031",
+      "identity_previously_used": false
+    },
+    {
+      "seat_id": "seat_15",
+      "row": "front_middle",
+      "identity_id": "Forest Whitaker",
+      "source_image": "data/MTF_Samples/test/Forest Whitaker/Forest Whitaker_0.jpg",
+      "bbox": {
+        "x1": 1919,
+        "y1": 841,
+        "x2": 1969,
+        "y2": 898
+      },
+      "placement": {
+        "alignment": "full_ellipse",
+        "scale": 1.11,
+        "source_pose_deg": {
+          "yaw_deg": 5.8,
+          "pitch_deg": -5.8,
+          "roll_deg": -0.4
+        },
+        "interior_coverage": 1.0,
+        "anchor_error_fraction_of_face_height": 0.1099,
+        "raw_mask_coverage": 1.0,
+        "max_edge_extension_px": 0.0
+      },
+      "source_image_absolute": "C:\\Users\\zsyur\\OneDrive\\Masaüstü\\project - Kopya\\data\\MTF_Samples\\test\\Forest Whitaker\\Forest Whitaker_0.jpg",
+      "source_sha256": "49f743fcc93007ee5fb6a9f97b6a97c7cd7da8979dea318d291f1379592654ca",
+      "identity_previously_used": false
+    },
+    {
+      "seat_id": "seat_16",
+      "row": "front_middle",
+      "identity_id": "Choi Ji-woo",
+      "source_image": "data/MTF_Samples/test/Choi Ji-woo/Choi Ji-woo_3.jpg",
+      "bbox": {
+        "x1": 2184,
+        "y1": 860,
+        "x2": 2234,
+        "y2": 922
+      },
+      "placement": {
+        "alignment": "full_ellipse",
+        "scale": 1.0,
+        "source_pose_deg": {
+          "yaw_deg": -4.8,
+          "pitch_deg": 8.2,
+          "roll_deg": 10.8
+        },
+        "interior_coverage": 1.0,
+        "anchor_error_fraction_of_face_height": 0.0576,
+        "raw_mask_coverage": 0.9979,
+        "max_edge_extension_px": 1.0
+      },
+      "source_image_absolute": "C:\\Users\\zsyur\\OneDrive\\Masaüstü\\project - Kopya\\data\\MTF_Samples\\test\\Choi Ji-woo\\Choi Ji-woo_3.jpg",
+      "source_sha256": "ec6535f7298ef5ddc7a37214131b9c3f0a347a6cb13bfe95aaefbdac3b6b5c17",
+      "identity_previously_used": false
+    },
+    {
+      "seat_id": "seat_17",
+      "row": "front_middle",
+      "identity_id": "Morgan Freeman",
+      "source_image": "data/MTF_Samples/test/Morgan Freeman/Morgan Freeman_2.jpg",
+      "bbox": {
+        "x1": 2426,
+        "y1": 851,
+        "x2": 2484,
+        "y2": 918
+      },
+      "placement": {
+        "alignment": "full_ellipse",
+        "scale": 1.11,
+        "source_pose_deg": {
+          "yaw_deg": 1.6,
+          "pitch_deg": 0.9,
+          "roll_deg": -4.5
+        },
+        "interior_coverage": 1.0,
+        "anchor_error_fraction_of_face_height": 0.0934,
+        "raw_mask_coverage": 0.989,
+        "max_edge_extension_px": 2.8
+      },
+      "source_image_absolute": "C:\\Users\\zsyur\\OneDrive\\Masaüstü\\project - Kopya\\data\\MTF_Samples\\test\\Morgan Freeman\\Morgan Freeman_2.jpg",
+      "source_sha256": "752eef1b8cc375ffa88e6b7c2b5a6e27f8a68a86686fe6f7d3db869002383bda",
+      "identity_previously_used": false
+    },
+    {
+      "seat_id": "seat_18",
+      "row": "near_middle",
+      "identity_id": "Yoon Yeo-jeong",
+      "source_image": "data/MTF_Samples/test/Yoon Yeo-jeong/Yoon Yeo-jeong_0.jpg",
+      "bbox": {
+        "x1": 449,
+        "y1": 742,
+        "x2": 484,
+        "y2": 786
+      },
+      "placement": {
+        "alignment": "full_ellipse",
+        "scale": 1.06,
+        "source_pose_deg": {
+          "yaw_deg": -14.9,
+          "pitch_deg": -0.0,
+          "roll_deg": 0.9
+        },
+        "interior_coverage": 1.0,
+        "anchor_error_fraction_of_face_height": 0.1055,
+        "raw_mask_coverage": 1.0,
+        "max_edge_extension_px": 0.0
+      },
+      "source_image_absolute": "C:\\Users\\zsyur\\OneDrive\\Masaüstü\\project - Kopya\\data\\MTF_Samples\\test\\Yoon Yeo-jeong\\Yoon Yeo-jeong_0.jpg",
+      "source_sha256": "9528495862d09e097e9c8496851cbf781e3801d06d8a96077b1cda85e064c89a",
+      "identity_previously_used": false
+    },
+    {
+      "seat_id": "seat_19",
+      "row": "near_middle",
+      "identity_id": "Harrison Ford",
+      "source_image": "data/MTF_Samples/test/Harrison Ford/Harrison Ford_2.jpg",
+      "bbox": {
+        "x1": 653,
+        "y1": 727,
+        "x2": 695,
+        "y2": 774
+      },
+      "placement": {
+        "alignment": "full_ellipse",
+        "scale": 1.11,
+        "source_pose_deg": {
+          "yaw_deg": 14.2,
+          "pitch_deg": 0.7,
+          "roll_deg": 2.2
+        },
+        "interior_coverage": 1.0,
+        "anchor_error_fraction_of_face_height": 0.1307,
+        "raw_mask_coverage": 0.9898,
+        "max_edge_extension_px": 2.0
+      },
+      "source_image_absolute": "C:\\Users\\zsyur\\OneDrive\\Masaüstü\\project - Kopya\\data\\MTF_Samples\\test\\Harrison Ford\\Harrison Ford_2.jpg",
+      "source_sha256": "a2ccc32d8912c8546cd655ae8a3a2b9b36afcfbddaf8a07eee634eb43b33419e",
+      "identity_previously_used": false
+    },
+    {
+      "seat_id": "seat_20",
+      "row": "near_middle",
+      "identity_id": "Kim Hee-sun",
+      "source_image": "data/MTF_Samples/test/Kim Hee-sun/Kim Hee-sun_2.jpg",
+      "bbox": {
+        "x1": 863,
+        "y1": 738,
+        "x2": 900,
+        "y2": 784
+      },
+      "placement": {
+        "alignment": "full_ellipse",
+        "scale": 1.06,
+        "source_pose_deg": {
+          "yaw_deg": -0.7,
+          "pitch_deg": 4.5,
+          "roll_deg": 4.6
+        },
+        "interior_coverage": 1.0,
+        "anchor_error_fraction_of_face_height": 0.0811,
+        "raw_mask_coverage": 0.9867,
+        "max_edge_extension_px": 3.0
+      },
+      "source_image_absolute": "C:\\Users\\zsyur\\OneDrive\\Masaüstü\\project - Kopya\\data\\MTF_Samples\\test\\Kim Hee-sun\\Kim Hee-sun_2.jpg",
+      "source_sha256": "e2625ed28c3ffcbadab0397783768c3a056daec6684dae1e09d41fdd52bee62f",
+      "identity_previously_used": false
+    },
+    {
+      "seat_id": "seat_21",
+      "row": "near_middle",
+      "identity_id": "Ranbir Kapoor",
+      "source_image": "data/MTF_Samples/test/Ranbir Kapoor/Ranbir Kapoor_1.jpg",
+      "bbox": {
+        "x1": 1047,
+        "y1": 726,
+        "x2": 1084,
+        "y2": 773
+      },
+      "placement": {
+        "alignment": "full_ellipse",
+        "scale": 1.11,
+        "source_pose_deg": {
+          "yaw_deg": 6.9,
+          "pitch_deg": 4.8,
+          "roll_deg": 5.6
+        },
+        "interior_coverage": 1.0,
+        "anchor_error_fraction_of_face_height": 0.0847,
+        "raw_mask_coverage": 0.9645,
+        "max_edge_extension_px": 3.6
+      },
+      "source_image_absolute": "C:\\Users\\zsyur\\OneDrive\\Masaüstü\\project - Kopya\\data\\MTF_Samples\\test\\Ranbir Kapoor\\Ranbir Kapoor_1.jpg",
+      "source_sha256": "5e7c8dd738e39591b6229c944e93ed99aad0b5ed302034639f30885d82d07049",
+      "identity_previously_used": false
+    },
+    {
+      "seat_id": "seat_22",
+      "row": "near_middle",
+      "identity_id": "Daniel Radcliffe",
+      "source_image": "data/MTF_Samples/test/Daniel Radcliffe/Daniel Radcliffe_0.jpg",
+      "bbox": {
+        "x1": 1233,
+        "y1": 729,
+        "x2": 1270,
+        "y2": 775
+      },
+      "placement": {
+        "alignment": "full_ellipse",
+        "scale": 1.11,
+        "source_pose_deg": {
+          "yaw_deg": -4.0,
+          "pitch_deg": 7.9,
+          "roll_deg": -0.1
+        },
+        "interior_coverage": 1.0,
+        "anchor_error_fraction_of_face_height": 0.0934,
+        "raw_mask_coverage": 0.9781,
+        "max_edge_extension_px": 3.6
+      },
+      "source_image_absolute": "C:\\Users\\zsyur\\OneDrive\\Masaüstü\\project - Kopya\\data\\MTF_Samples\\test\\Daniel Radcliffe\\Daniel Radcliffe_0.jpg",
+      "source_sha256": "5703db0b1c9dcd773ec95ee0b2322d2d201ed05ed9c04edc49f3d9047630c032",
+      "identity_previously_used": false
+    },
+    {
+      "seat_id": "seat_23",
+      "row": "near_middle",
+      "identity_id": "Jennifer Connelly",
+      "source_image": "data/MTF_Samples/test/Jennifer Connelly/Jennifer Connelly_0.jpg",
+      "bbox": {
+        "x1": 1417,
+        "y1": 723,
+        "x2": 1455,
+        "y2": 774
+      },
+      "placement": {
+        "alignment": "full_ellipse",
+        "scale": 1.06,
+        "source_pose_deg": {
+          "yaw_deg": -10.2,
+          "pitch_deg": 3.9,
+          "roll_deg": -8.6
+        },
+        "interior_coverage": 1.0,
+        "anchor_error_fraction_of_face_height": 0.0589,
+        "raw_mask_coverage": 0.9987,
+        "max_edge_extension_px": 1.0
+      },
+      "source_image_absolute": "C:\\Users\\zsyur\\OneDrive\\Masaüstü\\project - Kopya\\data\\MTF_Samples\\test\\Jennifer Connelly\\Jennifer Connelly_0.jpg",
+      "source_sha256": "5f194093dc1696fd3b2a9b4084d134b7bcfdeb515b1e9d63f7b86445e152a44b",
+      "identity_previously_used": false
+    },
+    {
+      "seat_id": "seat_24",
+      "row": "near_middle",
+      "identity_id": "Martin Sheen",
+      "source_image": "data/MTF_Samples/test/Martin Sheen/Martin Sheen_0.jpg",
+      "bbox": {
+        "x1": 1608,
+        "y1": 734,
+        "x2": 1649,
+        "y2": 782
+      },
+      "placement": {
+        "alignment": "full_ellipse",
+        "scale": 1.06,
+        "source_pose_deg": {
+          "yaw_deg": 10.8,
+          "pitch_deg": 4.7,
+          "roll_deg": -1.4
+        },
+        "interior_coverage": 1.0,
+        "anchor_error_fraction_of_face_height": 0.142,
+        "raw_mask_coverage": 1.0,
+        "max_edge_extension_px": 0.0
+      },
+      "source_image_absolute": "C:\\Users\\zsyur\\OneDrive\\Masaüstü\\project - Kopya\\data\\MTF_Samples\\test\\Martin Sheen\\Martin Sheen_0.jpg",
+      "source_sha256": "0fa890e9ec6f33c2636a4cdcf5eb7fae4aa57aafa7a6a97dc1ea9e4e3fb4c00e",
+      "identity_previously_used": false
+    },
+    {
+      "seat_id": "seat_25",
+      "row": "near_middle",
+      "identity_id": "Kirsten Dunst",
+      "source_image": "data/MTF_Samples/test/Kirsten Dunst/Kirsten Dunst_0.jpg",
+      "bbox": {
+        "x1": 1800,
+        "y1": 726,
+        "x2": 1838,
+        "y2": 771
+      },
+      "placement": {
+        "alignment": "full_ellipse",
+        "scale": 1.11,
+        "source_pose_deg": {
+          "yaw_deg": 1.3,
+          "pitch_deg": 15.9,
+          "roll_deg": -9.4
+        },
+        "interior_coverage": 1.0,
+        "anchor_error_fraction_of_face_height": 0.1347,
+        "raw_mask_coverage": 0.9782,
+        "max_edge_extension_px": 2.8
+      },
+      "source_image_absolute": "C:\\Users\\zsyur\\OneDrive\\Masaüstü\\project - Kopya\\data\\MTF_Samples\\test\\Kirsten Dunst\\Kirsten Dunst_0.jpg",
+      "source_sha256": "2a466acdb23efbc45ea4a9b5239ae229e56c4cf2650dca8c2999291748dcce7e",
+      "identity_previously_used": false
+    },
+    {
+      "seat_id": "seat_26",
+      "row": "near_middle",
+      "identity_id": "Kerry Washington",
+      "source_image": "data/MTF_Samples/test/Kerry Washington/Kerry Washington_6.jpg",
+      "bbox": {
+        "x1": 2003,
+        "y1": 738,
+        "x2": 2040,
+        "y2": 781
+      },
+      "placement": {
+        "alignment": "full_ellipse",
+        "scale": 1.11,
+        "source_pose_deg": {
+          "yaw_deg": -15.0,
+          "pitch_deg": -2.5,
+          "roll_deg": -8.4
+        },
+        "interior_coverage": 1.0,
+        "anchor_error_fraction_of_face_height": 0.0839,
+        "raw_mask_coverage": 0.9975,
+        "max_edge_extension_px": 1.0
+      },
+      "source_image_absolute": "C:\\Users\\zsyur\\OneDrive\\Masaüstü\\project - Kopya\\data\\MTF_Samples\\test\\Kerry Washington\\Kerry Washington_6.jpg",
+      "source_sha256": "32dd9ab67bb8158eb0c562d21dc2294652cb716d58f7004293fe5da20460adb1",
+      "identity_previously_used": false
+    },
+    {
+      "seat_id": "seat_27",
+      "row": "near_middle",
+      "identity_id": "Kim Go-eun",
+      "source_image": "data/MTF_Samples/test/Kim Go-eun/Kim Go-eun_0.jpg",
+      "bbox": {
+        "x1": 2203,
+        "y1": 738,
+        "x2": 2245,
+        "y2": 785
+      },
+      "placement": {
+        "alignment": "full_ellipse",
+        "scale": 1.11,
+        "source_pose_deg": {
+          "yaw_deg": -14.5,
+          "pitch_deg": -3.2,
+          "roll_deg": -8.1
+        },
+        "interior_coverage": 1.0,
+        "anchor_error_fraction_of_face_height": 0.066,
+        "raw_mask_coverage": 1.0,
+        "max_edge_extension_px": 0.0
+      },
+      "source_image_absolute": "C:\\Users\\zsyur\\OneDrive\\Masaüstü\\project - Kopya\\data\\MTF_Samples\\test\\Kim Go-eun\\Kim Go-eun_0.jpg",
+      "source_sha256": "11da362839a7d2f3af4f78b0a282ce2d487b946a1dcb300beab806e28419c362",
+      "identity_previously_used": false
+    },
+    {
+      "seat_id": "seat_28",
+      "row": "middle",
+      "identity_id": "Ayushmann Khurrana",
+      "source_image": "data/MTF_Samples/test/Ayushmann Khurrana/Ayushmann Khurrana_1.jpg",
+      "bbox": {
+        "x1": 408,
+        "y1": 651,
+        "x2": 443,
+        "y2": 693
+      },
+      "placement": {
+        "alignment": "full_ellipse",
+        "scale": 1.0,
+        "source_pose_deg": {
+          "yaw_deg": -1.1,
+          "pitch_deg": 3.4,
+          "roll_deg": 1.3
+        },
+        "interior_coverage": 1.0,
+        "anchor_error_fraction_of_face_height": 0.0373,
+        "raw_mask_coverage": 0.9701,
+        "max_edge_extension_px": 2.8
+      },
+      "source_image_absolute": "C:\\Users\\zsyur\\OneDrive\\Masaüstü\\project - Kopya\\data\\MTF_Samples\\test\\Ayushmann Khurrana\\Ayushmann Khurrana_1.jpg",
+      "source_sha256": "7992b67574acaa0c93676f9fa7297e521dd5c646a4f1737b0074d6dfa7a18d55",
+      "identity_previously_used": false
+    },
+    {
+      "seat_id": "seat_29",
+      "row": "middle",
+      "identity_id": "Lee Min Ho",
+      "source_image": "data/MTF_Samples/test/Lee Min Ho/Lee Min Ho_10.jpg",
+      "bbox": {
+        "x1": 583,
+        "y1": 656,
+        "x2": 619,
+        "y2": 698
+      },
+      "placement": {
+        "alignment": "full_ellipse",
+        "scale": 1.0,
+        "source_pose_deg": {
+          "yaw_deg": -1.7,
+          "pitch_deg": -0.9,
+          "roll_deg": -2.7
+        },
+        "interior_coverage": 1.0,
+        "anchor_error_fraction_of_face_height": 0.0568,
+        "raw_mask_coverage": 0.9721,
+        "max_edge_extension_px": 3.0
+      },
+      "source_image_absolute": "C:\\Users\\zsyur\\OneDrive\\Masaüstü\\project - Kopya\\data\\MTF_Samples\\test\\Lee Min Ho\\Lee Min Ho_10.jpg",
+      "source_sha256": "2c2845cbc7a3f77f834444424794c6d7f4976af4e21a1ceb10aa19519d64d25b",
+      "identity_previously_used": false
+    },
+    {
+      "seat_id": "seat_30",
+      "row": "middle",
+      "identity_id": "Clint Eastwood",
+      "source_image": "data/MTF_Samples/test/Clint Eastwood/Clint Eastwood_2.jpg",
+      "bbox": {
+        "x1": 761,
+        "y1": 659,
+        "x2": 792,
+        "y2": 696
+      },
+      "placement": {
+        "alignment": "full_ellipse",
+        "scale": 1.06,
+        "source_pose_deg": {
+          "yaw_deg": -8.8,
+          "pitch_deg": 15.8,
+          "roll_deg": -3.2
+        },
+        "interior_coverage": 1.0,
+        "anchor_error_fraction_of_face_height": 0.0885,
+        "raw_mask_coverage": 1.0,
+        "max_edge_extension_px": 0.0
+      },
+      "source_image_absolute": "C:\\Users\\zsyur\\OneDrive\\Masaüstü\\project - Kopya\\data\\MTF_Samples\\test\\Clint Eastwood\\Clint Eastwood_2.jpg",
+      "source_sha256": "3bf2b81ad7cf6c5cdb4d72836a9c70c920e32c6a29f7e2082adfdceb3fd6a1d5",
+      "identity_previously_used": false
+    },
+    {
+      "seat_id": "seat_31",
+      "row": "middle",
+      "identity_id": "Nicole Kidman",
+      "source_image": "data/MTF_Samples/test/Nicole Kidman/Nicole Kidman_2.jpg",
+      "bbox": {
+        "x1": 927,
+        "y1": 651,
+        "x2": 958,
+        "y2": 689
+      },
+      "placement": {
+        "alignment": "full_ellipse",
+        "scale": 1.06,
+        "source_pose_deg": {
+          "yaw_deg": -4.9,
+          "pitch_deg": 16.7,
+          "roll_deg": 2.7
+        },
+        "interior_coverage": 1.0,
+        "anchor_error_fraction_of_face_height": 0.0749,
+        "raw_mask_coverage": 1.0,
+        "max_edge_extension_px": 0.0
+      },
+      "source_image_absolute": "C:\\Users\\zsyur\\OneDrive\\Masaüstü\\project - Kopya\\data\\MTF_Samples\\test\\Nicole Kidman\\Nicole Kidman_2.jpg",
+      "source_sha256": "0141aede70d7ee83365b3fc62bffe8c9edaa0f027c2bd254c465260c864e1c2f",
+      "identity_previously_used": false
+    },
+    {
+      "seat_id": "seat_32",
+      "row": "middle",
+      "identity_id": "Aamir Khan",
+      "source_image": "data/MTF_Samples/test/Aamir Khan/Aamir Khan_1.jpg",
+      "bbox": {
+        "x1": 1091,
+        "y1": 649,
+        "x2": 1121,
+        "y2": 687
+      },
+      "placement": {
+        "alignment": "landmarks",
+        "scale": 1.14,
+        "source_pose_deg": {
+          "yaw_deg": -6.2,
+          "pitch_deg": 13.1,
+          "roll_deg": -6.4
+        },
+        "interior_coverage": 1.0,
+        "anchor_error_fraction_of_face_height": 0.0524,
+        "raw_mask_coverage": 0.9709,
+        "max_edge_extension_px": 2.8
+      },
+      "source_image_absolute": "C:\\Users\\zsyur\\OneDrive\\Masaüstü\\project - Kopya\\data\\MTF_Samples\\test\\Aamir Khan\\Aamir Khan_1.jpg",
+      "source_sha256": "c4a6cf8b7d4b612856babd37f14e887b3f4a04914e678d1cfbb75452ab8f80e8",
+      "identity_previously_used": false
+    },
+    {
+      "seat_id": "seat_33",
+      "row": "middle",
+      "identity_id": "Han Hyo-joo",
+      "source_image": "data/MTF_Samples/test/Han Hyo-joo/Han Hyo-joo_6.jpg",
+      "bbox": {
+        "x1": 1253,
+        "y1": 655,
+        "x2": 1284,
+        "y2": 692
+      },
+      "placement": {
+        "alignment": "full_ellipse",
+        "scale": 1.06,
+        "source_pose_deg": {
+          "yaw_deg": 4.8,
+          "pitch_deg": -8.8,
+          "roll_deg": 4.0
+        },
+        "interior_coverage": 1.0,
+        "anchor_error_fraction_of_face_height": 0.0831,
+        "raw_mask_coverage": 1.0,
+        "max_edge_extension_px": 0.0
+      },
+      "source_image_absolute": "C:\\Users\\zsyur\\OneDrive\\Masaüstü\\project - Kopya\\data\\MTF_Samples\\test\\Han Hyo-joo\\Han Hyo-joo_6.jpg",
+      "source_sha256": "b7c07bacb812601b926f8997c1f74285878f59fd52efad5e742b938c9428e330",
+      "identity_previously_used": false
+    },
+    {
+      "seat_id": "seat_34",
+      "row": "middle",
+      "identity_id": "Tang Wei",
+      "source_image": "data/MTF_Samples/test/Tang Wei/Tang Wei_1.jpg",
+      "bbox": {
+        "x1": 1404,
+        "y1": 656,
+        "x2": 1435,
+        "y2": 692
+      },
+      "placement": {
+        "alignment": "landmarks",
+        "scale": 1.14,
+        "source_pose_deg": {
+          "yaw_deg": -6.2,
+          "pitch_deg": 5.0,
+          "roll_deg": 0.8
+        },
+        "interior_coverage": 1.0,
+        "anchor_error_fraction_of_face_height": 0.0505,
+        "raw_mask_coverage": 0.9572,
+        "max_edge_extension_px": 4.39
+      },
+      "source_image_absolute": "C:\\Users\\zsyur\\OneDrive\\Masaüstü\\project - Kopya\\data\\MTF_Samples\\test\\Tang Wei\\Tang Wei_1.jpg",
+      "source_sha256": "1a84614f00368e0dd603045c5d65ba1f8e70709409439293bf17d0273e779f81",
+      "identity_previously_used": false
+    },
+    {
+      "seat_id": "seat_35",
+      "row": "middle",
+      "identity_id": "Jung Yu-mi",
+      "source_image": "data/MTF_Samples/test/Jung Yu-mi/Jung Yu-mi_0.jpg",
+      "bbox": {
+        "x1": 1570,
+        "y1": 654,
+        "x2": 1599,
+        "y2": 691
+      },
+      "placement": {
+        "alignment": "full_ellipse",
+        "scale": 1.11,
+        "source_pose_deg": {
+          "yaw_deg": -1.9,
+          "pitch_deg": 2.4,
+          "roll_deg": 5.9
+        },
+        "interior_coverage": 1.0,
+        "anchor_error_fraction_of_face_height": 0.0629,
+        "raw_mask_coverage": 0.9779,
+        "max_edge_extension_px": 3.0
+      },
+      "source_image_absolute": "C:\\Users\\zsyur\\OneDrive\\Masaüstü\\project - Kopya\\data\\MTF_Samples\\test\\Jung Yu-mi\\Jung Yu-mi_0.jpg",
+      "source_sha256": "17200fcde8a9660a3c84e3c1559533fdccd781358764a26755889af0e8b61a48",
+      "identity_previously_used": false
+    },
+    {
+      "seat_id": "seat_36",
+      "row": "middle",
+      "identity_id": "Kang Ha-neul",
+      "source_image": "data/MTF_Samples/test/Kang Ha-neul/Kang Ha-neul_4.jpg",
+      "bbox": {
+        "x1": 1739,
+        "y1": 655,
+        "x2": 1770,
+        "y2": 690
+      },
+      "placement": {
+        "alignment": "full_ellipse",
+        "scale": 1.0,
+        "source_pose_deg": {
+          "yaw_deg": -3.7,
+          "pitch_deg": 2.2,
+          "roll_deg": 2.8
+        },
+        "interior_coverage": 1.0,
+        "anchor_error_fraction_of_face_height": 0.0324,
+        "raw_mask_coverage": 0.967,
+        "max_edge_extension_px": 3.0
+      },
+      "source_image_absolute": "C:\\Users\\zsyur\\OneDrive\\Masaüstü\\project - Kopya\\data\\MTF_Samples\\test\\Kang Ha-neul\\Kang Ha-neul_4.jpg",
+      "source_sha256": "e8965a3d42093e27fc34f9c9f28ddad94910cc9be1939513912e04cd10015ff4",
+      "identity_previously_used": false
+    },
+    {
+      "seat_id": "seat_37",
+      "row": "middle",
+      "identity_id": "Chris Rock",
+      "source_image": "data/MTF_Samples/test/Chris Rock/Chris Rock_0.jpg",
+      "bbox": {
+        "x1": 1909,
+        "y1": 654,
+        "x2": 1944,
+        "y2": 693
+      },
+      "placement": {
+        "alignment": "full_ellipse",
+        "scale": 1.11,
+        "source_pose_deg": {
+          "yaw_deg": 6.4,
+          "pitch_deg": -4.9,
+          "roll_deg": 2.2
+        },
+        "interior_coverage": 1.0,
+        "anchor_error_fraction_of_face_height": 0.0929,
+        "raw_mask_coverage": 0.9935,
+        "max_edge_extension_px": 1.4
+      },
+      "source_image_absolute": "C:\\Users\\zsyur\\OneDrive\\Masaüstü\\project - Kopya\\data\\MTF_Samples\\test\\Chris Rock\\Chris Rock_0.jpg",
+      "source_sha256": "2c674d4dc3a6a82a2bfa524444b59405a351ce8332370c98af0e797d86367a1b",
+      "identity_previously_used": false
+    },
+    {
+      "seat_id": "seat_38",
+      "row": "middle",
+      "identity_id": "Denzel Washington",
+      "source_image": "data/MTF_Samples/test/Denzel Washington/Denzel Washington_1.jpg",
+      "bbox": {
+        "x1": 2092,
+        "y1": 650,
+        "x2": 2129,
+        "y2": 691
+      },
+      "placement": {
+        "alignment": "full_ellipse",
+        "scale": 1.11,
+        "source_pose_deg": {
+          "yaw_deg": -5.6,
+          "pitch_deg": 7.7,
+          "roll_deg": 0.2
+        },
+        "interior_coverage": 1.0,
+        "anchor_error_fraction_of_face_height": 0.0882,
+        "raw_mask_coverage": 0.9865,
+        "max_edge_extension_px": 2.2
+      },
+      "source_image_absolute": "C:\\Users\\zsyur\\OneDrive\\Masaüstü\\project - Kopya\\data\\MTF_Samples\\test\\Denzel Washington\\Denzel Washington_1.jpg",
+      "source_sha256": "502e75e9acf43a634e6aa888c698c12570f935e3a1947d18f811245bab85719f",
+      "identity_previously_used": false
+    },
+    {
+      "seat_id": "seat_39",
+      "row": "middle",
+      "identity_id": "Keke Palmer",
+      "source_image": "data/MTF_Samples/test/Keke Palmer/Keke Palmer_1.jpg",
+      "bbox": {
+        "x1": 2280,
+        "y1": 652,
+        "x2": 2313,
+        "y2": 692
+      },
+      "placement": {
+        "alignment": "full_ellipse",
+        "scale": 1.11,
+        "source_pose_deg": {
+          "yaw_deg": -8.0,
+          "pitch_deg": 16.5,
+          "roll_deg": -1.0
+        },
+        "interior_coverage": 1.0,
+        "anchor_error_fraction_of_face_height": 0.1117,
+        "raw_mask_coverage": 0.983,
+        "max_edge_extension_px": 2.0
+      },
+      "source_image_absolute": "C:\\Users\\zsyur\\OneDrive\\Masaüstü\\project - Kopya\\data\\MTF_Samples\\test\\Keke Palmer\\Keke Palmer_1.jpg",
+      "source_sha256": "3358ac83d6400c75f417c4e07db01522a194918c95e232ef98a245c7aa1e9ef2",
+      "identity_previously_used": false
+    },
+    {
+      "seat_id": "seat_40",
+      "row": "far_middle",
+      "identity_id": "Andrew Garfield",
+      "source_image": "data/MTF_Samples/test/Andrew Garfield/Andrew Garfield_0.jpg",
+      "bbox": {
+        "x1": 682,
+        "y1": 593,
+        "x2": 709,
+        "y2": 628
+      },
+      "placement": {
+        "alignment": "full_ellipse",
+        "scale": 1.11,
+        "source_pose_deg": {
+          "yaw_deg": -7.7,
+          "pitch_deg": 6.9,
+          "roll_deg": -7.9
+        },
+        "interior_coverage": 1.0,
+        "anchor_error_fraction_of_face_height": 0.0813,
+        "raw_mask_coverage": 0.9766,
+        "max_edge_extension_px": 2.8
+      },
+      "source_image_absolute": "C:\\Users\\zsyur\\OneDrive\\Masaüstü\\project - Kopya\\data\\MTF_Samples\\test\\Andrew Garfield\\Andrew Garfield_0.jpg",
+      "source_sha256": "10260b8d7908a21f3660eb81df0a0eeb8cfd864fa42e49c436de13a8245d83e4",
+      "identity_previously_used": false
+    },
+    {
+      "seat_id": "seat_41",
+      "row": "far_middle",
+      "identity_id": "Neha Sharma",
+      "source_image": "data/MTF_Samples/test/Neha Sharma/Neha Sharma_0.jpg",
+      "bbox": {
+        "x1": 829,
+        "y1": 598,
+        "x2": 855,
+        "y2": 629
+      },
+      "placement": {
+        "alignment": "full_ellipse",
+        "scale": 1.11,
+        "source_pose_deg": {
+          "yaw_deg": 0.2,
+          "pitch_deg": 19.0,
+          "roll_deg": -5.8
+        },
+        "interior_coverage": 1.0,
+        "anchor_error_fraction_of_face_height": 0.0909,
+        "raw_mask_coverage": 1.0,
+        "max_edge_extension_px": 0.0
+      },
+      "source_image_absolute": "C:\\Users\\zsyur\\OneDrive\\Masaüstü\\project - Kopya\\data\\MTF_Samples\\test\\Neha Sharma\\Neha Sharma_0.jpg",
+      "source_sha256": "589aca77fff70c713afd40348727083f9c522f46ee0a4e993a5b3fc837b420f4",
+      "identity_previously_used": false
+    },
+    {
+      "seat_id": "seat_42",
+      "row": "far_middle",
+      "identity_id": "Rakul Preet Singh",
+      "source_image": "data/MTF_Samples/test/Rakul Preet Singh/Rakul Preet Singh_0.jpg",
+      "bbox": {
+        "x1": 971,
+        "y1": 594,
+        "x2": 1003,
+        "y2": 637
+      },
+      "placement": {
+        "alignment": "full_ellipse",
+        "scale": 1.11,
+        "source_pose_deg": {
+          "yaw_deg": 5.2,
+          "pitch_deg": 8.8,
+          "roll_deg": 0.5
+        },
+        "interior_coverage": 1.0,
+        "anchor_error_fraction_of_face_height": 0.0943,
+        "raw_mask_coverage": 0.9749,
+        "max_edge_extension_px": 2.0
+      },
+      "source_image_absolute": "C:\\Users\\zsyur\\OneDrive\\Masaüstü\\project - Kopya\\data\\MTF_Samples\\test\\Rakul Preet Singh\\Rakul Preet Singh_0.jpg",
+      "source_sha256": "18e1955247aab5f814ec3a6198ced5b6a1aaca37aaad6c1beafa49aa9f12729c",
+      "identity_previously_used": false
+    },
+    {
+      "seat_id": "seat_43",
+      "row": "far_middle",
+      "identity_id": "Lee Da-hae",
+      "source_image": "data/MTF_Samples/test/Lee Da-hae/Lee Da-hae_0.jpg",
+      "bbox": {
+        "x1": 1126,
+        "y1": 599,
+        "x2": 1152,
+        "y2": 630
+      },
+      "placement": {
+        "alignment": "full_ellipse",
+        "scale": 1.11,
+        "source_pose_deg": {
+          "yaw_deg": -11.5,
+          "pitch_deg": 4.9,
+          "roll_deg": -9.3
+        },
+        "interior_coverage": 1.0,
+        "anchor_error_fraction_of_face_height": 0.0728,
+        "raw_mask_coverage": 1.0,
+        "max_edge_extension_px": 0.0
+      },
+      "source_image_absolute": "C:\\Users\\zsyur\\OneDrive\\Masaüstü\\project - Kopya\\data\\MTF_Samples\\test\\Lee Da-hae\\Lee Da-hae_0.jpg",
+      "source_sha256": "6ea16a721dff91ffc6b2c15b567e53c6d35535769625e1afe835485a21090273",
+      "identity_previously_used": false
+    },
+    {
+      "seat_id": "seat_44",
+      "row": "far_middle",
+      "identity_id": "Irrfan Khan",
+      "source_image": "data/MTF_Samples/test/Irrfan Khan/Irrfan Khan_0.jpg",
+      "bbox": {
+        "x1": 1266,
+        "y1": 599,
+        "x2": 1293,
+        "y2": 629
+      },
+      "placement": {
+        "alignment": "full_ellipse",
+        "scale": 1.06,
+        "source_pose_deg": {
+          "yaw_deg": 6.8,
+          "pitch_deg": 3.1,
+          "roll_deg": 1.3
+        },
+        "interior_coverage": 1.0,
+        "anchor_error_fraction_of_face_height": 0.0666,
+        "raw_mask_coverage": 0.9834,
+        "max_edge_extension_px": 1.0
+      },
+      "source_image_absolute": "C:\\Users\\zsyur\\OneDrive\\Masaüstü\\project - Kopya\\data\\MTF_Samples\\test\\Irrfan Khan\\Irrfan Khan_0.jpg",
+      "source_sha256": "47692151160ab6e69c888fae84c0a7da1cd6679ef41339cd5e8e3f11114dd6db",
+      "identity_previously_used": false
+    },
+    {
+      "seat_id": "seat_45",
+      "row": "far_middle",
+      "identity_id": "Samuel L. Jackson",
+      "source_image": "data/MTF_Samples/test/Samuel L. Jackson/Samuel L. Jackson_0.jpg",
+      "bbox": {
+        "x1": 1663,
+        "y1": 623,
+        "x2": 1689,
+        "y2": 654
+      },
+      "placement": {
+        "alignment": "full_ellipse",
+        "scale": 1.11,
+        "source_pose_deg": {
+          "yaw_deg": 8.1,
+          "pitch_deg": 1.6,
+          "roll_deg": 14.6
+        },
+        "interior_coverage": 1.0,
+        "anchor_error_fraction_of_face_height": 0.1101,
+        "raw_mask_coverage": 0.9394,
+        "max_edge_extension_px": 3.0
+      },
+      "source_image_absolute": "C:\\Users\\zsyur\\OneDrive\\Masaüstü\\project - Kopya\\data\\MTF_Samples\\test\\Samuel L. Jackson\\Samuel L. Jackson_0.jpg",
+      "source_sha256": "b024ecb54563a4dbe137fc79e8f3af9727c5372382f07599921b0e56dc881313",
+      "identity_previously_used": false
+    },
+    {
+      "seat_id": "seat_46",
+      "row": "far_middle",
+      "identity_id": "Disha Patani",
+      "source_image": "data/MTF_Samples/test/Disha Patani/Disha Patani_0.jpg",
+      "bbox": {
+        "x1": 1542,
+        "y1": 596,
+        "x2": 1572,
+        "y2": 632
+      },
+      "placement": {
+        "alignment": "full_ellipse",
+        "scale": 1.11,
+        "source_pose_deg": {
+          "yaw_deg": 2.8,
+          "pitch_deg": 12.9,
+          "roll_deg": 7.3
+        },
+        "interior_coverage": 1.0,
+        "anchor_error_fraction_of_face_height": 0.0714,
+        "raw_mask_coverage": 0.9878,
+        "max_edge_extension_px": 2.0
+      },
+      "source_image_absolute": "C:\\Users\\zsyur\\OneDrive\\Masaüstü\\project - Kopya\\data\\MTF_Samples\\test\\Disha Patani\\Disha Patani_0.jpg",
+      "source_sha256": "8a1a677e1ab113a3d02ad5aab7fca3c2e6c363bea7728c11d2a2c3e6f8b6651d",
+      "identity_previously_used": false
+    },
+    {
+      "seat_id": "seat_47",
+      "row": "far_middle",
+      "identity_id": "Sean Connery",
+      "source_image": "data/MTF_Samples/test/Sean Connery/Sean Connery_1.jpg",
+      "bbox": {
+        "x1": 1690,
+        "y1": 591,
+        "x2": 1718,
+        "y2": 624
+      },
+      "placement": {
+        "alignment": "full_ellipse",
+        "scale": 1.11,
+        "source_pose_deg": {
+          "yaw_deg": 3.3,
+          "pitch_deg": 7.2,
+          "roll_deg": 5.0
+        },
+        "interior_coverage": 1.0,
+        "anchor_error_fraction_of_face_height": 0.0513,
+        "raw_mask_coverage": 0.9731,
+        "max_edge_extension_px": 3.0
+      },
+      "source_image_absolute": "C:\\Users\\zsyur\\OneDrive\\Masaüstü\\project - Kopya\\data\\MTF_Samples\\test\\Sean Connery\\Sean Connery_1.jpg",
+      "source_sha256": "a89cdf325220fff7c4f721a55650f10f0133d45d142f6709c9c6bc46150c7250",
+      "identity_previously_used": false
+    },
+    {
+      "seat_id": "seat_48",
+      "row": "far_middle",
+      "identity_id": "Akshay Kumar",
+      "source_image": "data/MTF_Samples/test/Akshay Kumar/Akshay Kumar_2.jpg",
+      "bbox": {
+        "x1": 1838,
+        "y1": 595,
+        "x2": 1869,
+        "y2": 633
+      },
+      "placement": {
+        "alignment": "full_ellipse",
+        "scale": 1.11,
+        "source_pose_deg": {
+          "yaw_deg": -9.1,
+          "pitch_deg": 7.6,
+          "roll_deg": -4.8
+        },
+        "interior_coverage": 1.0,
+        "anchor_error_fraction_of_face_height": 0.0814,
+        "raw_mask_coverage": 1.0,
+        "max_edge_extension_px": 0.0
+      },
+      "source_image_absolute": "C:\\Users\\zsyur\\OneDrive\\Masaüstü\\project - Kopya\\data\\MTF_Samples\\test\\Akshay Kumar\\Akshay Kumar_2.jpg",
+      "source_sha256": "ae046b9504642af131f1cebcde9fccc297dc2224503ae05586c28160e4b75edf",
+      "identity_previously_used": false
+    },
+    {
+      "seat_id": "seat_49",
+      "row": "far_middle",
+      "identity_id": "Yami Gautam",
+      "source_image": "data/MTF_Samples/test/Yami Gautam/Yami Gautam_0.jpg",
+      "bbox": {
+        "x1": 1996,
+        "y1": 597,
+        "x2": 2028,
+        "y2": 635
+      },
+      "placement": {
+        "alignment": "full_ellipse",
+        "scale": 1.11,
+        "source_pose_deg": {
+          "yaw_deg": -11.1,
+          "pitch_deg": 7.0,
+          "roll_deg": 3.6
+        },
+        "interior_coverage": 1.0,
+        "anchor_error_fraction_of_face_height": 0.1304,
+        "raw_mask_coverage": 0.9614,
+        "max_edge_extension_px": 4.0
+      },
+      "source_image_absolute": "C:\\Users\\zsyur\\OneDrive\\Masaüstü\\project - Kopya\\data\\MTF_Samples\\test\\Yami Gautam\\Yami Gautam_0.jpg",
+      "source_sha256": "8f9c239f85725b6402ba65c54d9cd1374bdbcbfcf7506eb6ba35632575ea9dcb",
+      "identity_previously_used": false
+    },
+    {
+      "seat_id": "seat_50",
+      "row": "back_middle",
+      "identity_id": "Saif Ali Khan",
+      "source_image": "data/MTF_Samples/test/Saif Ali Khan/Saif Ali Khan_1.jpg",
+      "bbox": {
+        "x1": 620,
+        "y1": 542,
+        "x2": 650,
+        "y2": 577
+      },
+      "placement": {
+        "alignment": "full_ellipse",
+        "scale": 1.11,
+        "source_pose_deg": {
+          "yaw_deg": -4.0,
+          "pitch_deg": 11.7,
+          "roll_deg": 0.0
+        },
+        "interior_coverage": 1.0,
+        "anchor_error_fraction_of_face_height": 0.0791,
+        "raw_mask_coverage": 0.9909,
+        "max_edge_extension_px": 2.0
+      },
+      "source_image_absolute": "C:\\Users\\zsyur\\OneDrive\\Masaüstü\\project - Kopya\\data\\MTF_Samples\\test\\Saif Ali Khan\\Saif Ali Khan_1.jpg",
+      "source_sha256": "721b1ac1174412ac61eb3bb9300233253ca4ec7c1bb8f441ef78c49bbb01dd1f",
+      "identity_previously_used": false
+    },
+    {
+      "seat_id": "seat_51",
+      "row": "back_middle",
+      "identity_id": "Angela Lansbury",
+      "source_image": "data/MTF_Samples/test/Angela Lansbury/Angela Lansbury_1.jpg",
+      "bbox": {
+        "x1": 750,
+        "y1": 545,
+        "x2": 777,
+        "y2": 578
+      },
+      "placement": {
+        "alignment": "full_ellipse",
+        "scale": 1.11,
+        "source_pose_deg": {
+          "yaw_deg": 9.3,
+          "pitch_deg": 9.7,
+          "roll_deg": -0.5
+        },
+        "interior_coverage": 1.0,
+        "anchor_error_fraction_of_face_height": 0.1155,
+        "raw_mask_coverage": 0.9869,
+        "max_edge_extension_px": 1.0
+      },
+      "source_image_absolute": "C:\\Users\\zsyur\\OneDrive\\Masaüstü\\project - Kopya\\data\\MTF_Samples\\test\\Angela Lansbury\\Angela Lansbury_1.jpg",
+      "source_sha256": "c0c6f7e205d76a964eea5d13e960ac707d9ec4bfceadb7c9a9a32dfdb2f1551d",
+      "identity_previously_used": false
+    },
+    {
+      "seat_id": "seat_52",
+      "row": "back_middle",
+      "identity_id": "Gong Hyo-jin",
+      "source_image": "data/MTF_Samples/test/Gong Hyo-jin/Gong Hyo-jin_9.jpg",
+      "bbox": {
+        "x1": 1135,
+        "y1": 554,
+        "x2": 1161,
+        "y2": 585
+      },
+      "placement": {
+        "alignment": "full_ellipse",
+        "scale": 1.11,
+        "source_pose_deg": {
+          "yaw_deg": -15.4,
+          "pitch_deg": 7.0,
+          "roll_deg": -6.9
+        },
+        "interior_coverage": 1.0,
+        "anchor_error_fraction_of_face_height": 0.1325,
+        "raw_mask_coverage": 0.9965,
+        "max_edge_extension_px": 1.0
+      },
+      "source_image_absolute": "C:\\Users\\zsyur\\OneDrive\\Masaüstü\\project - Kopya\\data\\MTF_Samples\\test\\Gong Hyo-jin\\Gong Hyo-jin_9.jpg",
+      "source_sha256": "853abcb018e451bb2822799eba0800f57aa35133e143cc0dfa3d24c81a340c7c",
+      "identity_previously_used": false
+    },
+    {
+      "seat_id": "seat_53",
+      "row": "back_middle",
+      "identity_id": "Donald Sutherland",
+      "source_image": "data/MTF_Samples/test/Donald Sutherland/Donald Sutherland_0.jpg",
+      "bbox": {
+        "x1": 1272,
+        "y1": 552,
+        "x2": 1297,
+        "y2": 582
+      },
+      "placement": {
+        "alignment": "full_ellipse",
+        "scale": 1.11,
+        "source_pose_deg": {
+          "yaw_deg": 6.5,
+          "pitch_deg": 17.3,
+          "roll_deg": 7.0
+        },
+        "interior_coverage": 1.0,
+        "anchor_error_fraction_of_face_height": 0.1021,
+        "raw_mask_coverage": 0.9675,
+        "max_edge_extension_px": 2.8
+      },
+      "source_image_absolute": "C:\\Users\\zsyur\\OneDrive\\Masaüstü\\project - Kopya\\data\\MTF_Samples\\test\\Donald Sutherland\\Donald Sutherland_0.jpg",
+      "source_sha256": "eecd65ab2e6bc85f93a5956d724d2e6078383c65b8e66b788c4fe52ce0dfecea",
+      "identity_previously_used": false
+    },
+    {
+      "seat_id": "seat_54",
+      "row": "back_middle",
+      "identity_id": "Ko So-young",
+      "source_image": "data/MTF_Samples/test/Ko So-young/Ko So-young_1.jpg",
+      "bbox": {
+        "x1": 1405,
+        "y1": 596,
+        "x2": 1432,
+        "y2": 628
+      },
+      "placement": {
+        "alignment": "full_ellipse",
+        "scale": 1.06,
+        "source_pose_deg": {
+          "yaw_deg": -12.1,
+          "pitch_deg": -2.0,
+          "roll_deg": -11.0
+        },
+        "interior_coverage": 1.0,
+        "anchor_error_fraction_of_face_height": 0.1059,
+        "raw_mask_coverage": 0.9938,
+        "max_edge_extension_px": 1.0
+      },
+      "source_image_absolute": "C:\\Users\\zsyur\\OneDrive\\Masaüstü\\project - Kopya\\data\\MTF_Samples\\test\\Ko So-young\\Ko So-young_1.jpg",
+      "source_sha256": "1fdd3911e445f618eed88dbcad1648a673042515f5500d5a3179f247b7519bb1",
+      "identity_previously_used": false
+    },
+    {
+      "seat_id": "seat_55",
+      "row": "back_middle",
+      "identity_id": "Kim Hye-ja",
+      "source_image": "data/MTF_Samples/test/Kim Hye-ja/Kim Hye-ja_0.jpg",
+      "bbox": {
+        "x1": 1511,
+        "y1": 550,
+        "x2": 1539,
+        "y2": 583
+      },
+      "placement": {
+        "alignment": "full_ellipse",
+        "scale": 1.06,
+        "source_pose_deg": {
+          "yaw_deg": -10.2,
+          "pitch_deg": 8.4,
+          "roll_deg": 4.2
+        },
+        "interior_coverage": 1.0,
+        "anchor_error_fraction_of_face_height": 0.1232,
+        "raw_mask_coverage": 0.9915,
+        "max_edge_extension_px": 1.0
+      },
+      "source_image_absolute": "C:\\Users\\zsyur\\OneDrive\\Masaüstü\\project - Kopya\\data\\MTF_Samples\\test\\Kim Hye-ja\\Kim Hye-ja_0.jpg",
+      "source_sha256": "b17cf520f5825b63006cdd165239da30dd00bcf999d9260a2205497e5c86e1b3",
+      "identity_previously_used": false
+    },
+    {
+      "seat_id": "seat_56",
+      "row": "back_middle",
+      "identity_id": "Lee Seung-gi",
+      "source_image": "data/MTF_Samples/test/Lee Seung-gi/Lee Seung-gi_5.jpg",
+      "bbox": {
+        "x1": 1635,
+        "y1": 551,
+        "x2": 1661,
+        "y2": 583
+      },
+      "placement": {
+        "alignment": "full_ellipse",
+        "scale": 1.11,
+        "source_pose_deg": {
+          "yaw_deg": 8.8,
+          "pitch_deg": 9.6,
+          "roll_deg": 10.7
+        },
+        "interior_coverage": 1.0,
+        "anchor_error_fraction_of_face_height": 0.0968,
+        "raw_mask_coverage": 0.99,
+        "max_edge_extension_px": 1.0
+      },
+      "source_image_absolute": "C:\\Users\\zsyur\\OneDrive\\Masaüstü\\project - Kopya\\data\\MTF_Samples\\test\\Lee Seung-gi\\Lee Seung-gi_5.jpg",
+      "source_sha256": "898ee68ac7ba7b246606b864555a2d1dffa324fc5c20f855866075f8c5a60874",
+      "identity_previously_used": false
+    },
+    {
+      "seat_id": "seat_57",
+      "row": "back",
+      "identity_id": "Im Ye-jin",
+      "source_image": "data/MTF_Samples/test/Im Ye-jin/Im Ye-jin_0.jpg",
+      "bbox": {
+        "x1": 1161,
+        "y1": 514,
+        "x2": 1184,
+        "y2": 543
+      },
+      "placement": {
+        "alignment": "full_ellipse",
+        "scale": 1.11,
+        "source_pose_deg": {
+          "yaw_deg": 11.2,
+          "pitch_deg": 5.1,
+          "roll_deg": -8.5
+        },
+        "interior_coverage": 1.0,
+        "anchor_error_fraction_of_face_height": 0.0871,
+        "raw_mask_coverage": 0.9981,
+        "max_edge_extension_px": 1.0
+      },
+      "source_image_absolute": "C:\\Users\\zsyur\\OneDrive\\Masaüstü\\project - Kopya\\data\\MTF_Samples\\test\\Im Ye-jin\\Im Ye-jin_0.jpg",
+      "source_sha256": "25a2f5eac5d34b8672b462aa08663872245f27a9de3b25191c8700bbede7a18a",
+      "identity_previously_used": false
+    },
+    {
+      "seat_id": "seat_58",
+      "row": "back",
+      "identity_id": "Ranveer Singh Bhavnani",
+      "source_image": "data/MTF_Samples/test/Ranveer Singh Bhavnani/Ranveer Singh Bhavnani_0.jpg",
+      "bbox": {
+        "x1": 1270,
+        "y1": 513,
+        "x2": 1293,
+        "y2": 542
+      },
+      "placement": {
+        "alignment": "full_ellipse",
+        "scale": 1.11,
+        "source_pose_deg": {
+          "yaw_deg": 3.8,
+          "pitch_deg": 0.5,
+          "roll_deg": 9.9
+        },
+        "interior_coverage": 1.0,
+        "anchor_error_fraction_of_face_height": 0.084,
+        "raw_mask_coverage": 0.9759,
+        "max_edge_extension_px": 2.8
+      },
+      "source_image_absolute": "C:\\Users\\zsyur\\OneDrive\\Masaüstü\\project - Kopya\\data\\MTF_Samples\\test\\Ranveer Singh Bhavnani\\Ranveer Singh Bhavnani_0.jpg",
+      "source_sha256": "ad416ae307063d1207751337cadc83c6ed3ce12af04cfb03d3cba6b309b11ac5",
+      "identity_previously_used": false
+    },
+    {
+      "seat_id": "seat_59",
+      "row": "back",
+      "identity_id": "Pooja Hegde",
+      "source_image": "data/MTF_Samples/test/Pooja Hegde/Pooja Hegde_0.jpg",
+      "bbox": {
+        "x1": 1387,
+        "y1": 516,
+        "x2": 1414,
+        "y2": 555
+      },
+      "placement": {
+        "alignment": "full_ellipse",
+        "scale": 1.11,
+        "source_pose_deg": {
+          "yaw_deg": 14.8,
+          "pitch_deg": 9.9,
+          "roll_deg": 13.6
+        },
+        "interior_coverage": 1.0,
+        "anchor_error_fraction_of_face_height": 0.1576,
+        "raw_mask_coverage": 0.9749,
+        "max_edge_extension_px": 2.0
+      },
+      "source_image_absolute": "C:\\Users\\zsyur\\OneDrive\\Masaüstü\\project - Kopya\\data\\MTF_Samples\\test\\Pooja Hegde\\Pooja Hegde_0.jpg",
+      "source_sha256": "c9e94fcc1992a6411688365cd98583b4d5ec7841bc3dfebab1ed409a8990ff12",
+      "identity_previously_used": false
+    }
+  ]
+}

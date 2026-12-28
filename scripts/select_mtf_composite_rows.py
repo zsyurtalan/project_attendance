@@ -14,7 +14,7 @@ import numpy as np
 from render_mtf_composite import ARCHIVE, ROOT, SOURCE_LIST, load_placement_engine, read_image
 
 
-PROMPTS = ROOT / "data" / "raw" / "MTF_face_recognition" / "Prompts" / "test"
+PROMPTS = ROOT / "data" / "MTF_Samples" / "Prompts" / "test"
 ROWS = (
     (("seat_01", "male"), ("seat_02", "female"), ("seat_03", "female")),
     (("seat_04", "male"), ("seat_05", "male"), ("seat_06", "female")),
@@ -37,6 +37,43 @@ def load_photo_pools():
             fields = prompt.read_text(encoding="utf-8-sig").strip().split(",")
             if len(fields) > 1:
                 pools[fields[1].strip().casefold()][identity] = photos
+
+    # Curated local fallback for the identities used in classroom_09. The current
+    # MTF_Samples tree has no Prompts/test directory, so preserve gender matching
+    # without creating another dataset folder.
+    gender_by_identity = {
+        "Hema Malini":"female", "Salman Khan":"male", "Park Bo-gum":"male",
+        "Yoo Joon Sang":"male", "Jung Hae-in":"male", "Christopher Lloyd":"male",
+        "Forest Whitaker":"male", "Taraji Henson":"female", "Harrison Ford":"male",
+        "Ranbir Kapoor":"male", "Rachel McAdams":"female", "Martin Sheen":"male",
+        "Daniel Radcliffe":"male", "Aamir Khan":"male", "Lee Young-ae":"female",
+        "Morgan Freeman":"male", "Song Ok-sook":"female", "Clint Eastwood":"male",
+        "Ayushmann Khurrana":"male", "Yoon Yeo-jeong":"female", "Liu Xiaoqing":"female",
+        "Katrina Kaif":"female", "Kang Ha-neul":"male", "Angelababy":"female",
+        "Sunny Leone":"female", "Kim Hee-sun":"female", "Denzel Washington":"male",
+        "Lee Min Ho":"male", "Kirsten Dunst":"female", "Jennifer Connelly":"female",
+        "Nicole Kidman":"female", "Kerry Washington":"female", "Han Hyo-joo":"female",
+        "Kim Go-eun":"female", "Andrew Garfield":"male", "Choi Ji-woo":"female",
+        "Chris Rock":"male", "Jung Yu-mi":"female", "Keke Palmer":"female",
+        "Neha Sharma":"female", "Lee Da-hae":"female", "Sean Connery":"male",
+        "Tang Wei":"female", "Irrfan Khan":"male", "Gloria Stuart":"female",
+        "Rakul Preet Singh":"female", "Disha Patani":"female", "Akshay Kumar":"male",
+        "Yami Gautam":"female", "Angela Lansbury":"female", "Saif Ali Khan":"male",
+        "Ranveer Singh Bhavnani":"male", "Donald Sutherland":"male", "Gong Hyo-jin":"female",
+        "Lee Seung-gi":"male", "Kim Hye-ja":"female", "Im Ye-jin":"female",
+        "Ko So-young":"female", "Pooja Hegde":"female", "Amitabh Bachchan":"male",
+        "Ju Jingyi":"female", "Kang Han-na":"female", "Kim Ji-won":"female",
+        "Kim Tae-ri":"female", "Park Bo-young":"female", "Park Min-young":"female",
+        "Sameera Reddy":"female", "Samantha Ruth Prabhu":"female", "Liu Yifei":"female",
+        "Jackie Chan":"male", "Samuel L. Jackson":"male", "Robert Downey Jr":"male",
+        "Daniel Sharman":"male", "Han Seok Kyu":"male",
+    }
+    if not pools and by_identity:
+        for identity, photos in by_identity.items():
+            label = gender_by_identity.get(identity)
+            if label:
+                pools[label][identity] = photos
+        print(f"UYARI: Prompts/test yok; yerel e?lemede erkek={len(pools['male'])}, kad?n={len(pools['female'])} kimlik.", flush=True)
     return pools
 
 

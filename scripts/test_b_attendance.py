@@ -16,7 +16,7 @@ GALLERY = ATTENDANCE / "data/reference_db/mtf_reference.npz"
 ARCFACE = ROOT.parent / "ICFD_yoklama_arsivi/models/buffalo_l/w600k_r50.onnx"
 SCRFD = ROOT / "models/buffalo_l/det_10g.onnx"
 COMPOSITES = ROOT / "outputs/mtf_composite"
-DATASET = ROOT / "data/raw/MTF_face_recognition"
+DATASET = ROOT / "data/MTF_Samples"
 IOU_THRESHOLD = 0.4
 
 sys.dont_write_bytecode = True

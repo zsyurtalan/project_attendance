@@ -7,7 +7,7 @@ from pathlib import Path
 
 
 ROOT = Path(__file__).resolve().parents[1]
-DATASET = ROOT / "data" / "raw" / "MTF_face_recognition"
+DATASET = ROOT / "data" / "MTF_Samples"
 OUTPUT = ROOT / "data" / "mtf_composite"
 
 

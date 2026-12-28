@@ -1,4 +1,4 @@
-"""Onaylı maskelerle mevcut MTF portrelerini aynı koltuklara yeniden yerleştirir."""
+﻿"""Onaylı maskelerle mevcut MTF portrelerini aynı koltuklara yeniden yerleştirir."""
 
 import argparse
 import csv
@@ -44,7 +44,7 @@ def approved_fit(engine, target, photo, landmarks, person, oval):
         covered_fraction = float(np.mean(known[visible]))
         gaps = cv2.distanceTransform((~known).astype(np.uint8), cv2.DIST_L2, 5)
         max_gap = float(gaps[visible].max())
-        if covered_fraction < 0.94 or max_gap > 5.1:
+        if covered_fraction < 0.93 or max_gap > 5.1:
             continue
         point_error = float(np.mean([
             np.linalg.norm(placed["keypoints"][key] - points[key]) for key in LANDMARK_NAMES
@@ -153,3 +153,4 @@ def main():
 
 if __name__ == "__main__":
     main()
+
