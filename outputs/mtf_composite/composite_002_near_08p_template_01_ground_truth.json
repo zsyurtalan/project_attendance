@@ -1,0 +1,142 @@
+{
+  "image_name": "composite_002_near_08p_template_01.png",
+  "template": "templates/classroom_01.png",
+  "image_size": {
+    "width": 1672,
+    "height": 941
+  },
+  "bbox_format": "xyxy; x1, y1 inclusive; x2, y2 exclusive",
+  "identity_id_convention": "MTF identity folder name",
+  "person_count": 8,
+  "seed": 73,
+  "people": [
+    {
+      "seat_id": "seat_01",
+      "row": "front",
+      "identity_id": "Kirk Douglas",
+      "source_image": "data/raw/MTF_face_recognition/test/Kirk Douglas/Kirk Douglas_0.jpg",
+      "bbox": {
+        "x1": 202,
+        "y1": 428,
+        "x2": 315,
+        "y2": 562
+      },
+      "placement": {
+        "alignment": "full_ellipse",
+        "scale": 1.03
+      }
+    },
+    {
+      "seat_id": "seat_02",
+      "row": "front",
+      "identity_id": "Emma Watson",
+      "source_image": "data/raw/MTF_face_recognition/test/Emma Watson/Emma Watson_13.jpg",
+      "bbox": {
+        "x1": 738,
+        "y1": 459,
+        "x2": 840,
+        "y2": 590
+      },
+      "placement": {
+        "alignment": "landmarks",
+        "scale": 1
+      }
+    },
+    {
+      "seat_id": "seat_03",
+      "row": "front",
+      "identity_id": "Fan Bingbing",
+      "source_image": "data/raw/MTF_face_recognition/test/Fan Bingbing/Fan Bingbing_0.jpg",
+      "bbox": {
+        "x1": 1380,
+        "y1": 449,
+        "x2": 1487,
+        "y2": 589
+      },
+      "placement": {
+        "alignment": "full_ellipse",
+        "scale": 1.03
+      }
+    },
+    {
+      "seat_id": "seat_04",
+      "row": "middle",
+      "identity_id": "Choi Soo Jong",
+      "source_image": "data/raw/MTF_face_recognition/test/Choi Soo Jong/Choi Soo Jong_0.jpg",
+      "bbox": {
+        "x1": 426,
+        "y1": 287,
+        "x2": 506,
+        "y2": 377
+      },
+      "placement": {
+        "alignment": "landmarks",
+        "scale": 1
+      }
+    },
+    {
+      "seat_id": "seat_05",
+      "row": "middle",
+      "identity_id": "Chun Ho Jin",
+      "source_image": "data/raw/MTF_face_recognition/test/Chun Ho Jin/Chun Ho Jin_1.jpg",
+      "bbox": {
+        "x1": 825,
+        "y1": 285,
+        "x2": 908,
+        "y2": 379
+      },
+      "placement": {
+        "alignment": "landmarks",
+        "scale": 1
+      }
+    },
+    {
+      "seat_id": "seat_06",
+      "row": "middle",
+      "identity_id": "Kim Yoon-jin",
+      "source_image": "data/raw/MTF_face_recognition/test/Kim Yoon-jin/Kim Yoon-jin_1.jpg",
+      "bbox": {
+        "x1": 1255,
+        "y1": 290,
+        "x2": 1327,
+        "y2": 390
+      },
+      "placement": {
+        "alignment": "landmarks",
+        "scale": 1
+      }
+    },
+    {
+      "seat_id": "seat_07",
+      "row": "back",
+      "identity_id": "Jet Li",
+      "source_image": "data/raw/MTF_face_recognition/test/Jet Li/Jet Li_0.jpg",
+      "bbox": {
+        "x1": 574,
+        "y1": 176,
+        "x2": 642,
+        "y2": 250
+      },
+      "placement": {
+        "alignment": "full_ellipse",
+        "scale": 1.03
+      }
+    },
+    {
+      "seat_id": "seat_08",
+      "row": "back",
+      "identity_id": "Kim Yoo-jung",
+      "source_image": "data/raw/MTF_face_recognition/test/Kim Yoo-jung/Kim Yoo-jung_1.jpg",
+      "bbox": {
+        "x1": 1041,
+        "y1": 184,
+        "x2": 1102,
+        "y2": 260
+      },
+      "placement": {
+        "alignment": "full_ellipse",
+        "scale": 1.03
+      }
+    }
+  ]
+}

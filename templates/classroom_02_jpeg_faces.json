@@ -1,0 +1,59 @@
+{
+  "template": "classroom_02.jpeg",
+  "image_size": [1344, 756],
+  "method": "Face outlines and approximate anchors measured on this JPEG",
+  "rejected_test_photos": {
+    "Daniel Radcliffe/Daniel Radcliffe_2.jpg": "microphone overlaps the lower face",
+    "Ruby Dee/Ruby Dee_0.jpg": "face is too soft at the front-row scale",
+    "Morgan Freeman/Morgan Freeman_3.jpg": "strong facial highlights",
+    "Snoop Dogg/Snoop Dogg_0.jpg": "high contrast and edge artifacts on this template",
+    "Ben Kingsley/Ben Kingsley_0.jpg": "visible color discontinuity in the rear-row test",
+    "Joseph Morgan/Joseph Morgan_0.jpg": "head pose and contour mismatch",
+    "Kerry Washington/Kerry Washington_5.jpg": "noticeable blur in the rear-row test"
+  },
+  "seats": [
+    {
+      "seat_id": "seat_01", "row": "front", "prompt_label": "male", "yaw_deg": 0,
+      "face_outline": [[248,383],[258,386],[267,395],[271,410],[274,427],[273,442],[268,455],[260,464],[249,472],[236,476],[221,473],[209,466],[201,453],[198,439],[198,421],[202,408],[211,398],[222,390],[233,385]],
+      "keypoints": {"left_eye":[219,417],"right_eye":[252,416],"nose":[237,433],"mouth":[237,451],"chin":[236,474],"forehead":[243,389]}
+    },
+    {
+      "seat_id": "seat_02", "row": "front", "prompt_label": "female", "yaw_deg": 1,
+      "face_outline": [[625,390],[636,391],[645,398],[651,410],[655,428],[654,443],[648,457],[641,467],[630,474],[620,475],[610,470],[601,462],[594,450],[590,438],[589,424],[593,412],[600,403],[611,395]],
+      "keypoints": {"left_eye":[607,425],"right_eye":[636,424],"nose":[622,440],"mouth":[623,454],"chin":[623,473],"forehead":[626,396]}
+    },
+    {
+      "seat_id": "seat_03", "row": "front", "prompt_label": "male", "yaw_deg": 1,
+      "face_outline": [[1006,371],[1021,371],[1031,378],[1036,392],[1039,410],[1038,429],[1033,445],[1026,455],[1016,461],[1005,464],[993,462],[982,456],[975,447],[971,436],[968,421],[970,405],[969,394],[976,385],[991,378]],
+      "keypoints": {"left_eye":[985,407],"right_eye":[1019,409],"nose":[1003,428],"mouth":[1003,444],"chin":[1004,462],"forehead":[1006,378]}
+    },
+    {
+      "seat_id": "seat_04", "row": "middle", "prompt_label": "male", "yaw_deg": 2,
+      "face_outline": [[429,292],[440,293],[447,299],[450,309],[452,321],[450,332],[445,343],[437,351],[425,355],[414,352],[405,345],[400,335],[399,324],[400,313],[406,304],[416,298]],
+      "keypoints": {"left_eye":[414,318],"right_eye":[438,315],"nose":[427,328],"mouth":[426,341],"chin":[424,353],"forehead":[430,297]}
+    },
+    {
+      "seat_id": "seat_05", "row": "middle", "prompt_label": "female", "yaw_deg": 0,
+      "face_outline": [[792,291],[800,293],[807,300],[812,309],[815,320],[814,332],[811,342],[804,350],[794,355],[785,353],[777,347],[772,338],[769,327],[769,316],[773,305],[781,297]],
+      "keypoints": {"left_eye":[781,316],"right_eye":[803,316],"nose":[792,328],"mouth":[792,340],"chin":[794,353],"forehead":[793,296]}
+    },
+    {
+      "seat_id": "seat_06", "row": "middle", "prompt_label": "male", "yaw_deg": 0,
+      "min_forehead_coverage": 0.99,
+      "face_outline": [[1170,288],[1180,287],[1188,289],[1195,293],[1198,298],[1200,308],[1200,319],[1197,333],[1192,344],[1184,352],[1174,356],[1165,354],[1158,348],[1152,338],[1149,326],[1148,315],[1149,304],[1152,296],[1158,292],[1163,290]],
+      "keypoints": {"left_eye":[1162,316],"right_eye":[1185,315],"nose":[1174,328],"mouth":[1174,341],"chin":[1174,354],"forehead":[1174,292]}
+    },
+    {
+      "seat_id": "seat_07", "row": "back", "prompt_label": "male", "yaw_deg": 0,
+      "prefer_short_forehead": true,
+      "face_outline": [[562,249],[572,248],[579,252],[586,249],[591,254],[592,262],[590,275],[585,283],[576,287],[568,287],[560,284],[555,279],[552,270],[553,261],[556,255]],
+      "keypoints": {"left_eye":[563,264],"right_eye":[582,264],"nose":[573,272],"mouth":[573,279],"chin":[573,286],"forehead":[573,252]}
+    },
+    {
+      "seat_id": "seat_08", "row": "back", "prompt_label": "female", "yaw_deg": 1,
+      "left_edge_feather_px": 1.6,
+      "face_outline": [[932,235],[940,237],[946,243],[950,251],[951,261],[948,272],[942,279],[934,284],[925,284],[920,281],[916,276],[914,270],[913,264],[913,258],[914,254],[916,249],[918,244],[921,240],[926,237]],
+      "keypoints": {"left_eye":[924,255],"right_eye":[942,254],"nose":[933,264],"mouth":[933,273],"chin":[933,282],"forehead":[933,240]}
+    }
+  ]
+}

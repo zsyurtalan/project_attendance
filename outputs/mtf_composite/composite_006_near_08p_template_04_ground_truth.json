@@ -1,0 +1,250 @@
+{
+  "template": "templates/classroom_04.jpeg",
+  "approved_layout": "templates/classroom_04_jpeg_faces_approved.json",
+  "image_size": {
+    "width": 1344,
+    "height": 756
+  },
+  "bbox_format": "xyxy; x1, y1 inclusive; x2, y2 exclusive",
+  "identity_id_convention": "MTF identity folder name",
+  "person_count": 8,
+  "people": [
+    {
+      "seat_id": "seat_01",
+      "row": "front",
+      "identity_id": "Chris Pratt",
+      "source_image": "data/raw/MTF_face_recognition/test/Chris Pratt/Chris Pratt_5.jpg",
+      "bbox": {
+        "x1": 197,
+        "y1": 395,
+        "x2": 274,
+        "y2": 476
+      },
+      "placement": {
+        "alignment": "landmarks",
+        "scale": 1.14,
+        "source_pose_deg": {
+          "yaw_deg": -3.1,
+          "pitch_deg": 2.0,
+          "roll_deg": 0.8
+        },
+        "interior_coverage": 1.0,
+        "anchor_error_fraction_of_face_height": 0.0456,
+        "raw_mask_coverage": 0.9974,
+        "max_edge_extension_px": 2.2
+      },
+      "identity_previously_used": false
+    },
+    {
+      "seat_id": "seat_02",
+      "row": "middle",
+      "identity_id": "Kim Hae-sook",
+      "source_image": "data/raw/MTF_face_recognition/test/Kim Hae-sook/Kim Hae-sook_1.jpg",
+      "bbox": {
+        "x1": 402,
+        "y1": 303,
+        "x2": 448,
+        "y2": 367
+      },
+      "placement": {
+        "alignment": "full_ellipse",
+        "scale": 1.11,
+        "source_pose_deg": {
+          "yaw_deg": -2.1,
+          "pitch_deg": -2.3,
+          "roll_deg": -0.3
+        },
+        "interior_coverage": 1.0,
+        "anchor_error_fraction_of_face_height": 0.0347,
+        "raw_mask_coverage": 0.9968,
+        "max_edge_extension_px": 1.4
+      },
+      "identity_previously_used": false
+    },
+    {
+      "seat_id": "seat_03",
+      "row": "middle",
+      "identity_id": "James McAvoy",
+      "source_image": "data/raw/MTF_face_recognition/test/James McAvoy/James McAvoy_7.jpg",
+      "bbox": {
+        "x1": 766,
+        "y1": 295,
+        "x2": 816,
+        "y2": 360
+      },
+      "placement": {
+        "alignment": "full_ellipse",
+        "scale": 1.11,
+        "source_pose_deg": {
+          "yaw_deg": 7.8,
+          "pitch_deg": 4.9,
+          "roll_deg": 1.3
+        },
+        "interior_coverage": 1.0,
+        "anchor_error_fraction_of_face_height": 0.0758,
+        "raw_mask_coverage": 0.9988,
+        "max_edge_extension_px": 1.0
+      },
+      "identity_previously_used": false
+    },
+    {
+      "seat_id": "seat_04",
+      "row": "middle",
+      "identity_id": "Michael Jordan",
+      "source_image": "data/raw/MTF_face_recognition/test/Michael Jordan/Michael Jordan_0.jpg",
+      "bbox": {
+        "x1": 1147,
+        "y1": 291,
+        "x2": 1200,
+        "y2": 360
+      },
+      "placement": {
+        "alignment": "full_ellipse",
+        "scale": 1.11,
+        "source_pose_deg": {
+          "yaw_deg": -0.3,
+          "pitch_deg": -11.4,
+          "roll_deg": -3.1
+        },
+        "interior_coverage": 1.0,
+        "anchor_error_fraction_of_face_height": 0.0743,
+        "raw_mask_coverage": 1.0,
+        "max_edge_extension_px": 0.0
+      },
+      "identity_previously_used": false
+    },
+    {
+      "seat_id": "seat_05",
+      "row": "back",
+      "identity_id": "Ian Somerhalder",
+      "source_image": "data/raw/MTF_face_recognition/test/Ian Somerhalder/Ian Somerhalder_0.jpg",
+      "bbox": {
+        "x1": 104,
+        "y1": 271,
+        "x2": 147,
+        "y2": 316
+      },
+      "placement": {
+        "alignment": "full_ellipse",
+        "scale": 1.11,
+        "source_pose_deg": {
+          "yaw_deg": 7.8,
+          "pitch_deg": 2.1,
+          "roll_deg": -7.9
+        },
+        "interior_coverage": 1.0,
+        "anchor_error_fraction_of_face_height": 0.1297,
+        "visible_forehead_to_eye_width": 0.376,
+        "raw_mask_coverage": 0.9601,
+        "max_edge_extension_px": 3.0
+      },
+      "identity_previously_used": false
+    },
+    {
+      "seat_id": "seat_06",
+      "row": "back",
+      "identity_id": "Patrick Stewart",
+      "source_image": "data/raw/MTF_face_recognition/test/Patrick Stewart/Patrick Stewart_5.jpg",
+      "bbox": {
+        "x1": 555,
+        "y1": 239,
+        "x2": 594,
+        "y2": 290
+      },
+      "placement": {
+        "alignment": "landmarks",
+        "scale": 1.1,
+        "source_pose_deg": {
+          "yaw_deg": 2.7,
+          "pitch_deg": 8.3,
+          "roll_deg": 5.8
+        },
+        "interior_coverage": 1.0,
+        "anchor_error_fraction_of_face_height": 0.0318,
+        "raw_mask_coverage": 0.9993,
+        "max_edge_extension_px": 1.0
+      },
+      "identity_previously_used": false
+    },
+    {
+      "seat_id": "seat_07",
+      "row": "back",
+      "identity_id": "Park Shin Yang",
+      "source_image": "data/raw/MTF_face_recognition/test/Park Shin Yang/Park Shin Yang_2.jpg",
+      "bbox": {
+        "x1": 916,
+        "y1": 246,
+        "x2": 956,
+        "y2": 295
+      },
+      "placement": {
+        "alignment": "landmarks",
+        "scale": 1.14,
+        "source_pose_deg": {
+          "yaw_deg": -2.0,
+          "pitch_deg": -2.0,
+          "roll_deg": -2.4
+        },
+        "interior_coverage": 1.0,
+        "anchor_error_fraction_of_face_height": 0.0383,
+        "raw_mask_coverage": 0.9859,
+        "max_edge_extension_px": 2.0
+      },
+      "identity_previously_used": false
+    },
+    {
+      "seat_id": "seat_08",
+      "row": "far_back",
+      "identity_id": "Tika Sumpter",
+      "source_image": "data/raw/MTF_face_recognition/test/Tika Sumpter/Tika Sumpter_0.jpg",
+      "bbox": {
+        "x1": 692,
+        "y1": 238,
+        "x2": 719,
+        "y2": 276
+      },
+      "placement": {
+        "alignment": "full_ellipse",
+        "scale": 1.06,
+        "source_pose_deg": {
+          "yaw_deg": 0.8,
+          "pitch_deg": 2.4,
+          "roll_deg": -6.1
+        },
+        "interior_coverage": 1.0,
+        "anchor_error_fraction_of_face_height": 0.0316,
+        "raw_mask_coverage": 1.0,
+        "max_edge_extension_px": 0.0
+      },
+      "identity_previously_used": false
+    }
+  ],
+  "source_comparison": {
+    "reference_gallery": "data/raw/MTF_face_recognition/train",
+    "previous_records": [
+      "data/mtf_composite/class_001_back_selection.json",
+      "data/mtf_composite/class_001_back_v2_selection.json",
+      "data/mtf_composite/class_001_back_v3_selection.json",
+      "data/mtf_composite/class_001_front_v4_selection.json",
+      "data/mtf_composite/class_001_middle_v2_selection.json",
+      "data/mtf_composite/class_001_middle_v3_selection.json",
+      "data/mtf_composite/class_001_selection.json",
+      "data/mtf_composite/class_002_back_selection.json",
+      "data/mtf_composite/class_002_back_v3_selection.json",
+      "data/mtf_composite/class_002_front_selection.json",
+      "data/mtf_composite/class_002_front_v2_selection.json",
+      "data/mtf_composite/class_002_front_v3_selection.json",
+      "data/mtf_composite/class_002_front_v4_selection.json",
+      "data/mtf_composite/class_002_front_v5_selection.json",
+      "data/mtf_composite/class_002_middle_selection.json",
+      "outputs/mtf_composite/composite_001_near_08p_template_01_ground_truth.json",
+      "outputs/mtf_composite/composite_002_near_08p_template_01_ground_truth.json",
+      "outputs/mtf_composite/composite_003_near_08p_template_02_ground_truth.json",
+      "outputs/mtf_composite/composite_004_near_08p_template_02_ground_truth.json",
+      "outputs/mtf_composite/composite_005_near_08p_template_03_ground_truth.json"
+    ],
+    "previous_identity_count": 47,
+    "previous_source_photo_count": 49
+  },
+  "image_name": "composite_006_near_08p_template_04.png"
+}

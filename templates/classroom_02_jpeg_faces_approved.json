@@ -1,0 +1,95 @@
+{
+  "template": "classroom_02.jpeg",
+  "image_size": [
+    1344,
+    756
+  ],
+  "method": "Approved outlines traced against the visible hairline, cheeks, and jaw on classroom_02.jpeg",
+  "rejected_test_photos": {
+    "Daniel Radcliffe/Daniel Radcliffe_2.jpg": "microphone overlaps the lower face",
+    "Ruby Dee/Ruby Dee_0.jpg": "face is too soft at the front-row scale",
+    "Morgan Freeman/Morgan Freeman_3.jpg": "strong facial highlights",
+    "Snoop Dogg/Snoop Dogg_0.jpg": "high contrast and edge artifacts on this template",
+    "Ben Kingsley/Ben Kingsley_0.jpg": "visible color discontinuity in the rear-row test",
+    "Joseph Morgan/Joseph Morgan_0.jpg": "head pose and contour mismatch",
+    "Kerry Washington/Kerry Washington_5.jpg": "noticeable blur in the rear-row test"
+  },
+  "seats": [
+    {
+      "seat_id": "seat_01",
+      "row": "front",
+      "prompt_label": "male",
+      "yaw_deg": 0,
+      "face_outline": [[247, 382], [258, 384], [267, 393], [273, 410], [275, 427], [274, 443], [270, 456], [260, 467], [249, 475], [236, 478], [221, 475], [208, 467], [200, 455], [196, 439], [196, 422], [200, 408], [210, 396], [221, 389], [233, 384]],
+      "keypoints": { "left_eye": [219, 417], "right_eye": [252, 416], "nose": [237, 433], "mouth": [237, 451], "chin": [236, 474], "forehead": [243, 389] },
+      "edge_feather_px": 2.3
+    },
+    {
+      "seat_id": "seat_02",
+      "row": "front",
+      "prompt_label": "female",
+      "yaw_deg": 1,
+      "face_outline": [[625, 389], [638, 389], [647, 397], [652, 410], [656, 428], [655, 443], [649, 458], [641, 469], [630, 476], [620, 477], [609, 472], [600, 464], [593, 451], [589, 439], [588, 425], [592, 411], [600, 402], [611, 394]],
+      "keypoints": { "left_eye": [607, 425], "right_eye": [636, 424], "nose": [622, 440], "mouth": [623, 454], "chin": [623, 473], "forehead": [626, 396] },
+      "edge_feather_px": 2.3
+    },
+    {
+      "seat_id": "seat_03",
+      "row": "front",
+      "prompt_label": "male",
+      "yaw_deg": 1,
+      "face_outline": [[1006, 370], [1021, 368], [1032, 377], [1037, 391], [1041, 410], [1040, 430], [1034, 446], [1027, 456], [1017, 463], [1005, 466], [992, 464], [980, 458], [973, 449], [968, 437], [966, 421], [968, 405], [968, 392], [976, 384], [990, 377]],
+      "keypoints": { "left_eye": [985, 407], "right_eye": [1019, 409], "nose": [1003, 428], "mouth": [1003, 444], "chin": [1004, 462], "forehead": [1006, 378] },
+      "edge_feather_px": 2.3
+    },
+    {
+      "seat_id": "seat_04",
+      "row": "middle",
+      "prompt_label": "male",
+      "yaw_deg": 2,
+      "face_outline": [[429, 291], [440, 292], [448, 298], [452, 309], [454, 321], [452, 332], [447, 344], [438, 352], [425, 357], [413, 354], [404, 346], [398, 334], [397, 323], [398, 313], [405, 303], [415, 297]],
+      "keypoints": { "left_eye": [414, 318], "right_eye": [438, 315], "nose": [427, 328], "mouth": [426, 341], "chin": [424, 353], "forehead": [430, 297] },
+      "edge_feather_px": 1.75
+    },
+    {
+      "seat_id": "seat_05",
+      "row": "middle",
+      "prompt_label": "female",
+      "yaw_deg": 0,
+      "face_outline": [[792, 290], [801, 292], [807, 299], [813, 309], [816, 320], [815, 333], [812, 343], [805, 351], [795, 357], [785, 355], [776, 348], [771, 339], [767, 328], [768, 315], [773, 304], [780, 296]],
+      "keypoints": { "left_eye": [781, 316], "right_eye": [803, 316], "nose": [792, 328], "mouth": [792, 340], "chin": [794, 353], "forehead": [793, 296] },
+      "edge_feather_px": 1.75
+    },
+    {
+      "seat_id": "seat_06",
+      "row": "middle",
+      "prompt_label": "male",
+      "yaw_deg": 0,
+      "min_forehead_coverage": 0.99,
+      "face_outline": [[1168, 288], [1177, 286], [1186, 287], [1193, 291], [1198, 296], [1201, 305], [1202, 314], [1201, 323], [1198, 334], [1193, 345], [1185, 354], [1176, 358], [1166, 356], [1157, 350], [1152, 342], [1148, 333], [1147, 323], [1147, 310], [1148, 301], [1152, 294], [1159, 291]],
+      "keypoints": { "left_eye": [1162, 316], "right_eye": [1185, 315], "nose": [1174, 328], "mouth": [1174, 341], "chin": [1174, 354], "forehead": [1174, 292] },
+      "edge_feather_px": 1.75
+    },
+    {
+      "seat_id": "seat_07",
+      "row": "back",
+      "prompt_label": "male",
+      "yaw_deg": 0,
+      "prefer_short_forehead": true,
+      "face_outline": [[562, 248], [572, 247], [579, 251], [586, 248], [592, 254], [593, 262], [591, 275], [586, 284], [577, 289], [567, 289], [559, 285], [553, 279], [550, 271], [551, 260], [555, 254]],
+      "keypoints": { "left_eye": [563, 264], "right_eye": [582, 264], "nose": [573, 272], "mouth": [573, 279], "chin": [573, 286], "forehead": [573, 252] },
+      "edge_feather_px": 1.75
+    },
+    {
+      "seat_id": "seat_08",
+      "row": "back",
+      "prompt_label": "female",
+      "yaw_deg": 1,
+      "left_edge_feather_px": 1.6,
+      "face_outline": [[932, 234], [939, 236], [946, 242], [950, 248], [953, 258], [952, 265], [949, 274], [944, 279], [936, 284], [930, 285], [923, 283], [919, 280], [915, 275], [913, 270], [912, 264], [912, 258], [913, 253], [915, 249], [917, 244], [920, 240], [925, 237]],
+      "keypoints": { "left_eye": [924, 255], "right_eye": [942, 254], "nose": [933, 264], "mouth": [933, 273], "chin": [933, 282], "forehead": [933, 240] },
+      "edge_feather_px": 1.75
+    }
+  ],
+  "review_status": "approved"
+}

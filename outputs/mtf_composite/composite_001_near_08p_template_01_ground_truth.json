@@ -1,0 +1,142 @@
+{
+  "image_name": "composite_001_near_08p_template_01.png",
+  "template": "templates/classroom_01.png",
+  "image_size": {
+    "width": 1672,
+    "height": 941
+  },
+  "bbox_format": "xyxy; x1, y1 inclusive; x2, y2 exclusive",
+  "identity_id_convention": "MTF identity folder name",
+  "person_count": 8,
+  "seed": 42,
+  "people": [
+    {
+      "seat_id": "seat_01",
+      "row": "front",
+      "identity_id": "Chris Tucker",
+      "source_image": "data/raw/MTF_face_recognition/test/Chris Tucker/Chris Tucker_1.jpg",
+      "bbox": {
+        "x1": 206,
+        "y1": 428,
+        "x2": 313,
+        "y2": 558
+      },
+      "placement": {
+        "alignment": "landmarks",
+        "scale": 1
+      }
+    },
+    {
+      "seat_id": "seat_02",
+      "row": "front",
+      "identity_id": "Zhang Ziyi",
+      "source_image": "data/raw/MTF_face_recognition/test/Zhang Ziyi/Zhang Ziyi_1.jpg",
+      "bbox": {
+        "x1": 739,
+        "y1": 459,
+        "x2": 840,
+        "y2": 585
+      },
+      "placement": {
+        "alignment": "landmarks",
+        "scale": 1
+      }
+    },
+    {
+      "seat_id": "seat_03",
+      "row": "front",
+      "identity_id": "Taapsee Pannu",
+      "source_image": "data/raw/MTF_face_recognition/test/Taapsee Pannu/Taapsee Pannu_2.jpg",
+      "bbox": {
+        "x1": 1380,
+        "y1": 449,
+        "x2": 1479,
+        "y2": 585
+      },
+      "placement": {
+        "alignment": "landmarks",
+        "scale": 1
+      }
+    },
+    {
+      "seat_id": "seat_04",
+      "row": "middle",
+      "identity_id": "Daniel Gillies",
+      "source_image": "data/raw/MTF_face_recognition/test/Daniel Gillies/Daniel Gillies_1.jpg",
+      "bbox": {
+        "x1": 425,
+        "y1": 287,
+        "x2": 506,
+        "y2": 377
+      },
+      "placement": {
+        "alignment": "landmarks",
+        "scale": 1
+      }
+    },
+    {
+      "seat_id": "seat_05",
+      "row": "middle",
+      "identity_id": "Anupam Kher",
+      "source_image": "data/raw/MTF_face_recognition/test/Anupam Kher/Anupam Kher_0.jpg",
+      "bbox": {
+        "x1": 825,
+        "y1": 285,
+        "x2": 908,
+        "y2": 379
+      },
+      "placement": {
+        "alignment": "landmarks",
+        "scale": 1
+      }
+    },
+    {
+      "seat_id": "seat_06",
+      "row": "middle",
+      "identity_id": "Charlize Theron",
+      "source_image": "data/raw/MTF_face_recognition/test/Charlize Theron/Charlize Theron_1.jpg",
+      "bbox": {
+        "x1": 1249,
+        "y1": 290,
+        "x2": 1327,
+        "y2": 392
+      },
+      "placement": {
+        "alignment": "full_ellipse",
+        "scale": 1
+      }
+    },
+    {
+      "seat_id": "seat_07",
+      "row": "back",
+      "identity_id": "Dustin Hoffman",
+      "source_image": "data/raw/MTF_face_recognition/test/Dustin Hoffman/Dustin Hoffman_1.jpg",
+      "bbox": {
+        "x1": 576,
+        "y1": 176,
+        "x2": 642,
+        "y2": 250
+      },
+      "placement": {
+        "alignment": "full_ellipse",
+        "scale": 1
+      }
+    },
+    {
+      "seat_id": "seat_08",
+      "row": "back",
+      "identity_id": "Queen Latifah",
+      "source_image": "data/raw/MTF_face_recognition/test/Queen Latifah/Queen Latifah_4.jpg",
+      "bbox": {
+        "x1": 1042,
+        "y1": 184,
+        "x2": 1101,
+        "y2": 258
+      },
+      "placement": {
+        "alignment": "landmarks",
+        "scale": 1
+      }
+    }
+  ]
+}

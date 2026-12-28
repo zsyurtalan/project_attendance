@@ -1,0 +1,98 @@
+{
+  "image_name": "composite_007_near_08p_template_04_test.png",
+  "ground_truth": "composite_007_near_08p_template_04_test_ground_truth.json",
+  "created_utc": "2026-12-28T00:46:13+00:00",
+  "template_sha256": "ea3dc991a21b0a207c4ffb0418ca5f37fcc57abf9096912eef114d5edec632ee",
+  "approved_layout_sha256": "e69e519399a48b0530281e6fd12a1b051b5c0f16a718d0f8539842c141ea765f",
+  "placement_archive": "C:\\Users\\aa\\Desktop\\ICFD_yoklama_arsivi",
+  "landmarker_model": "C:\\Users\\aa\\Desktop\\ICFD_yoklama_arsivi\\models\\face_landmarker.task",
+  "reference_gallery": "data/raw/MTF_face_recognition/train",
+  "history_registry": "data/mtf_composite/composite_history.sqlite3",
+  "previous_records": [
+    "data/mtf_composite/class_001_back_selection.json",
+    "data/mtf_composite/class_001_back_v2_selection.json",
+    "data/mtf_composite/class_001_back_v3_selection.json",
+    "data/mtf_composite/class_001_front_v4_selection.json",
+    "data/mtf_composite/class_001_middle_v2_selection.json",
+    "data/mtf_composite/class_001_middle_v3_selection.json",
+    "data/mtf_composite/class_001_selection.json",
+    "data/mtf_composite/class_002_back_selection.json",
+    "data/mtf_composite/class_002_back_v3_selection.json",
+    "data/mtf_composite/class_002_front_selection.json",
+    "data/mtf_composite/class_002_front_v2_selection.json",
+    "data/mtf_composite/class_002_front_v3_selection.json",
+    "data/mtf_composite/class_002_front_v4_selection.json",
+    "data/mtf_composite/class_002_front_v5_selection.json",
+    "data/mtf_composite/class_002_middle_selection.json",
+    "outputs/mtf_composite/composite_001_near_08p_template_01_ground_truth.json",
+    "outputs/mtf_composite/composite_002_near_08p_template_01_ground_truth.json",
+    "outputs/mtf_composite/composite_003_near_08p_template_02_ground_truth.json",
+    "outputs/mtf_composite/composite_004_near_08p_template_02_ground_truth.json",
+    "outputs/mtf_composite/composite_005_near_08p_template_03_ground_truth.json",
+    "outputs/mtf_composite/composite_006_near_08p_template_04_ground_truth.json"
+  ],
+  "previous_identity_count": 55,
+  "previous_source_count": 57,
+  "validation": {
+    "seat_count": 8,
+    "unique_identities": 8,
+    "unique_source_photos": 8,
+    "source_history_check_passed": true,
+    "boxes_match_masks": true,
+    "outside_masks_unchanged": true,
+    "sources_checked_against_train": true,
+    "scrfd": {
+      "input_size": 640,
+      "score_threshold": 0.5,
+      "nms_threshold": 0.4,
+      "expected_count": 8,
+      "detected_count": 8,
+      "matches": [
+        {
+          "seat_id": "seat_03",
+          "score": 0.9160656929016113
+        },
+        {
+          "seat_id": "seat_01",
+          "score": 0.893160343170166
+        },
+        {
+          "seat_id": "seat_02",
+          "score": 0.8924750089645386
+        },
+        {
+          "seat_id": "seat_06",
+          "score": 0.872584342956543
+        },
+        {
+          "seat_id": "seat_04",
+          "score": 0.8615972995758057
+        },
+        {
+          "seat_id": "seat_08",
+          "score": 0.854711651802063
+        },
+        {
+          "seat_id": "seat_07",
+          "score": 0.8501335978507996
+        },
+        {
+          "seat_id": "seat_05",
+          "score": 0.8310034275054932
+        }
+      ],
+      "unmatched_seats": []
+    }
+  },
+  "warnings": [
+    "seat_05: kenar doldurma öncesi maske kapsamı %94.9.",
+    "seat_02: kenar doldurma öncesi maske kapsamı %96.4.",
+    "seat_06: kenar doldurma öncesi maske kapsamı %96.6."
+  ],
+  "visual_review": {
+    "inspected": true,
+    "notes": [
+      "seat_01 ve seat_04 yüzlerinde kaynak fotoğrafın aydınlatma farkı son görüntüde seçiliyor."
+    ]
+  }
+}

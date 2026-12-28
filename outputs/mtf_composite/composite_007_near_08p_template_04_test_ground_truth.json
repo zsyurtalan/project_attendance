@@ -1,0 +1,239 @@
+{
+  "image_name": "composite_007_near_08p_template_04_test.png",
+  "template": "templates/classroom_04.jpeg",
+  "approved_layout": "templates/classroom_04_jpeg_faces_approved.json",
+  "image_size": {
+    "width": 1344,
+    "height": 756
+  },
+  "bbox_format": "xyxy; x1, y1 inclusive; x2, y2 exclusive",
+  "identity_id_convention": "MTF identity folder name",
+  "person_count": 8,
+  "people": [
+    {
+      "seat_id": "seat_01",
+      "row": "front",
+      "identity_id": "Shah Rukh Khan",
+      "source_image": "data/raw/MTF_face_recognition/test/Shah Rukh Khan/Shah Rukh Khan_7.jpg",
+      "bbox": {
+        "x1": 197,
+        "y1": 395,
+        "x2": 274,
+        "y2": 476
+      },
+      "placement": {
+        "alignment": "landmarks",
+        "scale": 1.14,
+        "source_pose_deg": {
+          "yaw_deg": -0.7,
+          "pitch_deg": -1.3,
+          "roll_deg": 1.1
+        },
+        "interior_coverage": 1.0,
+        "anchor_error_fraction_of_face_height": 0.041,
+        "raw_mask_coverage": 0.9955,
+        "max_edge_extension_px": 3.6
+      },
+      "source_image_absolute": "C:\\Users\\aa\\Desktop\\project\\data\\raw\\MTF_face_recognition\\test\\Shah Rukh Khan\\Shah Rukh Khan_7.jpg",
+      "source_sha256": "f1f5a3b55a4cfca70f668a0b4954072e46ce2b3fc80c3d0969202f06a1cdd887",
+      "identity_previously_used": false
+    },
+    {
+      "seat_id": "seat_02",
+      "row": "middle",
+      "identity_id": "Cameron Diaz",
+      "source_image": "data/raw/MTF_face_recognition/test/Cameron Diaz/Cameron Diaz_13.jpg",
+      "bbox": {
+        "x1": 402,
+        "y1": 303,
+        "x2": 448,
+        "y2": 367
+      },
+      "placement": {
+        "alignment": "full_ellipse",
+        "scale": 1.11,
+        "source_pose_deg": {
+          "yaw_deg": 2.9,
+          "pitch_deg": 6.7,
+          "roll_deg": 3.3
+        },
+        "interior_coverage": 1.0,
+        "anchor_error_fraction_of_face_height": 0.0426,
+        "raw_mask_coverage": 0.9635,
+        "max_edge_extension_px": 4.2
+      },
+      "source_image_absolute": "C:\\Users\\aa\\Desktop\\project\\data\\raw\\MTF_face_recognition\\test\\Cameron Diaz\\Cameron Diaz_13.jpg",
+      "source_sha256": "e5fde1cca789a8adb8fef835ff9fc682b07c364c1671e50b802ee127248137e5",
+      "identity_previously_used": false
+    },
+    {
+      "seat_id": "seat_03",
+      "row": "middle",
+      "identity_id": "Shahid Kapoor",
+      "source_image": "data/raw/MTF_face_recognition/test/Shahid Kapoor/Shahid Kapoor_1.jpg",
+      "bbox": {
+        "x1": 766,
+        "y1": 295,
+        "x2": 816,
+        "y2": 360
+      },
+      "placement": {
+        "alignment": "landmarks",
+        "scale": 1.14,
+        "source_pose_deg": {
+          "yaw_deg": -2.6,
+          "pitch_deg": 3.0,
+          "roll_deg": 0.9
+        },
+        "interior_coverage": 1.0,
+        "anchor_error_fraction_of_face_height": 0.037,
+        "raw_mask_coverage": 0.9972,
+        "max_edge_extension_px": 1.0
+      },
+      "source_image_absolute": "C:\\Users\\aa\\Desktop\\project\\data\\raw\\MTF_face_recognition\\test\\Shahid Kapoor\\Shahid Kapoor_1.jpg",
+      "source_sha256": "af25a27c28c7305cc1155e81c9dec09c2bf7b579f2432932dc227c8ef58e6682",
+      "identity_previously_used": false
+    },
+    {
+      "seat_id": "seat_04",
+      "row": "middle",
+      "identity_id": "Snoop Dogg",
+      "source_image": "data/raw/MTF_face_recognition/test/Snoop Dogg/Snoop Dogg_0.jpg",
+      "bbox": {
+        "x1": 1147,
+        "y1": 291,
+        "x2": 1200,
+        "y2": 360
+      },
+      "placement": {
+        "alignment": "full_ellipse",
+        "scale": 1.06,
+        "source_pose_deg": {
+          "yaw_deg": 1.1,
+          "pitch_deg": 8.4,
+          "roll_deg": -2.3
+        },
+        "interior_coverage": 1.0,
+        "anchor_error_fraction_of_face_height": 0.0503,
+        "raw_mask_coverage": 0.9986,
+        "max_edge_extension_px": 1.0
+      },
+      "source_image_absolute": "C:\\Users\\aa\\Desktop\\project\\data\\raw\\MTF_face_recognition\\test\\Snoop Dogg\\Snoop Dogg_0.jpg",
+      "source_sha256": "171bb49d13b13ee49cf8fef7296e7cde1ca0d0583855d98dfb22ca82446c94ac",
+      "identity_previously_used": false
+    },
+    {
+      "seat_id": "seat_05",
+      "row": "back",
+      "identity_id": "Arjun Rampal",
+      "source_image": "data/raw/MTF_face_recognition/test/Arjun Rampal/Arjun Rampal_0.jpg",
+      "bbox": {
+        "x1": 104,
+        "y1": 271,
+        "x2": 147,
+        "y2": 316
+      },
+      "placement": {
+        "alignment": "full_ellipse",
+        "scale": 1.11,
+        "source_pose_deg": {
+          "yaw_deg": 4.0,
+          "pitch_deg": 3.2,
+          "roll_deg": 2.4
+        },
+        "interior_coverage": 1.0,
+        "anchor_error_fraction_of_face_height": 0.0899,
+        "visible_forehead_to_eye_width": 0.213,
+        "raw_mask_coverage": 0.9489,
+        "max_edge_extension_px": 5.0
+      },
+      "source_image_absolute": "C:\\Users\\aa\\Desktop\\project\\data\\raw\\MTF_face_recognition\\test\\Arjun Rampal\\Arjun Rampal_0.jpg",
+      "source_sha256": "ef2166da9fdd51384601521d6292744834e5f8b870a323e2d92d5d77e7cf4ae1",
+      "identity_previously_used": false
+    },
+    {
+      "seat_id": "seat_06",
+      "row": "back",
+      "identity_id": "Ji Chang Wook",
+      "source_image": "data/raw/MTF_face_recognition/test/Ji Chang Wook/Ji Chang Wook_0.jpg",
+      "bbox": {
+        "x1": 555,
+        "y1": 239,
+        "x2": 594,
+        "y2": 290
+      },
+      "placement": {
+        "alignment": "landmarks",
+        "scale": 1.14,
+        "source_pose_deg": {
+          "yaw_deg": 0.6,
+          "pitch_deg": 4.4,
+          "roll_deg": -1.8
+        },
+        "interior_coverage": 1.0,
+        "anchor_error_fraction_of_face_height": 0.0404,
+        "raw_mask_coverage": 0.9656,
+        "max_edge_extension_px": 5.0
+      },
+      "source_image_absolute": "C:\\Users\\aa\\Desktop\\project\\data\\raw\\MTF_face_recognition\\test\\Ji Chang Wook\\Ji Chang Wook_0.jpg",
+      "source_sha256": "8452b7af481d980ac7a801ac76228946b31e7235963b79018900af5085534375",
+      "identity_previously_used": false
+    },
+    {
+      "seat_id": "seat_07",
+      "row": "back",
+      "identity_id": "Chris Pine",
+      "source_image": "data/raw/MTF_face_recognition/test/Chris Pine/Chris Pine_2.jpg",
+      "bbox": {
+        "x1": 916,
+        "y1": 246,
+        "x2": 956,
+        "y2": 295
+      },
+      "placement": {
+        "alignment": "landmarks",
+        "scale": 1.14,
+        "source_pose_deg": {
+          "yaw_deg": 1.4,
+          "pitch_deg": 7.8,
+          "roll_deg": -0.6
+        },
+        "interior_coverage": 1.0,
+        "anchor_error_fraction_of_face_height": 0.0425,
+        "raw_mask_coverage": 0.9871,
+        "max_edge_extension_px": 2.0
+      },
+      "source_image_absolute": "C:\\Users\\aa\\Desktop\\project\\data\\raw\\MTF_face_recognition\\test\\Chris Pine\\Chris Pine_2.jpg",
+      "source_sha256": "8c34d3128be1e323ec05bc687e21d6773a70886063010983d67eb3d133b9e126",
+      "identity_previously_used": false
+    },
+    {
+      "seat_id": "seat_08",
+      "row": "far_back",
+      "identity_id": "Viola Davis",
+      "source_image": "data/raw/MTF_face_recognition/test/Viola Davis/Viola Davis_3.jpg",
+      "bbox": {
+        "x1": 692,
+        "y1": 238,
+        "x2": 719,
+        "y2": 276
+      },
+      "placement": {
+        "alignment": "landmarks",
+        "scale": 1.14,
+        "source_pose_deg": {
+          "yaw_deg": -2.1,
+          "pitch_deg": 3.4,
+          "roll_deg": -4.4
+        },
+        "interior_coverage": 1.0,
+        "anchor_error_fraction_of_face_height": 0.0336,
+        "raw_mask_coverage": 0.9973,
+        "max_edge_extension_px": 1.0
+      },
+      "source_image_absolute": "C:\\Users\\aa\\Desktop\\project\\data\\raw\\MTF_face_recognition\\test\\Viola Davis\\Viola Davis_3.jpg",
+      "source_sha256": "a36ec5eb5bfda6a38c71ed15444078f9ed7618bd5f485311604f1569cbfd2d03",
+      "identity_previously_used": false
+    }
+  ]
+}
