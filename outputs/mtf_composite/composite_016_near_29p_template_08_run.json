@@ -1,0 +1,236 @@
+{
+  "image_name": "composite_016_near_29p_template_08.png",
+  "ground_truth": "composite_016_near_29p_template_08_ground_truth.json",
+  "created_utc": "2026-12-29T14:29:35+00:00",
+  "template_sha256": "6072b9b4ebbfe1fc8018491ea054bb08ad8b5bfbe0175578e7b02fdb3a6d3886",
+  "approved_layout_sha256": "232d4930f8274947a4089316d666c26674921b303f8ada38872b59aabcc25fd4",
+  "placement_archive": "C:\\Users\\aa\\Desktop\\ICFD_yoklama_arsivi",
+  "landmarker_model": "C:\\Users\\aa\\Desktop\\ICFD_yoklama_arsivi\\models\\face_landmarker.task",
+  "reference_gallery": "data/raw/MTF_face_recognition/train",
+  "history_registry": "data/mtf_composite/composite_history.sqlite3",
+  "previous_records": [
+    "data/mtf_composite/class_001_back_selection.json",
+    "data/mtf_composite/class_001_back_v2_selection.json",
+    "data/mtf_composite/class_001_back_v3_selection.json",
+    "data/mtf_composite/class_001_front_v4_selection.json",
+    "data/mtf_composite/class_001_middle_v2_selection.json",
+    "data/mtf_composite/class_001_middle_v3_selection.json",
+    "data/mtf_composite/class_001_selection.json",
+    "data/mtf_composite/class_002_back_selection.json",
+    "data/mtf_composite/class_002_back_v3_selection.json",
+    "data/mtf_composite/class_002_front_selection.json",
+    "data/mtf_composite/class_002_front_v2_selection.json",
+    "data/mtf_composite/class_002_front_v3_selection.json",
+    "data/mtf_composite/class_002_front_v4_selection.json",
+    "data/mtf_composite/class_002_front_v5_selection.json",
+    "data/mtf_composite/class_002_middle_selection.json",
+    "outputs/mtf_composite/composite_001_near_08p_template_01_ground_truth.json",
+    "outputs/mtf_composite/composite_002_near_08p_template_01_ground_truth.json",
+    "outputs/mtf_composite/composite_003_near_08p_template_02_ground_truth.json",
+    "outputs/mtf_composite/composite_004_near_08p_template_02_ground_truth.json",
+    "outputs/mtf_composite/composite_005_near_08p_template_03_ground_truth.json",
+    "outputs/mtf_composite/composite_006_near_08p_template_04_ground_truth.json",
+    "outputs/mtf_composite/composite_007_near_08p_template_04_test_ground_truth.json",
+    "outputs/mtf_composite/composite_008_near_15p_template_05_ground_truth.json",
+    "outputs/mtf_composite/composite_009_near_15p_template_05_ground_truth.json",
+    "outputs/mtf_composite/composite_010_near_15p_template_06_ground_truth.json",
+    "outputs/mtf_composite/composite_011_near_15p_template_06_ground_truth.json",
+    "outputs/mtf_composite/composite_012_near_15p_template_06_ground_truth.json",
+    "outputs/mtf_composite/composite_013_far_59p_template_09_ground_truth.json",
+    "outputs/mtf_composite/composite_014_far_59p_template_09_ground_truth.json",
+    "outputs/mtf_composite/composite_015_far_59p_template_09_ground_truth.json"
+  ],
+  "previous_identity_count": 210,
+  "previous_source_count": 319,
+  "layout_rejected_source_count": 0,
+  "validation": {
+    "seat_count": 29,
+    "unique_identities": 29,
+    "unique_source_photos": 29,
+    "source_history_check_passed": true,
+    "boxes_match_masks": true,
+    "outside_masks_unchanged": true,
+    "sources_checked_against_train": true,
+    "scrfd": {
+      "input_size": 640,
+      "score_threshold": 0.5,
+      "nms_threshold": 0.4,
+      "expected_count": 29,
+      "detected_count": 29,
+      "matches": [
+        {
+          "seat_id": "seat_02",
+          "score": 0.9108738303184509
+        },
+        {
+          "seat_id": "seat_03",
+          "score": 0.9063585996627808
+        },
+        {
+          "seat_id": "seat_05",
+          "score": 0.9048993587493896
+        },
+        {
+          "seat_id": "seat_06",
+          "score": 0.9005703330039978
+        },
+        {
+          "seat_id": "seat_04",
+          "score": 0.8997458815574646
+        },
+        {
+          "seat_id": "seat_16",
+          "score": 0.8827115893363953
+        },
+        {
+          "seat_id": "seat_11",
+          "score": 0.8826175928115845
+        },
+        {
+          "seat_id": "seat_23",
+          "score": 0.8793894648551941
+        },
+        {
+          "seat_id": "seat_09",
+          "score": 0.873884916305542
+        },
+        {
+          "seat_id": "seat_01",
+          "score": 0.8725812435150146
+        },
+        {
+          "seat_id": "seat_15",
+          "score": 0.8714414834976196
+        },
+        {
+          "seat_id": "seat_08",
+          "score": 0.8711100816726685
+        },
+        {
+          "seat_id": "seat_22",
+          "score": 0.8707973957061768
+        },
+        {
+          "seat_id": "seat_13",
+          "score": 0.8658497333526611
+        },
+        {
+          "seat_id": "seat_07",
+          "score": 0.8651803731918335
+        },
+        {
+          "seat_id": "seat_12",
+          "score": 0.8631822466850281
+        },
+        {
+          "seat_id": "seat_17",
+          "score": 0.8573644161224365
+        },
+        {
+          "seat_id": "seat_10",
+          "score": 0.8558773994445801
+        },
+        {
+          "seat_id": "seat_29",
+          "score": 0.8459622859954834
+        },
+        {
+          "seat_id": "seat_14",
+          "score": 0.8451955318450928
+        },
+        {
+          "seat_id": "seat_20",
+          "score": 0.8311605453491211
+        },
+        {
+          "seat_id": "seat_28",
+          "score": 0.8262115716934204
+        },
+        {
+          "seat_id": "seat_21",
+          "score": 0.8199641704559326
+        },
+        {
+          "seat_id": "seat_25",
+          "score": 0.8180880546569824
+        },
+        {
+          "seat_id": "seat_18",
+          "score": 0.803818941116333
+        },
+        {
+          "seat_id": "seat_24",
+          "score": 0.8000128865242004
+        },
+        {
+          "seat_id": "seat_26",
+          "score": 0.7871536016464233
+        },
+        {
+          "seat_id": "seat_27",
+          "score": 0.775520920753479
+        },
+        {
+          "seat_id": "seat_19",
+          "score": 0.7739942669868469
+        }
+      ],
+      "unmatched_seats": []
+    }
+  },
+  "warnings": [
+    "seat_01: Jennifer Lawrence farklı bir kaynak fotoğrafla tekrar kullanıldı.",
+    "seat_04: Angelina Jolie farklı bir kaynak fotoğrafla tekrar kullanıldı.",
+    "seat_07: Robert De Niro farklı bir kaynak fotoğrafla tekrar kullanıldı.",
+    "seat_08: Amy Adams farklı bir kaynak fotoğrafla tekrar kullanıldı.",
+    "seat_09: Stephen Amell farklı bir kaynak fotoğrafla tekrar kullanıldı.",
+    "seat_10: Al Pacino farklı bir kaynak fotoğrafla tekrar kullanıldı.",
+    "seat_11: Julia Roberts farklı bir kaynak fotoğrafla tekrar kullanıldı.",
+    "seat_14: Emma Watson farklı bir kaynak fotoğrafla tekrar kullanıldı.",
+    "seat_15: Hugh Jackman farklı bir kaynak fotoğrafla tekrar kullanıldı.",
+    "seat_16: Charlize Theron farklı bir kaynak fotoğrafla tekrar kullanıldı.",
+    "seat_18: Gwyneth Paltrow farklı bir kaynak fotoğrafla tekrar kullanıldı.",
+    "seat_19: Hrithik Roshan farklı bir kaynak fotoğrafla tekrar kullanıldı.",
+    "seat_20: Shah Rukh Khan farklı bir kaynak fotoğrafla tekrar kullanıldı.",
+    "seat_21: Tamannaah Bhatia farklı bir kaynak fotoğrafla tekrar kullanıldı.",
+    "seat_24: Jung Hae-in farklı bir kaynak fotoğrafla tekrar kullanıldı.",
+    "seat_25: Halle Berry farklı bir kaynak fotoğrafla tekrar kullanıldı.",
+    "seat_27: Jennifer Hudson farklı bir kaynak fotoğrafla tekrar kullanıldı.",
+    "seat_28: Priyanka Chopra Jonas farklı bir kaynak fotoğrafla tekrar kullanıldı.",
+    "seat_29: Emily Blunt farklı bir kaynak fotoğrafla tekrar kullanıldı.",
+    "seat_03: Jennifer Connelly farklı bir kaynak fotoğrafla tekrar kullanıldı.",
+    "seat_05: Shahid Kapoor farklı bir kaynak fotoğrafla tekrar kullanıldı.",
+    "seat_06: Deepika Padukone farklı bir kaynak fotoğrafla tekrar kullanıldı.",
+    "seat_13: Kim Soo Hyun farklı bir kaynak fotoğrafla tekrar kullanıldı.",
+    "seat_13: kenar doldurma öncesi maske kapsamı %94.5.",
+    "seat_17: Oprah Winfrey farklı bir kaynak fotoğrafla tekrar kullanıldı.",
+    "seat_23: Kim Hee-sun farklı bir kaynak fotoğrafla tekrar kullanıldı.",
+    "seat_02: Kang Ha-neul farklı bir kaynak fotoğrafla tekrar kullanıldı.",
+    "seat_02: kenar doldurma öncesi maske kapsamı %97.6.",
+    "seat_12: Jamie Foxx farklı bir kaynak fotoğrafla tekrar kullanıldı.",
+    "seat_22: Song Joong Ki farklı bir kaynak fotoğrafla tekrar kullanıldı.",
+    "seat_26: Joseph Morgan farklı bir kaynak fotoğrafla tekrar kullanıldı.",
+    "seat_26: kenar doldurma öncesi maske kapsamı %94.8."
+  ],
+  "visual_review": {
+    "replaced_seats": [
+      "seat_02",
+      "seat_03",
+      "seat_05",
+      "seat_06",
+      "seat_12",
+      "seat_13",
+      "seat_17",
+      "seat_22",
+      "seat_23",
+      "seat_26"
+    ],
+    "reason": "The new portraits reduce visible accessories, strong lighting, and occlusions.",
+    "user_requested_replacements": [
+      "seat_02",
+      "seat_12",
+      "seat_22",
+      "seat_26"
+    ]
+  }
+}

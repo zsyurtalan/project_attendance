@@ -1,0 +1,322 @@
+{
+  "image_name": "composite_013_far_59p_template_09.png",
+  "ground_truth": "composite_013_far_59p_template_09_ground_truth.json",
+  "created_utc": "2026-12-29T13:28:05+00:00",
+  "template_sha256": "53875ff79f1522df61c2278ef3164003cb22ee2a7b6a6b81ec4d373e8412695d",
+  "approved_layout_sha256": "be8e086f2f438de4736d34d85bc6d26114d90218d8cc15ec4d3f8a8e3653e77e",
+  "placement_archive": "C:\\Users\\aa\\Desktop\\ICFD_yoklama_arsivi",
+  "landmarker_model": "C:\\Users\\aa\\Desktop\\ICFD_yoklama_arsivi\\models\\face_landmarker.task",
+  "reference_gallery": "data/raw/MTF_face_recognition/train",
+  "history_registry": "data/mtf_composite/composite_history.sqlite3",
+  "previous_records": [
+    "data/mtf_composite/class_001_back_selection.json",
+    "data/mtf_composite/class_001_back_v2_selection.json",
+    "data/mtf_composite/class_001_back_v3_selection.json",
+    "data/mtf_composite/class_001_front_v4_selection.json",
+    "data/mtf_composite/class_001_middle_v2_selection.json",
+    "data/mtf_composite/class_001_middle_v3_selection.json",
+    "data/mtf_composite/class_001_selection.json",
+    "data/mtf_composite/class_002_back_selection.json",
+    "data/mtf_composite/class_002_back_v3_selection.json",
+    "data/mtf_composite/class_002_front_selection.json",
+    "data/mtf_composite/class_002_front_v2_selection.json",
+    "data/mtf_composite/class_002_front_v3_selection.json",
+    "data/mtf_composite/class_002_front_v4_selection.json",
+    "data/mtf_composite/class_002_front_v5_selection.json",
+    "data/mtf_composite/class_002_middle_selection.json",
+    "outputs/mtf_composite/composite_001_near_08p_template_01_ground_truth.json",
+    "outputs/mtf_composite/composite_002_near_08p_template_01_ground_truth.json",
+    "outputs/mtf_composite/composite_003_near_08p_template_02_ground_truth.json",
+    "outputs/mtf_composite/composite_004_near_08p_template_02_ground_truth.json",
+    "outputs/mtf_composite/composite_005_near_08p_template_03_ground_truth.json",
+    "outputs/mtf_composite/composite_006_near_08p_template_04_ground_truth.json",
+    "outputs/mtf_composite/composite_007_near_08p_template_04_test_ground_truth.json",
+    "outputs/mtf_composite/composite_008_near_15p_template_05_ground_truth.json",
+    "outputs/mtf_composite/composite_009_near_15p_template_05_ground_truth.json",
+    "outputs/mtf_composite/composite_010_near_15p_template_06_ground_truth.json",
+    "outputs/mtf_composite/composite_011_near_15p_template_06_ground_truth.json",
+    "outputs/mtf_composite/composite_012_near_15p_template_06_ground_truth.json"
+  ],
+  "previous_identity_count": 140,
+  "previous_source_count": 142,
+  "layout_rejected_source_count": 0,
+  "validation": {
+    "seat_count": 59,
+    "unique_identities": 59,
+    "unique_source_photos": 59,
+    "source_history_check_passed": true,
+    "boxes_match_masks": true,
+    "outside_masks_unchanged": true,
+    "sources_checked_against_train": true,
+    "scrfd": {
+      "input_size": 640,
+      "score_threshold": 0.5,
+      "nms_threshold": 0.4,
+      "expected_count": 59,
+      "detected_count": 53,
+      "matches": [
+        {
+          "seat_id": "seat_07",
+          "score": 0.8847946524620056
+        },
+        {
+          "seat_id": "seat_02",
+          "score": 0.8823919892311096
+        },
+        {
+          "seat_id": "seat_06",
+          "score": 0.8755058646202087
+        },
+        {
+          "seat_id": "seat_03",
+          "score": 0.8745323419570923
+        },
+        {
+          "seat_id": "seat_17",
+          "score": 0.865302324295044
+        },
+        {
+          "seat_id": "seat_01",
+          "score": 0.8590127229690552
+        },
+        {
+          "seat_id": "seat_08",
+          "score": 0.8523024320602417
+        },
+        {
+          "seat_id": "seat_11",
+          "score": 0.8488979935646057
+        },
+        {
+          "seat_id": "seat_05",
+          "score": 0.8483558893203735
+        },
+        {
+          "seat_id": "seat_15",
+          "score": 0.8474032282829285
+        },
+        {
+          "seat_id": "seat_27",
+          "score": 0.8453426361083984
+        },
+        {
+          "seat_id": "seat_19",
+          "score": 0.8436007499694824
+        },
+        {
+          "seat_id": "seat_10",
+          "score": 0.8427131772041321
+        },
+        {
+          "seat_id": "seat_13",
+          "score": 0.8361334204673767
+        },
+        {
+          "seat_id": "seat_04",
+          "score": 0.832342267036438
+        },
+        {
+          "seat_id": "seat_09",
+          "score": 0.8311182856559753
+        },
+        {
+          "seat_id": "seat_14",
+          "score": 0.830642819404602
+        },
+        {
+          "seat_id": "seat_16",
+          "score": 0.8284744024276733
+        },
+        {
+          "seat_id": "seat_18",
+          "score": 0.8171583414077759
+        },
+        {
+          "seat_id": "seat_23",
+          "score": 0.8150839805603027
+        },
+        {
+          "seat_id": "seat_38",
+          "score": 0.8088177442550659
+        },
+        {
+          "seat_id": "seat_12",
+          "score": 0.7952088117599487
+        },
+        {
+          "seat_id": "seat_21",
+          "score": 0.792242169380188
+        },
+        {
+          "seat_id": "seat_56",
+          "score": 0.7911975383758545
+        },
+        {
+          "seat_id": "seat_26",
+          "score": 0.789980411529541
+        },
+        {
+          "seat_id": "seat_39",
+          "score": 0.776523232460022
+        },
+        {
+          "seat_id": "seat_36",
+          "score": 0.7649149894714355
+        },
+        {
+          "seat_id": "seat_48",
+          "score": 0.7595874071121216
+        },
+        {
+          "seat_id": "seat_22",
+          "score": 0.7577701210975647
+        },
+        {
+          "seat_id": "seat_30",
+          "score": 0.7413133978843689
+        },
+        {
+          "seat_id": "seat_31",
+          "score": 0.7410988807678223
+        },
+        {
+          "seat_id": "seat_25",
+          "score": 0.73464435338974
+        },
+        {
+          "seat_id": "seat_37",
+          "score": 0.7342032194137573
+        },
+        {
+          "seat_id": "seat_49",
+          "score": 0.7333471775054932
+        },
+        {
+          "seat_id": "seat_54",
+          "score": 0.7105149030685425
+        },
+        {
+          "seat_id": "seat_24",
+          "score": 0.7066429257392883
+        },
+        {
+          "seat_id": "seat_43",
+          "score": 0.7018888592720032
+        },
+        {
+          "seat_id": "seat_41",
+          "score": 0.7012819051742554
+        },
+        {
+          "seat_id": "seat_20",
+          "score": 0.70089191198349
+        },
+        {
+          "seat_id": "seat_53",
+          "score": 0.699499249458313
+        },
+        {
+          "seat_id": "seat_29",
+          "score": 0.6973584890365601
+        },
+        {
+          "seat_id": "seat_34",
+          "score": 0.6897460222244263
+        },
+        {
+          "seat_id": "seat_33",
+          "score": 0.677566409111023
+        },
+        {
+          "seat_id": "seat_35",
+          "score": 0.6705232858657837
+        },
+        {
+          "seat_id": "seat_28",
+          "score": 0.6431867480278015
+        },
+        {
+          "seat_id": "seat_50",
+          "score": 0.6282135248184204
+        },
+        {
+          "seat_id": "seat_46",
+          "score": 0.6215752363204956
+        },
+        {
+          "seat_id": "seat_32",
+          "score": 0.6122475266456604
+        },
+        {
+          "seat_id": "seat_44",
+          "score": 0.605537474155426
+        },
+        {
+          "seat_id": "seat_47",
+          "score": 0.5994945764541626
+        },
+        {
+          "seat_id": "seat_45",
+          "score": 0.5455905199050903
+        },
+        {
+          "seat_id": "seat_57",
+          "score": 0.5145366191864014
+        },
+        {
+          "seat_id": "seat_40",
+          "score": 0.5077028274536133
+        }
+      ],
+      "unmatched_seats": [
+        "seat_42",
+        "seat_51",
+        "seat_52",
+        "seat_55",
+        "seat_58",
+        "seat_59"
+      ]
+    }
+  },
+  "warnings": [
+    "seat_05: kenar doldurma öncesi maske kapsamı %96.8.",
+    "seat_11: kenar doldurma öncesi maske kapsamı %97.3.",
+    "seat_12: kenar doldurma öncesi maske kapsamı %94.0.",
+    "seat_13: kenar doldurma öncesi maske kapsamı %97.3.",
+    "seat_14: kenar doldurma öncesi maske kapsamı %94.9.",
+    "seat_15: kenar doldurma öncesi maske kapsamı %94.6.",
+    "seat_16: kenar doldurma öncesi maske kapsamı %96.6.",
+    "seat_17: kenar doldurma öncesi maske kapsamı %97.1.",
+    "seat_18: kenar doldurma öncesi maske kapsamı %97.8.",
+    "seat_19: kenar doldurma öncesi maske kapsamı %94.1.",
+    "seat_21: kenar doldurma öncesi maske kapsamı %96.4.",
+    "seat_22: kenar doldurma öncesi maske kapsamı %95.6.",
+    "seat_23: kenar doldurma öncesi maske kapsamı %97.3.",
+    "seat_24: kenar doldurma öncesi maske kapsamı %94.6.",
+    "seat_28: kenar doldurma öncesi maske kapsamı %94.6.",
+    "seat_30: kenar doldurma öncesi maske kapsamı %94.8.",
+    "seat_32: kenar doldurma öncesi maske kapsamı %95.6.",
+    "seat_35: kenar doldurma öncesi maske kapsamı %96.9.",
+    "seat_37: kenar doldurma öncesi maske kapsamı %95.7.",
+    "seat_42: kenar doldurma öncesi maske kapsamı %97.3.",
+    "seat_44: kenar doldurma öncesi maske kapsamı %96.6.",
+    "seat_45: kenar doldurma öncesi maske kapsamı %94.1.",
+    "seat_46: kenar doldurma öncesi maske kapsamı %95.2.",
+    "seat_47: kenar doldurma öncesi maske kapsamı %96.2.",
+    "seat_48: kenar doldurma öncesi maske kapsamı %94.5.",
+    "seat_49: kenar doldurma öncesi maske kapsamı %96.4.",
+    "seat_58: kenar doldurma öncesi maske kapsamı %95.8.",
+    "seat_33: kenar doldurma öncesi maske kapsamı %96.6.",
+    "seat_38: kenar doldurma öncesi maske kapsamı %97.3.",
+    "seat_40: kenar doldurma öncesi maske kapsamı %95.3.",
+    "SCRFD tespitleri tüm Ground Truth koltuklarıyla birebir eşleşmedi."
+  ],
+  "visual_review": {
+    "replaced_seats": [
+      "seat_33",
+      "seat_38",
+      "seat_40"
+    ],
+    "reason": "The new portraits have fewer lighting, expression, or occlusion artifacts."
+  }
+}

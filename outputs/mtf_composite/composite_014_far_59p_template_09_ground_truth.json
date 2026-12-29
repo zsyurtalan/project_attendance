@@ -1,0 +1,1666 @@
+{
+  "image_name": "composite_014_far_59p_template_09.png",
+  "template": "templates/classroom_09.jpeg",
+  "approved_layout": "templates/classroom_09_faces_manual_approved.json",
+  "image_size": {
+    "width": 2688,
+    "height": 1512
+  },
+  "bbox_format": "xyxy; x1, y1 inclusive; x2, y2 exclusive",
+  "identity_id_convention": "MTF identity folder name",
+  "person_count": 59,
+  "people": [
+    {
+      "seat_id": "seat_01",
+      "row": "front",
+      "identity_id": "Kriti Sanon",
+      "source_image": "data/raw/MTF_face_recognition/test/Kriti Sanon/Kriti Sanon_0.jpg",
+      "bbox": {
+        "x1": 296,
+        "y1": 994,
+        "x2": 367,
+        "y2": 1079
+      },
+      "placement": {
+        "alignment": "full_ellipse",
+        "scale": 1.11,
+        "source_pose_deg": {
+          "yaw_deg": 14.1,
+          "pitch_deg": 6.4,
+          "roll_deg": -6.7
+        },
+        "interior_coverage": 1.0,
+        "anchor_error_fraction_of_face_height": 0.152,
+        "raw_mask_coverage": 0.9768,
+        "max_edge_extension_px": 4.2
+      },
+      "source_image_absolute": "C:\\Users\\aa\\Desktop\\project\\data\\raw\\MTF_face_recognition\\test\\Kriti Sanon\\Kriti Sanon_0.jpg",
+      "source_sha256": "0e0653a28659e9bf382b7e64fc2c34b5ba8346ffb114a0f93c56a3d1ad863bb1",
+      "identity_previously_used": false
+    },
+    {
+      "seat_id": "seat_02",
+      "row": "front",
+      "identity_id": "Michael Fassbender",
+      "source_image": "data/raw/MTF_face_recognition/test/Michael Fassbender/Michael Fassbender_3.jpg",
+      "bbox": {
+        "x1": 615,
+        "y1": 980,
+        "x2": 675,
+        "y2": 1059
+      },
+      "placement": {
+        "alignment": "full_ellipse",
+        "scale": 1.11,
+        "source_pose_deg": {
+          "yaw_deg": -2.1,
+          "pitch_deg": 12.4,
+          "roll_deg": -3.6
+        },
+        "interior_coverage": 1.0,
+        "anchor_error_fraction_of_face_height": 0.0616,
+        "raw_mask_coverage": 1.0,
+        "max_edge_extension_px": 0.0
+      },
+      "source_image_absolute": "C:\\Users\\aa\\Desktop\\project\\data\\raw\\MTF_face_recognition\\test\\Michael Fassbender\\Michael Fassbender_3.jpg",
+      "source_sha256": "ecb2ac035f93a54bbc6cb07ccea7174d2b7bbac60b06b3284b258f4a4cd3ba13",
+      "identity_previously_used": true
+    },
+    {
+      "seat_id": "seat_03",
+      "row": "front",
+      "identity_id": "Kim So-hyun",
+      "source_image": "data/raw/MTF_face_recognition/test/Kim So-hyun/Kim So-hyun_5.jpg",
+      "bbox": {
+        "x1": 905,
+        "y1": 969,
+        "x2": 968,
+        "y2": 1049
+      },
+      "placement": {
+        "alignment": "full_ellipse",
+        "scale": 1.11,
+        "source_pose_deg": {
+          "yaw_deg": -15.1,
+          "pitch_deg": 4.2,
+          "roll_deg": -8.8
+        },
+        "interior_coverage": 1.0,
+        "anchor_error_fraction_of_face_height": 0.1417,
+        "raw_mask_coverage": 0.9748,
+        "max_edge_extension_px": 4.39
+      },
+      "source_image_absolute": "C:\\Users\\aa\\Desktop\\project\\data\\raw\\MTF_face_recognition\\test\\Kim So-hyun\\Kim So-hyun_5.jpg",
+      "source_sha256": "a0dd1d44be3a2921f76564a76f656682b69491804a0cd39259eaa1b32221c5c5",
+      "identity_previously_used": false
+    },
+    {
+      "seat_id": "seat_04",
+      "row": "front",
+      "identity_id": "Vidya Balan",
+      "source_image": "data/raw/MTF_face_recognition/test/Vidya Balan/Vidya Balan_0.jpg",
+      "bbox": {
+        "x1": 1180,
+        "y1": 971,
+        "x2": 1238,
+        "y2": 1049
+      },
+      "placement": {
+        "alignment": "full_ellipse",
+        "scale": 1.11,
+        "source_pose_deg": {
+          "yaw_deg": -12.7,
+          "pitch_deg": 8.3,
+          "roll_deg": 2.4
+        },
+        "interior_coverage": 1.0,
+        "anchor_error_fraction_of_face_height": 0.1182,
+        "raw_mask_coverage": 0.9991,
+        "max_edge_extension_px": 1.0
+      },
+      "source_image_absolute": "C:\\Users\\aa\\Desktop\\project\\data\\raw\\MTF_face_recognition\\test\\Vidya Balan\\Vidya Balan_0.jpg",
+      "source_sha256": "01e9dd52200fb4473861c47a91a0246d6ef282c649c0a058f83068a0b3ce1a47",
+      "identity_previously_used": true
+    },
+    {
+      "seat_id": "seat_05",
+      "row": "front",
+      "identity_id": "Ice Cube",
+      "source_image": "data/raw/MTF_face_recognition/test/Ice Cube/Ice Cube_0.jpg",
+      "bbox": {
+        "x1": 1459,
+        "y1": 963,
+        "x2": 1525,
+        "y2": 1044
+      },
+      "placement": {
+        "alignment": "full_ellipse",
+        "scale": 1.11,
+        "source_pose_deg": {
+          "yaw_deg": 3.0,
+          "pitch_deg": -16.0,
+          "roll_deg": 3.8
+        },
+        "interior_coverage": 1.0,
+        "anchor_error_fraction_of_face_height": 0.1037,
+        "raw_mask_coverage": 0.9865,
+        "max_edge_extension_px": 3.2
+      },
+      "source_image_absolute": "C:\\Users\\aa\\Desktop\\project\\data\\raw\\MTF_face_recognition\\test\\Ice Cube\\Ice Cube_0.jpg",
+      "source_sha256": "99f588204e0077686fc5adc5f419c31c81128e4be105eefdb5046ac614556ea6",
+      "identity_previously_used": false
+    },
+    {
+      "seat_id": "seat_06",
+      "row": "front",
+      "identity_id": "Jensen Ackles",
+      "source_image": "data/raw/MTF_face_recognition/test/Jensen Ackles/Jensen Ackles_7.jpg",
+      "bbox": {
+        "x1": 1737,
+        "y1": 971,
+        "x2": 1796,
+        "y2": 1047
+      },
+      "placement": {
+        "alignment": "full_ellipse",
+        "scale": 1.11,
+        "source_pose_deg": {
+          "yaw_deg": 11.4,
+          "pitch_deg": 6.0,
+          "roll_deg": -11.0
+        },
+        "interior_coverage": 1.0,
+        "anchor_error_fraction_of_face_height": 0.1296,
+        "raw_mask_coverage": 0.9935,
+        "max_edge_extension_px": 2.8
+      },
+      "source_image_absolute": "C:\\Users\\aa\\Desktop\\project\\data\\raw\\MTF_face_recognition\\test\\Jensen Ackles\\Jensen Ackles_7.jpg",
+      "source_sha256": "791f59a1e8ed3cf5aadb83c80757e90a032d6b4595593f09c78d0ee1c75ada75",
+      "identity_previously_used": true
+    },
+    {
+      "seat_id": "seat_07",
+      "row": "front",
+      "identity_id": "Lee Ji-ah",
+      "source_image": "data/raw/MTF_face_recognition/test/Lee Ji-ah/Lee Ji-ah_0.jpg",
+      "bbox": {
+        "x1": 2029,
+        "y1": 979,
+        "x2": 2092,
+        "y2": 1060
+      },
+      "placement": {
+        "alignment": "full_ellipse",
+        "scale": 1.11,
+        "source_pose_deg": {
+          "yaw_deg": -11.4,
+          "pitch_deg": 8.3,
+          "roll_deg": 3.9
+        },
+        "interior_coverage": 1.0,
+        "anchor_error_fraction_of_face_height": 0.1443,
+        "raw_mask_coverage": 0.9851,
+        "max_edge_extension_px": 5.0
+      },
+      "source_image_absolute": "C:\\Users\\aa\\Desktop\\project\\data\\raw\\MTF_face_recognition\\test\\Lee Ji-ah\\Lee Ji-ah_0.jpg",
+      "source_sha256": "a15c4bfbbff32dd062b673aa105d1e588d008f8609b9a5e1c264aa97642b46bc",
+      "identity_previously_used": false
+    },
+    {
+      "seat_id": "seat_08",
+      "row": "row_02",
+      "identity_id": "Kang Han-na",
+      "source_image": "data/raw/MTF_face_recognition/test/Kang Han-na/Kang Han-na_0.jpg",
+      "bbox": {
+        "x1": 238,
+        "y1": 847,
+        "x2": 294,
+        "y2": 915
+      },
+      "placement": {
+        "alignment": "full_ellipse",
+        "scale": 1.11,
+        "source_pose_deg": {
+          "yaw_deg": -15.9,
+          "pitch_deg": 7.9,
+          "roll_deg": -13.3
+        },
+        "interior_coverage": 1.0,
+        "anchor_error_fraction_of_face_height": 0.1297,
+        "raw_mask_coverage": 0.979,
+        "max_edge_extension_px": 5.0
+      },
+      "source_image_absolute": "C:\\Users\\aa\\Desktop\\project\\data\\raw\\MTF_face_recognition\\test\\Kang Han-na\\Kang Han-na_0.jpg",
+      "source_sha256": "087e1e8c226a602db86de80639bc003981d18991e84f00f944d079b688f0dfa8",
+      "identity_previously_used": false
+    },
+    {
+      "seat_id": "seat_09",
+      "row": "row_02",
+      "identity_id": "Pooja Hegde",
+      "source_image": "data/raw/MTF_face_recognition/test/Pooja Hegde/Pooja Hegde_0.jpg",
+      "bbox": {
+        "x1": 492,
+        "y1": 842,
+        "x2": 546,
+        "y2": 908
+      },
+      "placement": {
+        "alignment": "full_ellipse",
+        "scale": 1.11,
+        "source_pose_deg": {
+          "yaw_deg": 14.8,
+          "pitch_deg": 9.9,
+          "roll_deg": 13.6
+        },
+        "interior_coverage": 1.0,
+        "anchor_error_fraction_of_face_height": 0.1055,
+        "raw_mask_coverage": 0.9524,
+        "max_edge_extension_px": 4.39
+      },
+      "source_image_absolute": "C:\\Users\\aa\\Desktop\\project\\data\\raw\\MTF_face_recognition\\test\\Pooja Hegde\\Pooja Hegde_0.jpg",
+      "source_sha256": "c9e94fcc1992a6411688365cd98583b4d5ec7841bc3dfebab1ed409a8990ff12",
+      "identity_previously_used": false
+    },
+    {
+      "seat_id": "seat_10",
+      "row": "row_02",
+      "identity_id": "Cameron Diaz",
+      "source_image": "data/raw/MTF_face_recognition/test/Cameron Diaz/Cameron Diaz_6.jpg",
+      "bbox": {
+        "x1": 748,
+        "y1": 836,
+        "x2": 797,
+        "y2": 898
+      },
+      "placement": {
+        "alignment": "full_ellipse",
+        "scale": 1.11,
+        "source_pose_deg": {
+          "yaw_deg": 1.4,
+          "pitch_deg": -0.7,
+          "roll_deg": 3.7
+        },
+        "interior_coverage": 1.0,
+        "anchor_error_fraction_of_face_height": 0.0636,
+        "raw_mask_coverage": 0.997,
+        "max_edge_extension_px": 1.0
+      },
+      "source_image_absolute": "C:\\Users\\aa\\Desktop\\project\\data\\raw\\MTF_face_recognition\\test\\Cameron Diaz\\Cameron Diaz_6.jpg",
+      "source_sha256": "eb9a54a0560cea562a327b4f319d7d27d6dbc33a6d2cc455778454e442693ca0",
+      "identity_previously_used": true
+    },
+    {
+      "seat_id": "seat_11",
+      "row": "row_02",
+      "identity_id": "Angelina Jolie",
+      "source_image": "data/raw/MTF_face_recognition/test/Angelina Jolie/Angelina Jolie_10.jpg",
+      "bbox": {
+        "x1": 983,
+        "y1": 836,
+        "x2": 1032,
+        "y2": 891
+      },
+      "placement": {
+        "alignment": "full_ellipse",
+        "scale": 1.11,
+        "source_pose_deg": {
+          "yaw_deg": 2.4,
+          "pitch_deg": 5.4,
+          "roll_deg": -0.8
+        },
+        "interior_coverage": 1.0,
+        "anchor_error_fraction_of_face_height": 0.0801,
+        "raw_mask_coverage": 0.9775,
+        "max_edge_extension_px": 4.0
+      },
+      "source_image_absolute": "C:\\Users\\aa\\Desktop\\project\\data\\raw\\MTF_face_recognition\\test\\Angelina Jolie\\Angelina Jolie_10.jpg",
+      "source_sha256": "31e81f053ca00ac564862d58b7e0c172aaee0d0bbe627870a7dcd1d75258f8cc",
+      "identity_previously_used": true
+    },
+    {
+      "seat_id": "seat_12",
+      "row": "row_02",
+      "identity_id": "Chris Evans",
+      "source_image": "data/raw/MTF_face_recognition/test/Chris Evans/Chris Evans_0.jpg",
+      "bbox": {
+        "x1": 1208,
+        "y1": 829,
+        "x2": 1258,
+        "y2": 891
+      },
+      "placement": {
+        "alignment": "full_ellipse",
+        "scale": 1.06,
+        "source_pose_deg": {
+          "yaw_deg": 5.1,
+          "pitch_deg": -2.7,
+          "roll_deg": 3.5
+        },
+        "interior_coverage": 1.0,
+        "anchor_error_fraction_of_face_height": 0.0555,
+        "raw_mask_coverage": 0.9771,
+        "max_edge_extension_px": 3.6
+      },
+      "source_image_absolute": "C:\\Users\\aa\\Desktop\\project\\data\\raw\\MTF_face_recognition\\test\\Chris Evans\\Chris Evans_0.jpg",
+      "source_sha256": "1415acbeaad106f2ffc94f3595f6a21c16c48c63f724990a1943284b866b5d70",
+      "identity_previously_used": true
+    },
+    {
+      "seat_id": "seat_13",
+      "row": "row_02",
+      "identity_id": "Hema Malini",
+      "source_image": "data/raw/MTF_face_recognition/test/Hema Malini/Hema Malini_1.jpg",
+      "bbox": {
+        "x1": 1437,
+        "y1": 830,
+        "x2": 1480,
+        "y2": 891
+      },
+      "placement": {
+        "alignment": "full_ellipse",
+        "scale": 1.06,
+        "source_pose_deg": {
+          "yaw_deg": -5.7,
+          "pitch_deg": -0.1,
+          "roll_deg": -6.3
+        },
+        "interior_coverage": 1.0,
+        "anchor_error_fraction_of_face_height": 0.0339,
+        "raw_mask_coverage": 0.9995,
+        "max_edge_extension_px": 1.0
+      },
+      "source_image_absolute": "C:\\Users\\aa\\Desktop\\project\\data\\raw\\MTF_face_recognition\\test\\Hema Malini\\Hema Malini_1.jpg",
+      "source_sha256": "26ae3d21c3fb846c6975ee790220934cdea0290ecd766526f3e1d6286989af9b",
+      "identity_previously_used": true
+    },
+    {
+      "seat_id": "seat_14",
+      "row": "row_02",
+      "identity_id": "Queen Latifah",
+      "source_image": "data/raw/MTF_face_recognition/test/Queen Latifah/Queen Latifah_2.jpg",
+      "bbox": {
+        "x1": 1677,
+        "y1": 831,
+        "x2": 1723,
+        "y2": 892
+      },
+      "placement": {
+        "alignment": "full_ellipse",
+        "scale": 1.11,
+        "source_pose_deg": {
+          "yaw_deg": -0.6,
+          "pitch_deg": -0.8,
+          "roll_deg": -0.5
+        },
+        "interior_coverage": 1.0,
+        "anchor_error_fraction_of_face_height": 0.0939,
+        "raw_mask_coverage": 0.9732,
+        "max_edge_extension_px": 5.0
+      },
+      "source_image_absolute": "C:\\Users\\aa\\Desktop\\project\\data\\raw\\MTF_face_recognition\\test\\Queen Latifah\\Queen Latifah_2.jpg",
+      "source_sha256": "64788dd78d6b1235505981075fff4e347b7b868afda027ad88a7459ec2d7498c",
+      "identity_previously_used": true
+    },
+    {
+      "seat_id": "seat_15",
+      "row": "row_02",
+      "identity_id": "Michael B. Jordan",
+      "source_image": "data/raw/MTF_face_recognition/test/Michael B. Jordan/Michael B. Jordan_2.jpg",
+      "bbox": {
+        "x1": 1916,
+        "y1": 840,
+        "x2": 1964,
+        "y2": 898
+      },
+      "placement": {
+        "alignment": "full_ellipse",
+        "scale": 1.11,
+        "source_pose_deg": {
+          "yaw_deg": -9.0,
+          "pitch_deg": 11.6,
+          "roll_deg": -1.1
+        },
+        "interior_coverage": 1.0,
+        "anchor_error_fraction_of_face_height": 0.1071,
+        "raw_mask_coverage": 0.97,
+        "max_edge_extension_px": 3.6
+      },
+      "source_image_absolute": "C:\\Users\\aa\\Desktop\\project\\data\\raw\\MTF_face_recognition\\test\\Michael B. Jordan\\Michael B. Jordan_2.jpg",
+      "source_sha256": "cf1b1d350b4367561e56eafc072368b398481dbfb7e2dae9cbfe49268a570851",
+      "identity_previously_used": false
+    },
+    {
+      "seat_id": "seat_16",
+      "row": "row_02",
+      "identity_id": "Deepika Padukone",
+      "source_image": "data/raw/MTF_face_recognition/test/Deepika Padukone/Deepika Padukone_4.jpg",
+      "bbox": {
+        "x1": 2181,
+        "y1": 847,
+        "x2": 2232,
+        "y2": 911
+      },
+      "placement": {
+        "alignment": "full_ellipse",
+        "scale": 1.11,
+        "source_pose_deg": {
+          "yaw_deg": -2.6,
+          "pitch_deg": 9.7,
+          "roll_deg": 4.5
+        },
+        "interior_coverage": 1.0,
+        "anchor_error_fraction_of_face_height": 0.0719,
+        "raw_mask_coverage": 0.9876,
+        "max_edge_extension_px": 4.0
+      },
+      "source_image_absolute": "C:\\Users\\aa\\Desktop\\project\\data\\raw\\MTF_face_recognition\\test\\Deepika Padukone\\Deepika Padukone_4.jpg",
+      "source_sha256": "60502c1fd91e6ab32e6370191425a8a3870feeb96231f16bbf2e192b07cf66ad",
+      "identity_previously_used": true
+    },
+    {
+      "seat_id": "seat_17",
+      "row": "row_02",
+      "identity_id": "Robert De Niro",
+      "source_image": "data/raw/MTF_face_recognition/test/Robert De Niro/Robert De Niro_3.jpg",
+      "bbox": {
+        "x1": 2426,
+        "y1": 849,
+        "x2": 2484,
+        "y2": 917
+      },
+      "placement": {
+        "alignment": "full_ellipse",
+        "scale": 1.0,
+        "source_pose_deg": {
+          "yaw_deg": 1.6,
+          "pitch_deg": 13.8,
+          "roll_deg": -3.7
+        },
+        "interior_coverage": 1.0,
+        "anchor_error_fraction_of_face_height": 0.0558,
+        "raw_mask_coverage": 0.9624,
+        "max_edge_extension_px": 4.39
+      },
+      "source_image_absolute": "C:\\Users\\aa\\Desktop\\project\\data\\raw\\MTF_face_recognition\\test\\Robert De Niro\\Robert De Niro_3.jpg",
+      "source_sha256": "d52a056795d04134f6492bdb894cf043400f27afb9c761457bf012e825da5117",
+      "identity_previously_used": true
+    },
+    {
+      "seat_id": "seat_18",
+      "row": "row_03",
+      "identity_id": "Gwyneth Paltrow",
+      "source_image": "data/raw/MTF_face_recognition/test/Gwyneth Paltrow/Gwyneth Paltrow_5.jpg",
+      "bbox": {
+        "x1": 442,
+        "y1": 734,
+        "x2": 487,
+        "y2": 786
+      },
+      "placement": {
+        "alignment": "full_ellipse",
+        "scale": 1.06,
+        "source_pose_deg": {
+          "yaw_deg": 1.3,
+          "pitch_deg": 1.0,
+          "roll_deg": -1.5
+        },
+        "interior_coverage": 1.0,
+        "anchor_error_fraction_of_face_height": 0.0704,
+        "raw_mask_coverage": 1.0,
+        "max_edge_extension_px": 0.0
+      },
+      "source_image_absolute": "C:\\Users\\aa\\Desktop\\project\\data\\raw\\MTF_face_recognition\\test\\Gwyneth Paltrow\\Gwyneth Paltrow_5.jpg",
+      "source_sha256": "a8c2df7550f73ff841f30777fdc550b32597eb0d68f1ad74af6bb497aa183e03",
+      "identity_previously_used": true
+    },
+    {
+      "seat_id": "seat_19",
+      "row": "row_03",
+      "identity_id": "Jung Hae-in",
+      "source_image": "data/raw/MTF_face_recognition/test/Jung Hae-in/Jung Hae-in_1.jpg",
+      "bbox": {
+        "x1": 649,
+        "y1": 725,
+        "x2": 696,
+        "y2": 775
+      },
+      "placement": {
+        "alignment": "full_ellipse",
+        "scale": 1.11,
+        "source_pose_deg": {
+          "yaw_deg": 5.3,
+          "pitch_deg": 0.3,
+          "roll_deg": -0.7
+        },
+        "interior_coverage": 1.0,
+        "anchor_error_fraction_of_face_height": 0.0942,
+        "raw_mask_coverage": 0.9803,
+        "max_edge_extension_px": 3.0
+      },
+      "source_image_absolute": "C:\\Users\\aa\\Desktop\\project\\data\\raw\\MTF_face_recognition\\test\\Jung Hae-in\\Jung Hae-in_1.jpg",
+      "source_sha256": "135c6d5b8937a51ed216e4b817f2a4deae8c6fc401adf4593b5e08d376d7eace",
+      "identity_previously_used": true
+    },
+    {
+      "seat_id": "seat_20",
+      "row": "row_03",
+      "identity_id": "Charlize Theron",
+      "source_image": "data/raw/MTF_face_recognition/test/Charlize Theron/Charlize Theron_4.jpg",
+      "bbox": {
+        "x1": 863,
+        "y1": 729,
+        "x2": 901,
+        "y2": 778
+      },
+      "placement": {
+        "alignment": "full_ellipse",
+        "scale": 1.06,
+        "source_pose_deg": {
+          "yaw_deg": 1.8,
+          "pitch_deg": 9.8,
+          "roll_deg": 2.8
+        },
+        "interior_coverage": 1.0,
+        "anchor_error_fraction_of_face_height": 0.0574,
+        "raw_mask_coverage": 0.9986,
+        "max_edge_extension_px": 1.0
+      },
+      "source_image_absolute": "C:\\Users\\aa\\Desktop\\project\\data\\raw\\MTF_face_recognition\\test\\Charlize Theron\\Charlize Theron_4.jpg",
+      "source_sha256": "f8c3f890b4dd8277b62ae945ba4f0fa9bde4da3104449a2418a70fd0e20e4a32",
+      "identity_previously_used": true
+    },
+    {
+      "seat_id": "seat_21",
+      "row": "row_03",
+      "identity_id": "Park Seo Joon",
+      "source_image": "data/raw/MTF_face_recognition/test/Park Seo Joon/Park Seo Joon_1.jpg",
+      "bbox": {
+        "x1": 1044,
+        "y1": 725,
+        "x2": 1085,
+        "y2": 773
+      },
+      "placement": {
+        "alignment": "full_ellipse",
+        "scale": 1.11,
+        "source_pose_deg": {
+          "yaw_deg": -9.9,
+          "pitch_deg": 7.5,
+          "roll_deg": 5.9
+        },
+        "interior_coverage": 1.0,
+        "anchor_error_fraction_of_face_height": 0.114,
+        "raw_mask_coverage": 0.9646,
+        "max_edge_extension_px": 4.0
+      },
+      "source_image_absolute": "C:\\Users\\aa\\Desktop\\project\\data\\raw\\MTF_face_recognition\\test\\Park Seo Joon\\Park Seo Joon_1.jpg",
+      "source_sha256": "84a844191e01163cb9a13b150535d1875cbbdc3cde0b2366d4dd8cb4701688aa",
+      "identity_previously_used": false
+    },
+    {
+      "seat_id": "seat_22",
+      "row": "row_03",
+      "identity_id": "Kirk Douglas",
+      "source_image": "data/raw/MTF_face_recognition/test/Kirk Douglas/Kirk Douglas_1.jpg",
+      "bbox": {
+        "x1": 1235,
+        "y1": 727,
+        "x2": 1274,
+        "y2": 773
+      },
+      "placement": {
+        "alignment": "full_ellipse",
+        "scale": 1.11,
+        "source_pose_deg": {
+          "yaw_deg": 2.3,
+          "pitch_deg": 6.6,
+          "roll_deg": 3.3
+        },
+        "interior_coverage": 1.0,
+        "anchor_error_fraction_of_face_height": 0.071,
+        "raw_mask_coverage": 0.9736,
+        "max_edge_extension_px": 5.0
+      },
+      "source_image_absolute": "C:\\Users\\aa\\Desktop\\project\\data\\raw\\MTF_face_recognition\\test\\Kirk Douglas\\Kirk Douglas_1.jpg",
+      "source_sha256": "3412351b4024cab8a34bfd2024926724dcf5bf4a012b2ca649f713cdc3a2b32e",
+      "identity_previously_used": true
+    },
+    {
+      "seat_id": "seat_23",
+      "row": "row_03",
+      "identity_id": "Oprah Winfrey",
+      "source_image": "data/raw/MTF_face_recognition/test/Oprah Winfrey/Oprah Winfrey_4.jpg",
+      "bbox": {
+        "x1": 1415,
+        "y1": 721,
+        "x2": 1457,
+        "y2": 773
+      },
+      "placement": {
+        "alignment": "full_ellipse",
+        "scale": 1.11,
+        "source_pose_deg": {
+          "yaw_deg": 1.5,
+          "pitch_deg": 1.9,
+          "roll_deg": 13.8
+        },
+        "interior_coverage": 1.0,
+        "anchor_error_fraction_of_face_height": 0.0778,
+        "raw_mask_coverage": 0.9988,
+        "max_edge_extension_px": 1.0
+      },
+      "source_image_absolute": "C:\\Users\\aa\\Desktop\\project\\data\\raw\\MTF_face_recognition\\test\\Oprah Winfrey\\Oprah Winfrey_4.jpg",
+      "source_sha256": "7d9b00169ebce406375f3b764ceba6caf4e3dfdd0e4728791e4b1d39334a5aeb",
+      "identity_previously_used": true
+    },
+    {
+      "seat_id": "seat_24",
+      "row": "row_03",
+      "identity_id": "Stephen Amell",
+      "source_image": "data/raw/MTF_face_recognition/test/Stephen Amell/Stephen Amell_6.jpg",
+      "bbox": {
+        "x1": 1608,
+        "y1": 733,
+        "x2": 1648,
+        "y2": 782
+      },
+      "placement": {
+        "alignment": "landmarks",
+        "scale": 1.14,
+        "source_pose_deg": {
+          "yaw_deg": -1.6,
+          "pitch_deg": 4.4,
+          "roll_deg": -2.0
+        },
+        "interior_coverage": 1.0,
+        "anchor_error_fraction_of_face_height": 0.0419,
+        "raw_mask_coverage": 0.9721,
+        "max_edge_extension_px": 3.2
+      },
+      "source_image_absolute": "C:\\Users\\aa\\Desktop\\project\\data\\raw\\MTF_face_recognition\\test\\Stephen Amell\\Stephen Amell_6.jpg",
+      "source_sha256": "c383ead6e1959142033893981638aa842f9236610cfedf69b5cf1fa5c31890a3",
+      "identity_previously_used": true
+    },
+    {
+      "seat_id": "seat_25",
+      "row": "row_03",
+      "identity_id": "Natalie Portman",
+      "source_image": "data/raw/MTF_face_recognition/test/Natalie Portman/Natalie Portman_3.jpg",
+      "bbox": {
+        "x1": 1796,
+        "y1": 725,
+        "x2": 1837,
+        "y2": 775
+      },
+      "placement": {
+        "alignment": "full_ellipse",
+        "scale": 1.11,
+        "source_pose_deg": {
+          "yaw_deg": 1.3,
+          "pitch_deg": 4.0,
+          "roll_deg": -4.8
+        },
+        "interior_coverage": 1.0,
+        "anchor_error_fraction_of_face_height": 0.0552,
+        "raw_mask_coverage": 0.9885,
+        "max_edge_extension_px": 2.0
+      },
+      "source_image_absolute": "C:\\Users\\aa\\Desktop\\project\\data\\raw\\MTF_face_recognition\\test\\Natalie Portman\\Natalie Portman_3.jpg",
+      "source_sha256": "cb566356a10e8f9b2e23fc2d18f51faf5ba023d463b417f45418e831cad7a80e",
+      "identity_previously_used": true
+    },
+    {
+      "seat_id": "seat_26",
+      "row": "row_03",
+      "identity_id": "Priyanka Chopra Jonas",
+      "source_image": "data/raw/MTF_face_recognition/test/Priyanka Chopra Jonas/Priyanka Chopra Jonas_1.jpg",
+      "bbox": {
+        "x1": 2004,
+        "y1": 733,
+        "x2": 2044,
+        "y2": 783
+      },
+      "placement": {
+        "alignment": "full_ellipse",
+        "scale": 1.11,
+        "source_pose_deg": {
+          "yaw_deg": 0.1,
+          "pitch_deg": -1.7,
+          "roll_deg": -1.5
+        },
+        "interior_coverage": 1.0,
+        "anchor_error_fraction_of_face_height": 0.0629,
+        "raw_mask_coverage": 0.9471,
+        "max_edge_extension_px": 5.0
+      },
+      "source_image_absolute": "C:\\Users\\aa\\Desktop\\project\\data\\raw\\MTF_face_recognition\\test\\Priyanka Chopra Jonas\\Priyanka Chopra Jonas_1.jpg",
+      "source_sha256": "81ff0b16cfc1cf1208d4d2d2804fe8fbcdc44f3b114ba12be3b6d8a726b2656a",
+      "identity_previously_used": true
+    },
+    {
+      "seat_id": "seat_27",
+      "row": "row_03",
+      "identity_id": "Jennifer Lawrence",
+      "source_image": "data/raw/MTF_face_recognition/test/Jennifer Lawrence/Jennifer Lawrence_5.jpg",
+      "bbox": {
+        "x1": 2205,
+        "y1": 734,
+        "x2": 2249,
+        "y2": 787
+      },
+      "placement": {
+        "alignment": "full_ellipse",
+        "scale": 1.06,
+        "source_pose_deg": {
+          "yaw_deg": -5.1,
+          "pitch_deg": 0.4,
+          "roll_deg": 0.9
+        },
+        "interior_coverage": 1.0,
+        "anchor_error_fraction_of_face_height": 0.0572,
+        "raw_mask_coverage": 1.0,
+        "max_edge_extension_px": 0.0
+      },
+      "source_image_absolute": "C:\\Users\\aa\\Desktop\\project\\data\\raw\\MTF_face_recognition\\test\\Jennifer Lawrence\\Jennifer Lawrence_5.jpg",
+      "source_sha256": "b12b483c9f4dd78d084133a6a5ca580e01ef9b6bb1d89db0531f6580efab149c",
+      "identity_previously_used": true
+    },
+    {
+      "seat_id": "seat_28",
+      "row": "row_04",
+      "identity_id": "Song Joong Ki",
+      "source_image": "data/raw/MTF_face_recognition/test/Song Joong Ki/Song Joong Ki_2.jpg",
+      "bbox": {
+        "x1": 402,
+        "y1": 650,
+        "x2": 443,
+        "y2": 697
+      },
+      "placement": {
+        "alignment": "full_ellipse",
+        "scale": 1.11,
+        "source_pose_deg": {
+          "yaw_deg": 0.8,
+          "pitch_deg": -9.0,
+          "roll_deg": 3.7
+        },
+        "interior_coverage": 1.0,
+        "anchor_error_fraction_of_face_height": 0.0684,
+        "raw_mask_coverage": 0.9499,
+        "max_edge_extension_px": 5.0
+      },
+      "source_image_absolute": "C:\\Users\\aa\\Desktop\\project\\data\\raw\\MTF_face_recognition\\test\\Song Joong Ki\\Song Joong Ki_2.jpg",
+      "source_sha256": "3de04b7ff9bbbc3f6aee8c45ef1552332de5a6003beb70d213ec75a20b55dcc1",
+      "identity_previously_used": true
+    },
+    {
+      "seat_id": "seat_29",
+      "row": "row_04",
+      "identity_id": "Lee Byung-hun",
+      "source_image": "data/raw/MTF_face_recognition/test/Lee Byung-hun/Lee Byung-hun_9.jpg",
+      "bbox": {
+        "x1": 579,
+        "y1": 650,
+        "x2": 615,
+        "y2": 694
+      },
+      "placement": {
+        "alignment": "full_ellipse",
+        "scale": 1.11,
+        "source_pose_deg": {
+          "yaw_deg": -8.8,
+          "pitch_deg": -0.8,
+          "roll_deg": -5.5
+        },
+        "interior_coverage": 1.0,
+        "anchor_error_fraction_of_face_height": 0.096,
+        "raw_mask_coverage": 0.9552,
+        "max_edge_extension_px": 5.0
+      },
+      "source_image_absolute": "C:\\Users\\aa\\Desktop\\project\\data\\raw\\MTF_face_recognition\\test\\Lee Byung-hun\\Lee Byung-hun_9.jpg",
+      "source_sha256": "5a7e9de10ecef2a7c202985cb9464fbf2b2d0f123faa8abd627db28a9ad6e0c1",
+      "identity_previously_used": true
+    },
+    {
+      "seat_id": "seat_30",
+      "row": "row_04",
+      "identity_id": "So Ji-sub",
+      "source_image": "data/raw/MTF_face_recognition/test/So Ji-sub/So Ji-sub_1.jpg",
+      "bbox": {
+        "x1": 757,
+        "y1": 660,
+        "x2": 792,
+        "y2": 700
+      },
+      "placement": {
+        "alignment": "full_ellipse",
+        "scale": 1.11,
+        "source_pose_deg": {
+          "yaw_deg": 9.9,
+          "pitch_deg": -3.2,
+          "roll_deg": 6.0
+        },
+        "interior_coverage": 1.0,
+        "anchor_error_fraction_of_face_height": 0.1164,
+        "raw_mask_coverage": 0.9646,
+        "max_edge_extension_px": 3.0
+      },
+      "source_image_absolute": "C:\\Users\\aa\\Desktop\\project\\data\\raw\\MTF_face_recognition\\test\\So Ji-sub\\So Ji-sub_1.jpg",
+      "source_sha256": "64c3368d175db5ccf9045f80108fbb17fd6a4752b8b8426e3d38d73602d02d5c",
+      "identity_previously_used": false
+    },
+    {
+      "seat_id": "seat_31",
+      "row": "row_04",
+      "identity_id": "Gong Li",
+      "source_image": "data/raw/MTF_face_recognition/test/Gong Li/Gong Li_1.jpg",
+      "bbox": {
+        "x1": 929,
+        "y1": 652,
+        "x2": 959,
+        "y2": 692
+      },
+      "placement": {
+        "alignment": "full_ellipse",
+        "scale": 1.06,
+        "source_pose_deg": {
+          "yaw_deg": -0.3,
+          "pitch_deg": 1.4,
+          "roll_deg": -0.9
+        },
+        "interior_coverage": 1.0,
+        "anchor_error_fraction_of_face_height": 0.027,
+        "raw_mask_coverage": 0.9719,
+        "max_edge_extension_px": 3.0
+      },
+      "source_image_absolute": "C:\\Users\\aa\\Desktop\\project\\data\\raw\\MTF_face_recognition\\test\\Gong Li\\Gong Li_1.jpg",
+      "source_sha256": "6427507c50ac98239c2687720180e22ce426e61880a9906d2d7b8dab4f0b5ddb",
+      "identity_previously_used": true
+    },
+    {
+      "seat_id": "seat_32",
+      "row": "row_04",
+      "identity_id": "Ian Somerhalder",
+      "source_image": "data/raw/MTF_face_recognition/test/Ian Somerhalder/Ian Somerhalder_3.jpg",
+      "bbox": {
+        "x1": 1090,
+        "y1": 651,
+        "x2": 1124,
+        "y2": 692
+      },
+      "placement": {
+        "alignment": "full_ellipse",
+        "scale": 1.11,
+        "source_pose_deg": {
+          "yaw_deg": 2.1,
+          "pitch_deg": 11.7,
+          "roll_deg": -0.4
+        },
+        "interior_coverage": 1.0,
+        "anchor_error_fraction_of_face_height": 0.0868,
+        "raw_mask_coverage": 0.9705,
+        "max_edge_extension_px": 3.2
+      },
+      "source_image_absolute": "C:\\Users\\aa\\Desktop\\project\\data\\raw\\MTF_face_recognition\\test\\Ian Somerhalder\\Ian Somerhalder_3.jpg",
+      "source_sha256": "46fa728c04c6f8348d4034ac6ff8b32de4748fe3b1163489a25b8fd8308ff99e",
+      "identity_previously_used": true
+    },
+    {
+      "seat_id": "seat_33",
+      "row": "row_04",
+      "identity_id": "Jennifer Hudson",
+      "source_image": "data/raw/MTF_face_recognition/test/Jennifer Hudson/Jennifer Hudson_3.jpg",
+      "bbox": {
+        "x1": 1254,
+        "y1": 655,
+        "x2": 1284,
+        "y2": 694
+      },
+      "placement": {
+        "alignment": "full_ellipse",
+        "scale": 1.06,
+        "source_pose_deg": {
+          "yaw_deg": 3.3,
+          "pitch_deg": 9.3,
+          "roll_deg": 4.4
+        },
+        "interior_coverage": 1.0,
+        "anchor_error_fraction_of_face_height": 0.062,
+        "raw_mask_coverage": 1.0,
+        "max_edge_extension_px": 0.0
+      },
+      "source_image_absolute": "C:\\Users\\aa\\Desktop\\project\\data\\raw\\MTF_face_recognition\\test\\Jennifer Hudson\\Jennifer Hudson_3.jpg",
+      "source_sha256": "8d76c26fd5c61c4166ab03b77512876f0d29a2022e83f5bd50719a31d5a3ad47",
+      "identity_previously_used": true
+    },
+    {
+      "seat_id": "seat_34",
+      "row": "row_04",
+      "identity_id": "Emma Watson",
+      "source_image": "data/raw/MTF_face_recognition/test/Emma Watson/Emma Watson_30.jpg",
+      "bbox": {
+        "x1": 1408,
+        "y1": 653,
+        "x2": 1437,
+        "y2": 693
+      },
+      "placement": {
+        "alignment": "full_ellipse",
+        "scale": 1.11,
+        "source_pose_deg": {
+          "yaw_deg": 2.7,
+          "pitch_deg": 1.6,
+          "roll_deg": 14.7
+        },
+        "interior_coverage": 1.0,
+        "anchor_error_fraction_of_face_height": 0.0967,
+        "raw_mask_coverage": 1.0,
+        "max_edge_extension_px": 0.0
+      },
+      "source_image_absolute": "C:\\Users\\aa\\Desktop\\project\\data\\raw\\MTF_face_recognition\\test\\Emma Watson\\Emma Watson_30.jpg",
+      "source_sha256": "edd40dbc6d9a8647129de73794ebbf32800f131e9ef2b047880ebf970e7b9dbc",
+      "identity_previously_used": true
+    },
+    {
+      "seat_id": "seat_35",
+      "row": "row_04",
+      "identity_id": "Amy Adams",
+      "source_image": "data/raw/MTF_face_recognition/test/Amy Adams/Amy Adams_15.jpg",
+      "bbox": {
+        "x1": 1569,
+        "y1": 657,
+        "x2": 1601,
+        "y2": 696
+      },
+      "placement": {
+        "alignment": "full_ellipse",
+        "scale": 1.11,
+        "source_pose_deg": {
+          "yaw_deg": 4.1,
+          "pitch_deg": 1.2,
+          "roll_deg": -0.9
+        },
+        "interior_coverage": 1.0,
+        "anchor_error_fraction_of_face_height": 0.062,
+        "raw_mask_coverage": 0.9646,
+        "max_edge_extension_px": 3.6
+      },
+      "source_image_absolute": "C:\\Users\\aa\\Desktop\\project\\data\\raw\\MTF_face_recognition\\test\\Amy Adams\\Amy Adams_15.jpg",
+      "source_sha256": "c0f86656afe06f9e076d3ccfdfba6be4a9ab9063ac6110bd64213b4e8a2a4fa7",
+      "identity_previously_used": true
+    },
+    {
+      "seat_id": "seat_36",
+      "row": "row_04",
+      "identity_id": "Michael Douglas",
+      "source_image": "data/raw/MTF_face_recognition/test/Michael Douglas/Michael Douglas_2.jpg",
+      "bbox": {
+        "x1": 1738,
+        "y1": 657,
+        "x2": 1769,
+        "y2": 694
+      },
+      "placement": {
+        "alignment": "full_ellipse",
+        "scale": 1.11,
+        "source_pose_deg": {
+          "yaw_deg": 7.3,
+          "pitch_deg": -0.2,
+          "roll_deg": -14.6
+        },
+        "interior_coverage": 1.0,
+        "anchor_error_fraction_of_face_height": 0.0737,
+        "raw_mask_coverage": 0.9978,
+        "max_edge_extension_px": 1.0
+      },
+      "source_image_absolute": "C:\\Users\\aa\\Desktop\\project\\data\\raw\\MTF_face_recognition\\test\\Michael Douglas\\Michael Douglas_2.jpg",
+      "source_sha256": "934a17058ab0f0101d4cab5f649fd1dddee1f14ca5743f6b8531aac8ac180981",
+      "identity_previously_used": true
+    },
+    {
+      "seat_id": "seat_37",
+      "row": "row_04",
+      "identity_id": "Hugh Jackman",
+      "source_image": "data/raw/MTF_face_recognition/test/Hugh Jackman/Hugh Jackman_10.jpg",
+      "bbox": {
+        "x1": 1908,
+        "y1": 653,
+        "x2": 1944,
+        "y2": 694
+      },
+      "placement": {
+        "alignment": "full_ellipse",
+        "scale": 1.11,
+        "source_pose_deg": {
+          "yaw_deg": 3.1,
+          "pitch_deg": -1.4,
+          "roll_deg": 3.0
+        },
+        "interior_coverage": 1.0,
+        "anchor_error_fraction_of_face_height": 0.0696,
+        "raw_mask_coverage": 0.9948,
+        "max_edge_extension_px": 2.0
+      },
+      "source_image_absolute": "C:\\Users\\aa\\Desktop\\project\\data\\raw\\MTF_face_recognition\\test\\Hugh Jackman\\Hugh Jackman_10.jpg",
+      "source_sha256": "07b574dc37b899f923e93e4b30cae9633adbe24836ee4382a34249cf643e323f",
+      "identity_previously_used": true
+    },
+    {
+      "seat_id": "seat_38",
+      "row": "row_04",
+      "identity_id": "Paul Wesley",
+      "source_image": "data/raw/MTF_face_recognition/test/Paul Wesley/Paul Wesley_5.jpg",
+      "bbox": {
+        "x1": 2089,
+        "y1": 650,
+        "x2": 2128,
+        "y2": 694
+      },
+      "placement": {
+        "alignment": "full_ellipse",
+        "scale": 1.11,
+        "source_pose_deg": {
+          "yaw_deg": 3.5,
+          "pitch_deg": 4.7,
+          "roll_deg": 2.4
+        },
+        "interior_coverage": 1.0,
+        "anchor_error_fraction_of_face_height": 0.0828,
+        "raw_mask_coverage": 0.9619,
+        "max_edge_extension_px": 3.2
+      },
+      "source_image_absolute": "C:\\Users\\aa\\Desktop\\project\\data\\raw\\MTF_face_recognition\\test\\Paul Wesley\\Paul Wesley_5.jpg",
+      "source_sha256": "30c5de67dcaeeb8d54bb8cc6d11b8b81c7f71db64ba009579e94a65f8959bf51",
+      "identity_previously_used": true
+    },
+    {
+      "seat_id": "seat_39",
+      "row": "row_04",
+      "identity_id": "Tamannaah Bhatia",
+      "source_image": "data/raw/MTF_face_recognition/test/Tamannaah Bhatia/Tamannaah Bhatia_4.jpg",
+      "bbox": {
+        "x1": 2277,
+        "y1": 648,
+        "x2": 2313,
+        "y2": 692
+      },
+      "placement": {
+        "alignment": "full_ellipse",
+        "scale": 1.06,
+        "source_pose_deg": {
+          "yaw_deg": 4.7,
+          "pitch_deg": -2.1,
+          "roll_deg": 0.9
+        },
+        "interior_coverage": 1.0,
+        "anchor_error_fraction_of_face_height": 0.035,
+        "raw_mask_coverage": 0.9752,
+        "max_edge_extension_px": 2.8
+      },
+      "source_image_absolute": "C:\\Users\\aa\\Desktop\\project\\data\\raw\\MTF_face_recognition\\test\\Tamannaah Bhatia\\Tamannaah Bhatia_4.jpg",
+      "source_sha256": "b18996501504f6be6d1b6defde5a27f1c34cfa2206196906198350ec9c58a164",
+      "identity_previously_used": true
+    },
+    {
+      "seat_id": "seat_40",
+      "row": "row_05",
+      "identity_id": "Steve Martin",
+      "source_image": "data/raw/MTF_face_recognition/test/Steve Martin/Steve Martin_0.jpg",
+      "bbox": {
+        "x1": 678,
+        "y1": 591,
+        "x2": 711,
+        "y2": 631
+      },
+      "placement": {
+        "alignment": "full_ellipse",
+        "scale": 1.06,
+        "source_pose_deg": {
+          "yaw_deg": 3.7,
+          "pitch_deg": 6.8,
+          "roll_deg": 2.5
+        },
+        "interior_coverage": 1.0,
+        "anchor_error_fraction_of_face_height": 0.071,
+        "raw_mask_coverage": 1.0,
+        "max_edge_extension_px": 0.0
+      },
+      "source_image_absolute": "C:\\Users\\aa\\Desktop\\project\\data\\raw\\MTF_face_recognition\\test\\Steve Martin\\Steve Martin_0.jpg",
+      "source_sha256": "0e1611efa4bbbfac796eea4f2b79a645cf8ea2ca453b64793dea56095e69704a",
+      "identity_previously_used": true
+    },
+    {
+      "seat_id": "seat_41",
+      "row": "row_05",
+      "identity_id": "Halle Berry",
+      "source_image": "data/raw/MTF_face_recognition/test/Halle Berry/Halle Berry_11.jpg",
+      "bbox": {
+        "x1": 827,
+        "y1": 597,
+        "x2": 855,
+        "y2": 632
+      },
+      "placement": {
+        "alignment": "full_ellipse",
+        "scale": 1.06,
+        "source_pose_deg": {
+          "yaw_deg": -0.1,
+          "pitch_deg": 18.2,
+          "roll_deg": -1.4
+        },
+        "interior_coverage": 1.0,
+        "anchor_error_fraction_of_face_height": 0.0656,
+        "raw_mask_coverage": 0.9888,
+        "max_edge_extension_px": 2.0
+      },
+      "source_image_absolute": "C:\\Users\\aa\\Desktop\\project\\data\\raw\\MTF_face_recognition\\test\\Halle Berry\\Halle Berry_11.jpg",
+      "source_sha256": "fd0c7cc8b844b8de6c1223ee213e49ed4c025cb6d6eb04fbbe3800f974485c5d",
+      "identity_previously_used": true
+    },
+    {
+      "seat_id": "seat_42",
+      "row": "row_05",
+      "identity_id": "Viola Davis",
+      "source_image": "data/raw/MTF_face_recognition/test/Viola Davis/Viola Davis_7.jpg",
+      "bbox": {
+        "x1": 980,
+        "y1": 599,
+        "x2": 1005,
+        "y2": 633
+      },
+      "placement": {
+        "alignment": "full_ellipse",
+        "scale": 1.0,
+        "source_pose_deg": {
+          "yaw_deg": 1.9,
+          "pitch_deg": 11.1,
+          "roll_deg": -1.3
+        },
+        "interior_coverage": 1.0,
+        "anchor_error_fraction_of_face_height": 0.0418,
+        "raw_mask_coverage": 0.995,
+        "max_edge_extension_px": 1.0
+      },
+      "source_image_absolute": "C:\\Users\\aa\\Desktop\\project\\data\\raw\\MTF_face_recognition\\test\\Viola Davis\\Viola Davis_7.jpg",
+      "source_sha256": "55ebdba65cc650d6e3053862cb85f6983e64ba391340113aa6aa13507bbc2e1c",
+      "identity_previously_used": true
+    },
+    {
+      "seat_id": "seat_43",
+      "row": "row_05",
+      "identity_id": "Anushka Sharma",
+      "source_image": "data/raw/MTF_face_recognition/test/Anushka Sharma/Anushka Sharma_2.jpg",
+      "bbox": {
+        "x1": 1126,
+        "y1": 599,
+        "x2": 1153,
+        "y2": 632
+      },
+      "placement": {
+        "alignment": "full_ellipse",
+        "scale": 1.11,
+        "source_pose_deg": {
+          "yaw_deg": 0.4,
+          "pitch_deg": 8.7,
+          "roll_deg": 0.1
+        },
+        "interior_coverage": 1.0,
+        "anchor_error_fraction_of_face_height": 0.0803,
+        "raw_mask_coverage": 0.9851,
+        "max_edge_extension_px": 1.4
+      },
+      "source_image_absolute": "C:\\Users\\aa\\Desktop\\project\\data\\raw\\MTF_face_recognition\\test\\Anushka Sharma\\Anushka Sharma_2.jpg",
+      "source_sha256": "6e67c0a5a147beb300bb6f7f6fd7ba8b765acae4d325e6e16497b1d3f1a13afc",
+      "identity_previously_used": true
+    },
+    {
+      "seat_id": "seat_44",
+      "row": "row_05",
+      "identity_id": "Joseph Morgan",
+      "source_image": "data/raw/MTF_face_recognition/test/Joseph Morgan/Joseph Morgan_0.jpg",
+      "bbox": {
+        "x1": 1269,
+        "y1": 599,
+        "x2": 1297,
+        "y2": 633
+      },
+      "placement": {
+        "alignment": "full_ellipse",
+        "scale": 1.11,
+        "source_pose_deg": {
+          "yaw_deg": 10.7,
+          "pitch_deg": 5.1,
+          "roll_deg": -4.3
+        },
+        "interior_coverage": 1.0,
+        "anchor_error_fraction_of_face_height": 0.1328,
+        "raw_mask_coverage": 0.9873,
+        "max_edge_extension_px": 2.2
+      },
+      "source_image_absolute": "C:\\Users\\aa\\Desktop\\project\\data\\raw\\MTF_face_recognition\\test\\Joseph Morgan\\Joseph Morgan_0.jpg",
+      "source_sha256": "eee24f027eb3e5dc9b997ce3e6e6146d1b9392eb2657cf9baa58de50a46fae05",
+      "identity_previously_used": true
+    },
+    {
+      "seat_id": "seat_45",
+      "row": "row_05",
+      "identity_id": "Regina Hall",
+      "source_image": "data/raw/MTF_face_recognition/test/Regina Hall/Regina Hall_1.jpg",
+      "bbox": {
+        "x1": 1407,
+        "y1": 597,
+        "x2": 1432,
+        "y2": 631
+      },
+      "placement": {
+        "alignment": "full_ellipse",
+        "scale": 1.06,
+        "source_pose_deg": {
+          "yaw_deg": -3.5,
+          "pitch_deg": 3.7,
+          "roll_deg": -0.9
+        },
+        "interior_coverage": 1.0,
+        "anchor_error_fraction_of_face_height": 0.0398,
+        "raw_mask_coverage": 0.9751,
+        "max_edge_extension_px": 2.8
+      },
+      "source_image_absolute": "C:\\Users\\aa\\Desktop\\project\\data\\raw\\MTF_face_recognition\\test\\Regina Hall\\Regina Hall_1.jpg",
+      "source_sha256": "1d9e946d04f5775d63042266ee821ac421b77b26836ecbe227500ae2916c1a66",
+      "identity_previously_used": true
+    },
+    {
+      "seat_id": "seat_46",
+      "row": "row_05",
+      "identity_id": "Ryan Reynolds",
+      "source_image": "data/raw/MTF_face_recognition/test/Ryan Reynolds/Ryan Reynolds_0.jpg",
+      "bbox": {
+        "x1": 1542,
+        "y1": 598,
+        "x2": 1569,
+        "y2": 631
+      },
+      "placement": {
+        "alignment": "full_ellipse",
+        "scale": 1.11,
+        "source_pose_deg": {
+          "yaw_deg": -10.1,
+          "pitch_deg": 8.8,
+          "roll_deg": -0.3
+        },
+        "interior_coverage": 1.0,
+        "anchor_error_fraction_of_face_height": 0.1112,
+        "raw_mask_coverage": 0.9729,
+        "max_edge_extension_px": 3.2
+      },
+      "source_image_absolute": "C:\\Users\\aa\\Desktop\\project\\data\\raw\\MTF_face_recognition\\test\\Ryan Reynolds\\Ryan Reynolds_0.jpg",
+      "source_sha256": "c07f456fc5fe333ea8e490ed2eb6848448264a06abe9df6d3263308fe980e7fa",
+      "identity_previously_used": true
+    },
+    {
+      "seat_id": "seat_47",
+      "row": "row_05",
+      "identity_id": "Shah Rukh Khan",
+      "source_image": "data/raw/MTF_face_recognition/test/Shah Rukh Khan/Shah Rukh Khan_10.jpg",
+      "bbox": {
+        "x1": 1688,
+        "y1": 590,
+        "x2": 1717,
+        "y2": 626
+      },
+      "placement": {
+        "alignment": "full_ellipse",
+        "scale": 1.11,
+        "source_pose_deg": {
+          "yaw_deg": 6.9,
+          "pitch_deg": 4.0,
+          "roll_deg": 5.5
+        },
+        "interior_coverage": 1.0,
+        "anchor_error_fraction_of_face_height": 0.0654,
+        "raw_mask_coverage": 0.9806,
+        "max_edge_extension_px": 2.8
+      },
+      "source_image_absolute": "C:\\Users\\aa\\Desktop\\project\\data\\raw\\MTF_face_recognition\\test\\Shah Rukh Khan\\Shah Rukh Khan_10.jpg",
+      "source_sha256": "4eb8eea132daaa5eae35c47efd0343ec78361f33f3e84a53eea146f4043cc43e",
+      "identity_previously_used": true
+    },
+    {
+      "seat_id": "seat_48",
+      "row": "row_05",
+      "identity_id": "Hrithik Roshan",
+      "source_image": "data/raw/MTF_face_recognition/test/Hrithik Roshan/Hrithik Roshan_1.jpg",
+      "bbox": {
+        "x1": 1837,
+        "y1": 592,
+        "x2": 1867,
+        "y2": 629
+      },
+      "placement": {
+        "alignment": "full_ellipse",
+        "scale": 1.11,
+        "source_pose_deg": {
+          "yaw_deg": 1.5,
+          "pitch_deg": 10.7,
+          "roll_deg": -4.2
+        },
+        "interior_coverage": 1.0,
+        "anchor_error_fraction_of_face_height": 0.0816,
+        "raw_mask_coverage": 0.9463,
+        "max_edge_extension_px": 4.0
+      },
+      "source_image_absolute": "C:\\Users\\aa\\Desktop\\project\\data\\raw\\MTF_face_recognition\\test\\Hrithik Roshan\\Hrithik Roshan_1.jpg",
+      "source_sha256": "5e6bdb9e3a87853209215891a6d821bc74cd8c3f02ad622b9cb102dd6feb4112",
+      "identity_previously_used": true
+    },
+    {
+      "seat_id": "seat_49",
+      "row": "row_05",
+      "identity_id": "Angela Bassett",
+      "source_image": "data/raw/MTF_face_recognition/test/Angela Bassett/Angela Bassett_3.jpg",
+      "bbox": {
+        "x1": 1995,
+        "y1": 598,
+        "x2": 2023,
+        "y2": 635
+      },
+      "placement": {
+        "alignment": "full_ellipse",
+        "scale": 1.11,
+        "source_pose_deg": {
+          "yaw_deg": 3.7,
+          "pitch_deg": 4.4,
+          "roll_deg": 0.4
+        },
+        "interior_coverage": 1.0,
+        "anchor_error_fraction_of_face_height": 0.0473,
+        "raw_mask_coverage": 0.9629,
+        "max_edge_extension_px": 4.0
+      },
+      "source_image_absolute": "C:\\Users\\aa\\Desktop\\project\\data\\raw\\MTF_face_recognition\\test\\Angela Bassett\\Angela Bassett_3.jpg",
+      "source_sha256": "a8ff8a992831dd7931c0026af16184d4a6e6934bd1bbf395e70ac9230a66b46e",
+      "identity_previously_used": true
+    },
+    {
+      "seat_id": "seat_50",
+      "row": "row_06",
+      "identity_id": "Jet Li",
+      "source_image": "data/raw/MTF_face_recognition/test/Jet Li/Jet Li_1.jpg",
+      "bbox": {
+        "x1": 620,
+        "y1": 542,
+        "x2": 648,
+        "y2": 576
+      },
+      "placement": {
+        "alignment": "full_ellipse",
+        "scale": 1.11,
+        "source_pose_deg": {
+          "yaw_deg": -4.5,
+          "pitch_deg": 1.0,
+          "roll_deg": 5.0
+        },
+        "interior_coverage": 1.0,
+        "anchor_error_fraction_of_face_height": 0.0587,
+        "raw_mask_coverage": 0.9918,
+        "max_edge_extension_px": 1.4
+      },
+      "source_image_absolute": "C:\\Users\\aa\\Desktop\\project\\data\\raw\\MTF_face_recognition\\test\\Jet Li\\Jet Li_1.jpg",
+      "source_sha256": "67f2970069738c929e27729521ee7326da531f25ea35bbe1a2d271525caaa858",
+      "identity_previously_used": true
+    },
+    {
+      "seat_id": "seat_51",
+      "row": "row_06",
+      "identity_id": "Bae Suzy",
+      "source_image": "data/raw/MTF_face_recognition/test/Bae Suzy/Bae Suzy_4.jpg",
+      "bbox": {
+        "x1": 748,
+        "y1": 546,
+        "x2": 772,
+        "y2": 577
+      },
+      "placement": {
+        "alignment": "full_ellipse",
+        "scale": 1.11,
+        "source_pose_deg": {
+          "yaw_deg": -2.0,
+          "pitch_deg": 2.7,
+          "roll_deg": 8.0
+        },
+        "interior_coverage": 1.0,
+        "anchor_error_fraction_of_face_height": 0.0588,
+        "raw_mask_coverage": 0.9842,
+        "max_edge_extension_px": 1.4
+      },
+      "source_image_absolute": "C:\\Users\\aa\\Desktop\\project\\data\\raw\\MTF_face_recognition\\test\\Bae Suzy\\Bae Suzy_4.jpg",
+      "source_sha256": "72fc263ba59b28013b4d93dd18c608bb1225cd5d9c8c098c5829664b839f7e6f",
+      "identity_previously_used": true
+    },
+    {
+      "seat_id": "seat_52",
+      "row": "row_06",
+      "identity_id": "Taapsee Pannu",
+      "source_image": "data/raw/MTF_face_recognition/test/Taapsee Pannu/Taapsee Pannu_5.jpg",
+      "bbox": {
+        "x1": 1145,
+        "y1": 551,
+        "x2": 1169,
+        "y2": 582
+      },
+      "placement": {
+        "alignment": "full_ellipse",
+        "scale": 1.11,
+        "source_pose_deg": {
+          "yaw_deg": 7.8,
+          "pitch_deg": -1.9,
+          "roll_deg": -5.9
+        },
+        "interior_coverage": 1.0,
+        "anchor_error_fraction_of_face_height": 0.098,
+        "raw_mask_coverage": 0.9887,
+        "max_edge_extension_px": 2.0
+      },
+      "source_image_absolute": "C:\\Users\\aa\\Desktop\\project\\data\\raw\\MTF_face_recognition\\test\\Taapsee Pannu\\Taapsee Pannu_5.jpg",
+      "source_sha256": "f7c104147b5e99b3c0a4234116590e5b280712717ca2f30d3e6e709ba6ee66e6",
+      "identity_previously_used": true
+    },
+    {
+      "seat_id": "seat_53",
+      "row": "row_06",
+      "identity_id": "Park Bo-young",
+      "source_image": "data/raw/MTF_face_recognition/test/Park Bo-young/Park Bo-young_4.jpg",
+      "bbox": {
+        "x1": 1274,
+        "y1": 555,
+        "x2": 1296,
+        "y2": 581
+      },
+      "placement": {
+        "alignment": "full_ellipse",
+        "scale": 1.11,
+        "source_pose_deg": {
+          "yaw_deg": -10.4,
+          "pitch_deg": 3.2,
+          "roll_deg": 11.9
+        },
+        "interior_coverage": 1.0,
+        "anchor_error_fraction_of_face_height": 0.1561,
+        "raw_mask_coverage": 0.951,
+        "max_edge_extension_px": 3.0
+      },
+      "source_image_absolute": "C:\\Users\\aa\\Desktop\\project\\data\\raw\\MTF_face_recognition\\test\\Park Bo-young\\Park Bo-young_4.jpg",
+      "source_sha256": "65247640af8c053c3501484a4aae1ef72b0fa82e8684cba74b81c01a201edd95",
+      "identity_previously_used": false
+    },
+    {
+      "seat_id": "seat_54",
+      "row": "row_06",
+      "identity_id": "Chris Hemsworth",
+      "source_image": "data/raw/MTF_face_recognition/test/Chris Hemsworth/Chris Hemsworth_7.jpg",
+      "bbox": {
+        "x1": 1397,
+        "y1": 548,
+        "x2": 1423,
+        "y2": 580
+      },
+      "placement": {
+        "alignment": "full_ellipse",
+        "scale": 1.06,
+        "source_pose_deg": {
+          "yaw_deg": 6.8,
+          "pitch_deg": 1.9,
+          "roll_deg": -3.6
+        },
+        "interior_coverage": 1.0,
+        "anchor_error_fraction_of_face_height": 0.0675,
+        "raw_mask_coverage": 0.9915,
+        "max_edge_extension_px": 1.4
+      },
+      "source_image_absolute": "C:\\Users\\aa\\Desktop\\project\\data\\raw\\MTF_face_recognition\\test\\Chris Hemsworth\\Chris Hemsworth_7.jpg",
+      "source_sha256": "9bef1031f03205499271459e6cd32fec96d7a26b10ddda942794825f16ecba50",
+      "identity_previously_used": true
+    },
+    {
+      "seat_id": "seat_55",
+      "row": "row_06",
+      "identity_id": "Kangana Ranaut",
+      "source_image": "data/raw/MTF_face_recognition/test/Kangana Ranaut/Kangana Ranaut_0.jpg",
+      "bbox": {
+        "x1": 1518,
+        "y1": 556,
+        "x2": 1539,
+        "y2": 584
+      },
+      "placement": {
+        "alignment": "full_ellipse",
+        "scale": 1.0,
+        "source_pose_deg": {
+          "yaw_deg": 5.4,
+          "pitch_deg": -2.3,
+          "roll_deg": -2.5
+        },
+        "interior_coverage": 1.0,
+        "anchor_error_fraction_of_face_height": 0.0445,
+        "raw_mask_coverage": 0.9904,
+        "max_edge_extension_px": 1.0
+      },
+      "source_image_absolute": "C:\\Users\\aa\\Desktop\\project\\data\\raw\\MTF_face_recognition\\test\\Kangana Ranaut\\Kangana Ranaut_0.jpg",
+      "source_sha256": "cd9edeab760ac9fdd2011bfed5d798d11d6558320e0044d735d2fa96e9c71133",
+      "identity_previously_used": true
+    },
+    {
+      "seat_id": "seat_56",
+      "row": "row_06",
+      "identity_id": "Shahid Kapoor",
+      "source_image": "data/raw/MTF_face_recognition/test/Shahid Kapoor/Shahid Kapoor_0.jpg",
+      "bbox": {
+        "x1": 1635,
+        "y1": 555,
+        "x2": 1660,
+        "y2": 584
+      },
+      "placement": {
+        "alignment": "full_ellipse",
+        "scale": 1.11,
+        "source_pose_deg": {
+          "yaw_deg": 2.5,
+          "pitch_deg": 7.9,
+          "roll_deg": 4.1
+        },
+        "interior_coverage": 1.0,
+        "anchor_error_fraction_of_face_height": 0.0857,
+        "raw_mask_coverage": 0.9764,
+        "max_edge_extension_px": 2.2
+      },
+      "source_image_absolute": "C:\\Users\\aa\\Desktop\\project\\data\\raw\\MTF_face_recognition\\test\\Shahid Kapoor\\Shahid Kapoor_0.jpg",
+      "source_sha256": "6b89921e240a618b451d5857463c714d94cfb1a87fcd47c7e0fad333c8fe7dd8",
+      "identity_previously_used": true
+    },
+    {
+      "seat_id": "seat_57",
+      "row": "row_07",
+      "identity_id": "Ileana D_Cruz",
+      "source_image": "data/raw/MTF_face_recognition/test/Ileana D_Cruz/Ileana D_Cruz_0.jpg",
+      "bbox": {
+        "x1": 1162,
+        "y1": 510,
+        "x2": 1182,
+        "y2": 537
+      },
+      "placement": {
+        "alignment": "full_ellipse",
+        "scale": 1.11,
+        "source_pose_deg": {
+          "yaw_deg": -2.0,
+          "pitch_deg": -9.1,
+          "roll_deg": -12.8
+        },
+        "interior_coverage": 1.0,
+        "anchor_error_fraction_of_face_height": 0.0701,
+        "raw_mask_coverage": 0.9518,
+        "max_edge_extension_px": 2.2
+      },
+      "source_image_absolute": "C:\\Users\\aa\\Desktop\\project\\data\\raw\\MTF_face_recognition\\test\\Ileana D_Cruz\\Ileana D_Cruz_0.jpg",
+      "source_sha256": "2b0fe9e319962cf9b8b1a6927561fd9f9149f3ff6a297c41c3497d6f3c750023",
+      "identity_previously_used": true
+    },
+    {
+      "seat_id": "seat_58",
+      "row": "row_07",
+      "identity_id": "Patrick Stewart",
+      "source_image": "data/raw/MTF_face_recognition/test/Patrick Stewart/Patrick Stewart_2.jpg",
+      "bbox": {
+        "x1": 1273,
+        "y1": 511,
+        "x2": 1295,
+        "y2": 536
+      },
+      "placement": {
+        "alignment": "full_ellipse",
+        "scale": 1.11,
+        "source_pose_deg": {
+          "yaw_deg": 9.1,
+          "pitch_deg": 5.1,
+          "roll_deg": -2.2
+        },
+        "interior_coverage": 1.0,
+        "anchor_error_fraction_of_face_height": 0.086,
+        "raw_mask_coverage": 0.9977,
+        "max_edge_extension_px": 1.0
+      },
+      "source_image_absolute": "C:\\Users\\aa\\Desktop\\project\\data\\raw\\MTF_face_recognition\\test\\Patrick Stewart\\Patrick Stewart_2.jpg",
+      "source_sha256": "83caaa328234138821f150f90661143f5ca572e7723281627049a6986b4b7868",
+      "identity_previously_used": true
+    },
+    {
+      "seat_id": "seat_59",
+      "row": "row_07",
+      "identity_id": "Emily Blunt",
+      "source_image": "data/raw/MTF_face_recognition/test/Emily Blunt/Emily Blunt_1.jpg",
+      "bbox": {
+        "x1": 1386,
+        "y1": 512,
+        "x2": 1408,
+        "y2": 540
+      },
+      "placement": {
+        "alignment": "full_ellipse",
+        "scale": 1.06,
+        "source_pose_deg": {
+          "yaw_deg": 3.0,
+          "pitch_deg": 11.2,
+          "roll_deg": -2.1
+        },
+        "interior_coverage": 1.0,
+        "anchor_error_fraction_of_face_height": 0.0674,
+        "raw_mask_coverage": 1.0,
+        "max_edge_extension_px": 0.0
+      },
+      "source_image_absolute": "C:\\Users\\aa\\Desktop\\project\\data\\raw\\MTF_face_recognition\\test\\Emily Blunt\\Emily Blunt_1.jpg",
+      "source_sha256": "1f40a3ae065dae3b1329b79ff02512adefa44102d6375138427432a8f20669d9",
+      "identity_previously_used": true
+    }
+  ]
+}
