@@ -1,0 +1,2 @@
+﻿image,gt_faces,detections,matched_detections,missed_faces,correct_identity,wrong_identity,unknown,false_detections,end_to_end_accuracy,correct_per_detection
+classroom_10_composite_01.png,48,48,47,1,43,4,0,1,0.8958333333333334,0.8958333333333334

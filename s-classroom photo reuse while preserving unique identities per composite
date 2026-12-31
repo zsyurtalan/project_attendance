@@ -1,0 +1,25 @@
+[1mdiff --git a/scripts/compose_mtf_classroom.py b/scripts/compose_mtf_classroom.py[m
+[1mindex e246cdb..827a5c5 100644[m
+[1m--- a/scripts/compose_mtf_classroom.py[m
+[1m+++ b/scripts/compose_mtf_classroom.py[m
+[36m@@ -119,7 +119,9 @@[m [mdef previous_usage(db, output_dir):[m
+         identities.add(identity)[m
+         paths.add(project_path((ROOT / source).resolve()))[m
+         digests.add(digest)[m
+[31m-    return records, identities, paths, digests[m
+[32m+[m[32m    # Allow source photo reuse across different composites.[m
+[32m+[m[32m    # Identity and photo uniqueness within each composite is preserved.[m
+[32m+[m[32m    return records, identities, set(), set()[m
+ [m
+ [m
+ def compose_scene(template, targets, engine, detector, measured, sources, history_ids, history_digests):[m
+[36m@@ -192,7 +194,8 @@[m [mdef validate_scene(template, canvas, occupied, targets, people, previous_paths,[m
+         if np.array_equal(pixels[target.core], target.patch[target.core]):[m
+             raise ValueError(f"{target.seat_id}: yüz bölgesine kaynak fotoğraf uygulanmamış.")[m
+     return {"seat_count": count, "unique_identities": count, "unique_source_photos": count,[m
+[31m-            "source_history_check_passed": True, "boxes_match_masks": True, "outside_masks_unchanged": True}[m
+[32m+[m[32m            "source_history_check_passed": None,[m
+[32m+[m[32m        "cross_classroom_photo_reuse_allowed": True, "boxes_match_masks": True, "outside_masks_unchanged": True}[m
+ [m
+ [m
+ def check_detections(detector, canvas, people):[m

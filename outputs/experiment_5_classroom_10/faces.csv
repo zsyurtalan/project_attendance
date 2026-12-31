@@ -1,0 +1,50 @@
+﻿image,seat_id,true_identity,predicted_identity,cosine_similarity,result,detection_id,scrfd_score,iou,gallery_reference
+classroom_10_composite_01.png,seat_01,Hema Malini,Hema Malini,0.5324236750602722,correct,17,0.8778241872787476,0.9307142929998188,train/Hema Malini/Hema Malini_5.jpg
+classroom_10_composite_01.png,seat_02,Salman Khan,Salman Khan,0.5095191597938538,correct,2,0.9020628929138184,0.7596605657305595,train/Salman Khan/Salman Khan_2.jpg
+classroom_10_composite_01.png,seat_03,Liu Xiaoqing,Liu Xiaoqing,0.3432268798351288,correct,3,0.9012323617935181,0.8572793169007926,train/Liu Xiaoqing/Liu Xiaoqing_1.jpg
+classroom_10_composite_01.png,seat_04,Katrina Kaif,Katrina Kaif,0.5643100142478943,correct,6,0.8934957385063171,0.9382791457736355,train/Katrina Kaif/Katrina Kaif_32.jpg
+classroom_10_composite_01.png,seat_05,Park Bo-gum,Park Bo-gum,0.5935757160186768,correct,4,0.8974373936653137,0.9395117508346824,train/Park Bo-gum/Park Bo-gum_5.jpg
+classroom_10_composite_01.png,seat_06,Christopher Lloyd,Christopher Lloyd,0.3417400121688843,correct,16,0.8782331943511963,0.8844856474001626,train/Christopher Lloyd/Christopher Lloyd_4.jpg
+classroom_10_composite_01.png,seat_07,Kim Hee-sun,Han Ji-min,0.2483644336462021,wrong,1,0.9175883531570435,0.9605454897412392,train/Han Ji-min/Han Ji-min_24.jpg
+classroom_10_composite_01.png,seat_08,Jung Hae-in,Jung Hae-in,0.6137700080871582,correct,11,0.885729968547821,0.6480885291951851,train/Jung Hae-in/Jung Hae-in_2.jpg
+classroom_10_composite_01.png,seat_09,Taraji Henson,Taraji Henson,0.596168577671051,correct,15,0.8784219026565552,0.9307011330342837,train/Taraji Henson/Taraji Henson_5.jpg
+classroom_10_composite_01.png,seat_10,Angelababy,Angelababy,0.6518758535385132,correct,22,0.8663911819458008,0.9639879227755377,train/Angelababy/Angelababy_5.jpg
+classroom_10_composite_01.png,seat_11,Rachel McAdams,Rachel McAdams,0.5868867635726929,correct,13,0.8820319771766663,0.9295142620023897,train/Rachel McAdams/Rachel McAdams_18.jpg
+classroom_10_composite_01.png,seat_12,Ranbir Kapoor,Ranbir Kapoor,0.5492125153541565,correct,20,0.8673956394195557,0.8723817033802762,train/Ranbir Kapoor/Ranbir Kapoor_4.jpg
+classroom_10_composite_01.png,seat_13,Lee Young-ae,Lee Young-ae,0.47840213775634766,correct,24,0.8549607992172241,0.9247187600323403,train/Lee Young-ae/Lee Young-ae_4.jpg
+classroom_10_composite_01.png,seat_14,Jung Yu-mi,Jung Yu-mi,0.6009489297866821,correct,19,0.8706103563308716,0.9528470405223152,train/Jung Yu-mi/Jung Yu-mi_7.jpg
+classroom_10_composite_01.png,seat_15,Forest Whitaker,Forest Whitaker,0.6641050577163696,correct,7,0.8897663950920105,0.9068754211303353,train/Forest Whitaker/Forest Whitaker_2.jpg
+classroom_10_composite_01.png,seat_16,Song Ok-sook,Song Ok-sook,0.4310149550437927,correct,21,0.8671519756317139,0.6574113234830352,train/Song Ok-sook/Song Ok-sook_1.jpg
+classroom_10_composite_01.png,seat_17,Harrison Ford,Harrison Ford,0.6583922505378723,correct,23,0.8657734394073486,0.9103404618535272,train/Harrison Ford/Harrison Ford_8.jpg
+classroom_10_composite_01.png,seat_18,Jennifer Connelly,Jennifer Connelly,0.5922702550888062,correct,9,0.8883320093154907,0.9479815180618678,train/Jennifer Connelly/Jennifer Connelly_1.jpg
+classroom_10_composite_01.png,seat_19,Morgan Freeman,Morgan Freeman,0.5430524349212646,correct,41,0.8198516964912415,0.8356747813166067,train/Morgan Freeman/Morgan Freeman_8.jpg
+classroom_10_composite_01.png,seat_20,Yoon Yeo-jeong,Yoon Yeo-jeong,0.3776797652244568,correct,42,0.8188607692718506,0.7118441965685512,train/Yoon Yeo-jeong/Yoon Yeo-jeong_3.jpg
+classroom_10_composite_01.png,seat_21,Daniel Radcliffe,Daniel Radcliffe,0.43437695503234863,correct,8,0.8893305063247681,0.9134150416683552,train/Daniel Radcliffe/Daniel Radcliffe_1.jpg
+classroom_10_composite_01.png,seat_22,Yoo Joon Sang,Yoo Joon Sang,0.5636467933654785,correct,18,0.8751637935638428,0.9375592796418389,train/Yoo Joon Sang/Yoo Joon Sang_2.jpg
+classroom_10_composite_01.png,seat_23,Sunny Leone,Sunny Leone,0.39417538046836853,correct,14,0.8786213397979736,0.6965979340633476,train/Sunny Leone/Sunny Leone_1.jpg
+classroom_10_composite_01.png,seat_24,Martin Sheen,Martin Sheen,0.3990265727043152,correct,10,0.8871834874153137,0.9018312382356852,train/Martin Sheen/Martin Sheen_2.jpg
+classroom_10_composite_01.png,seat_25,Kirsten Dunst,Kirsten Dunst,0.5149203538894653,correct,26,0.8478250503540039,0.9208381526198018,train/Kirsten Dunst/Kirsten Dunst_9.jpg
+classroom_10_composite_01.png,seat_26,Kerry Washington,Kerry Washington,0.552863359451294,correct,28,0.8466174602508545,0.9126751313010091,train/Kerry Washington/Kerry Washington_2.jpg
+classroom_10_composite_01.png,seat_27,Keke Palmer,Keke Palmer,0.4614713490009308,correct,32,0.8393371105194092,0.871342908561437,train/Keke Palmer/Keke Palmer_2.jpg
+classroom_10_composite_01.png,seat_28,Chris Rock,,,missed,,,,
+classroom_10_composite_01.png,seat_29,Ayushmann Khurrana,Ayushmann Khurrana,0.5393608808517456,correct,34,0.831070065498352,0.8867760690605078,train/Ayushmann Khurrana/Ayushmann Khurrana_1.jpg
+classroom_10_composite_01.png,seat_30,Lee Min Ho,Lee Min Ho,0.43427735567092896,correct,29,0.8413723707199097,0.8614444600025589,train/Lee Min Ho/Lee Min Ho_8.jpg
+classroom_10_composite_01.png,seat_31,Han Hyo-joo,Han Hyo-joo,0.4594721794128418,correct,39,0.827403724193573,0.8732952502625108,train/Han Hyo-joo/Han Hyo-joo_11.jpg
+classroom_10_composite_01.png,seat_32,Kang Ha-neul,Kang Ha-neul,0.5220499038696289,correct,37,0.82915860414505,0.9384895902164913,train/Kang Ha-neul/Kang Ha-neul_5.jpg
+classroom_10_composite_01.png,seat_33,Yami Gautam,Yami Gautam,0.4212816655635834,correct,47,0.7756869792938232,0.8200707738911823,train/Yami Gautam/Yami Gautam_2.jpg
+classroom_10_composite_01.png,seat_34,Nicole Kidman,Nicole Kidman,0.3564192056655884,correct,25,0.8484755754470825,0.9304192013953316,train/Nicole Kidman/Nicole Kidman_24.jpg
+classroom_10_composite_01.png,seat_35,Kim Go-eun,Kim Go-eun,0.5170886516571045,correct,31,0.8396295309066772,0.894087882519664,train/Kim Go-eun/Kim Go-eun_5.jpg
+classroom_10_composite_01.png,seat_36,Clint Eastwood,Clint Eastwood,0.5248368382453918,correct,40,0.8232259154319763,0.9017959202326032,train/Clint Eastwood/Clint Eastwood_6.jpg
+classroom_10_composite_01.png,seat_37,Denzel Washington,Denzel Washington,0.4373229444026947,correct,12,0.8852708339691162,0.779711614700263,train/Denzel Washington/Denzel Washington_5.jpg
+classroom_10_composite_01.png,seat_38,Aamir Khan,Aamir Khan,0.5474525094032288,correct,46,0.7872449159622192,0.8419699405774322,train/Aamir Khan/Aamir Khan_3.jpg
+classroom_10_composite_01.png,seat_39,Choi Ji-woo,Choi Ji-woo,0.41415393352508545,correct,5,0.8945411443710327,0.9240962172848127,train/Choi Ji-woo/Choi Ji-woo_1.jpg
+classroom_10_composite_01.png,seat_40,Irrfan Khan,Irrfan Khan,0.5946018695831299,correct,35,0.8303529024124146,0.9066737001396412,train/Irrfan Khan/Irrfan Khan_4.jpg
+classroom_10_composite_01.png,seat_41,Tang Wei,Lee Ji-ah,0.22631606459617615,wrong,38,0.8290765285491943,0.9154894088476794,train/Lee Ji-ah/Lee Ji-ah_3.jpg
+classroom_10_composite_01.png,seat_42,Neha Sharma,Neha Sharma,0.3710768222808838,correct,44,0.8026243448257446,0.8805046356355969,train/Neha Sharma/Neha Sharma_3.jpg
+classroom_10_composite_01.png,seat_43,Lee Da-hae,Lee Da-hae,0.5273057818412781,correct,27,0.8469023108482361,0.9363846413209859,train/Lee Da-hae/Lee Da-hae_3.jpg
+classroom_10_composite_01.png,seat_44,Andrew Garfield,Andrew Garfield,0.34206634759902954,correct,33,0.8337681293487549,0.8466454430012653,train/Andrew Garfield/Andrew Garfield_6.jpg
+classroom_10_composite_01.png,seat_45,Rakul Preet Singh,Kerry Washington,0.1918594241142273,wrong,45,0.7972997426986694,0.9292461698098061,train/Kerry Washington/Kerry Washington_9.jpg
+classroom_10_composite_01.png,seat_46,Sean Connery,Harrison Ford,0.18936282396316528,wrong,48,0.6838028430938721,0.6538323645576078,train/Harrison Ford/Harrison Ford_2.jpg
+classroom_10_composite_01.png,seat_47,Akshay Kumar,Akshay Kumar,0.44603729248046875,correct,30,0.8397457003593445,0.8535651999209168,train/Akshay Kumar/Akshay Kumar_8.jpg
+classroom_10_composite_01.png,seat_48,Disha Patani,Disha Patani,0.315044641494751,correct,36,0.8292977809906006,0.951432765905761,train/Disha Patani/Disha Patani_1.jpg
+classroom_10_composite_01.png,,,Chris Rock,0.45248734951019287,false_detection,43,0.8066667318344116,,train/Chris Rock/Chris Rock_8.jpg
