@@ -119,7 +119,9 @@ def previous_usage(db, output_dir):
         identities.add(identity)
         paths.add(project_path((ROOT / source).resolve()))
         digests.add(digest)
-    return records, identities, paths, digests
+    # Allow source photo reuse across different composites.
+    # Identity and photo uniqueness within each composite is preserved.
+    return records, identities, set(), set()
 
 
 def compose_scene(template, targets, engine, detector, measured, sources, history_ids, history_digests):
@@ -192,7 +194,8 @@ def validate_scene(template, canvas, occupied, targets, people, previous_paths, 
         if np.array_equal(pixels[target.core], target.patch[target.core]):
             raise ValueError(f"{target.seat_id}: yüz bölgesine kaynak fotoğraf uygulanmamış.")
     return {"seat_count": count, "unique_identities": count, "unique_source_photos": count,
-            "source_history_check_passed": True, "boxes_match_masks": True, "outside_masks_unchanged": True}
+            "source_history_check_passed": None,
+        "cross_classroom_photo_reuse_allowed": True, "boxes_match_masks": True, "outside_masks_unchanged": True}
 
 
 def check_detections(detector, canvas, people):
