@@ -1,0 +1,97 @@
+﻿image,seat_id,true_identity,predicted_identity,result,detection_id,scrfd_score,iou,lbph_distance
+composite_018_far_48p_template_12.png,seat_01,Hugh Jackman,Hugh Jackman,correct,23,0.8715723752975464,0.869864921593015,104.04336375509219
+composite_018_far_48p_template_12.png,seat_02,Jennifer Lawrence,Shahid Kapoor,wrong,1,0.9175153970718384,0.9426953211249669,106.71939796182257
+composite_018_far_48p_template_12.png,seat_03,Angelina Jolie,Emma Watson,wrong,9,0.8912686109542847,0.946417259359615,95.48199659310617
+composite_018_far_48p_template_12.png,seat_04,Joseph Morgan,Paul Wesley,wrong,6,0.8952160477638245,0.9623052646398423,91.45487337771704
+composite_018_far_48p_template_12.png,seat_05,Christopher Plummer,Jensen Ackles,wrong,11,0.8863486051559448,0.866927718720644,108.19633170024169
+composite_018_far_48p_template_12.png,seat_06,Scarlett Johansson,Scarlett Johansson,correct,2,0.910173773765564,0.9149820300737619,98.8636123645061
+composite_018_far_48p_template_12.png,seat_07,Amy Adams,Jennifer Lawrence,wrong,29,0.8673951625823975,0.843394864538436,107.14185401835988
+composite_018_far_48p_template_12.png,seat_08,Han Ji-min,Emma Watson,wrong,19,0.8764166831970215,0.8445732695711362,102.6418630102823
+composite_018_far_48p_template_12.png,seat_09,Jackie Chan,Patrick Stewart,wrong,20,0.8749561309814453,0.9179311979433371,103.45254141111452
+composite_018_far_48p_template_12.png,seat_10,Katrina Kaif,Gwyneth Paltrow,wrong,30,0.86712646484375,0.8766288113256555,97.72443141856228
+composite_018_far_48p_template_12.png,seat_11,Vishal Veeru Devgan,Patrick Stewart,wrong,24,0.871303141117096,0.8275957717364728,99.29813657080251
+composite_018_far_48p_template_12.png,seat_12,Tamannaah Bhatia,Emma Watson,wrong,12,0.8853217363357544,0.8338230376699344,93.93839606421852
+composite_018_far_48p_template_12.png,seat_13,Stephen Amell,Hugh Jackman,wrong,3,0.9060900807380676,0.9442674371304054,91.87522392949819
+composite_018_far_48p_template_12.png,seat_14,Emma Watson,Scarlett Johansson,wrong,14,0.8826786279678345,0.8577423264178533,94.46024719314289
+composite_018_far_48p_template_12.png,seat_15,Chris Hemsworth,Patrick Stewart,wrong,40,0.8551318645477295,0.8576101087850728,98.07453419312893
+composite_018_far_48p_template_12.png,seat_16,Charlize Theron,Deepika Padukone,wrong,13,0.8840959072113037,0.8524958524185053,94.35034616595709
+composite_018_far_48p_template_12.png,seat_17,Gwyneth Paltrow,Emma Watson,wrong,35,0.8607498407363892,0.8677797265020358,104.7281337121614
+composite_018_far_48p_template_12.png,seat_18,Shah Rukh Khan,Kim Woo Bin,wrong,27,0.8703356385231018,0.7478701003308399,116.5359666383968
+composite_018_far_48p_template_12.png,seat_19,Park Shin Yang,Paul Wesley,wrong,31,0.8647286891937256,0.9432213071356281,101.4818578633834
+composite_018_far_48p_template_12.png,seat_20,Bae Suzy,Hrithik Roshan,wrong,36,0.8600341081619263,0.9189092929698597,104.63717965138086
+composite_018_far_48p_template_12.png,seat_21,Ian Somerhalder,Paul Wesley,wrong,39,0.8553199172019958,0.9246906085511949,96.53254552025751
+composite_018_far_48p_template_12.png,seat_22,Kim Soo Hyun,Kim Soo Hyun,correct,25,0.8711509704589844,0.860490769761072,93.48511528114503
+composite_018_far_48p_template_12.png,seat_23,Jessica Chastain,Emma Watson,wrong,15,0.8785400390625,0.8815611549939006,101.92194048235167
+composite_018_far_48p_template_12.png,seat_24,Salman Khan,Salman Khan,correct,18,0.8771413564682007,0.8641261140530352,93.71797183266217
+composite_018_far_48p_template_12.png,seat_25,Chris Pratt,Hrithik Roshan,wrong,21,0.8741360902786255,0.8741198268541637,94.67224117621825
+composite_018_far_48p_template_12.png,seat_26,Jennifer Hudson,Emma Watson,wrong,42,0.840941309928894,0.8618149017679662,94.7573899486861
+composite_018_far_48p_template_12.png,seat_27,Lee Byung-hun,Daniel Radcliffe,wrong,17,0.8778336048126221,0.894295900790852,103.11272044316773
+composite_018_far_48p_template_12.png,seat_28,Peter Dinklage,Hrithik Roshan,wrong,46,0.8195024728775024,0.8745867937803269,100.89347710739787
+composite_018_far_48p_template_12.png,seat_29,Harrison Ford,Patrick Stewart,wrong,48,0.8113871812820435,0.6655276786495126,113.75527341850878
+composite_018_far_48p_template_12.png,seat_30,Halle Berry,Priyanka Chopra Jonas,wrong,26,0.8705776333808899,0.9593726745071547,95.20089279657468
+composite_018_far_48p_template_12.png,seat_31,James McAvoy,Paul Wesley,wrong,5,0.8967627286911011,0.9136990850367063,99.52952580318046
+composite_018_far_48p_template_12.png,seat_32,Sushant Singh Rajput,Kim Woo Bin,wrong,33,0.8623355031013489,0.8537035850480572,117.11548201148396
+composite_018_far_48p_template_12.png,seat_33,Paul Wesley,Kim Woo Bin,wrong,10,0.8899275660514832,0.8529294747409443,95.72691252567084
+composite_018_far_48p_template_12.png,seat_34,Natalie Portman,Halle Berry,wrong,8,0.8938243389129639,0.8533667130831738,89.76502399772926
+composite_018_far_48p_template_12.png,seat_35,Chris Evans,Hrithik Roshan,wrong,37,0.8583258390426636,0.811559505007436,99.99363029214348
+composite_018_far_48p_template_12.png,seat_36,Lee Mi Sook,Angelina Jolie,wrong,7,0.8938390016555786,0.8695787673415306,103.37029971540767
+composite_018_far_48p_template_12.png,seat_37,Emily Blunt,Emma Watson,wrong,34,0.8613934516906738,0.8500442402529717,102.41106042178907
+composite_018_far_48p_template_12.png,seat_38,Octavia Spencer,Halle Berry,wrong,4,0.903382420539856,0.8749211921035348,91.47419916191672
+composite_018_far_48p_template_12.png,seat_39,Kim Hyun-Joong,Paul Wesley,wrong,32,0.8625429272651672,0.9345667855879921,100.96758976716447
+composite_018_far_48p_template_12.png,seat_40,Julia Roberts,Emma Watson,wrong,28,0.8686200976371765,0.9364192123375334,105.43610256422264
+composite_018_far_48p_template_12.png,seat_41,Chris Pine,Patrick Stewart,wrong,44,0.8289132118225098,0.8960028403700238,106.72189136757942
+composite_018_far_48p_template_12.png,seat_42,Kim Ji-won,Natalie Portman,wrong,38,0.8561880588531494,0.8645265899636397,96.54804105038932
+composite_018_far_48p_template_12.png,seat_43,Patrick Stewart,Patrick Stewart,correct,47,0.8159105777740479,0.8866048071468089,94.93653312720895
+composite_018_far_48p_template_12.png,seat_44,Andrew Garfield,Paul Wesley,wrong,43,0.8368687033653259,0.8457700775979764,103.24679313676063
+composite_018_far_48p_template_12.png,seat_45,Donnie Yen,Daniel Radcliffe,wrong,41,0.8439160585403442,0.84222623702569,108.49234228440453
+composite_018_far_48p_template_12.png,seat_46,Yoo Joon Sang,Paul Wesley,wrong,45,0.8226867914199829,0.9507786917555783,101.8816133890829
+composite_018_far_48p_template_12.png,seat_47,Michael Fassbender,Hrithik Roshan,wrong,22,0.871651291847229,0.8749490684807749,91.4473007318546
+composite_018_far_48p_template_12.png,seat_48,Song Seung Heon,Patrick Stewart,wrong,16,0.8779377937316895,0.8467398502753386,101.45303785372829
+composite_019_far_48p_template_12.png,seat_01,Hugh Dancy,Ayushmann Khurrana,wrong,26,0.867437481880188,0.8869833371276334,109.63207005065075
+composite_019_far_48p_template_12.png,seat_02,Oprah Winfrey,Daniel Radcliffe,wrong,1,0.9149417877197266,0.9061916170441122,108.69720654610836
+composite_019_far_48p_template_12.png,seat_03,Kangana Ranaut,Natalie Portman,wrong,4,0.9014127254486084,0.9385295590718258,95.6488017466832
+composite_019_far_48p_template_12.png,seat_04,Jensen Ackles,Patrick Stewart,wrong,5,0.8963819742202759,0.8996690703645087,106.7109394796804
+composite_019_far_48p_template_12.png,seat_05,Jung Hae-in,Patrick Stewart,wrong,19,0.8782625198364258,0.8683975910875817,109.23811164231358
+composite_019_far_48p_template_12.png,seat_06,Nicole Kidman,Hema Malini,wrong,6,0.8944642543792725,0.928207138784381,98.64218351664066
+composite_019_far_48p_template_12.png,seat_07,Kirsten Dunst,Gwyneth Paltrow,wrong,23,0.8717606067657471,0.8041728477707704,105.82553344661571
+composite_019_far_48p_template_12.png,seat_08,Sandra Bullock,Sandra Bullock,correct,7,0.8912978172302246,0.8318218125654461,99.70880558165632
+composite_019_far_48p_template_12.png,seat_09,Song Joong Ki,Hrithik Roshan,wrong,24,0.8716803789138794,0.897237530415495,105.1673539563538
+composite_019_far_48p_template_12.png,seat_10,Choi Ji-woo,Hema Malini,wrong,40,0.8400081396102905,0.903032021170724,97.44801468319405
+composite_019_far_48p_template_12.png,seat_11,Kim Woo Bin,Emma Watson,wrong,16,0.8791950941085815,0.9556392801713476,99.35228093020947
+composite_019_far_48p_template_12.png,seat_12,Bhanurekha Ganesan,Emma Watson,wrong,20,0.8776878118515015,0.8545287144759582,90.58480260876789
+composite_019_far_48p_template_12.png,seat_13,Anthony Hopkins,Daniel Radcliffe,wrong,2,0.9115737080574036,0.9455731233752201,100.48966278174004
+composite_019_far_48p_template_12.png,seat_14,Jennifer Connelly,Scarlett Johansson,wrong,13,0.8815422058105469,0.8438174709300748,93.002291225341
+composite_019_far_48p_template_12.png,seat_15,Amitabh Bachchan,Hrithik Roshan,wrong,44,0.8275988101959229,0.882982648909092,101.20283145926578
+composite_019_far_48p_template_12.png,seat_16,Rachel McAdams,Emma Watson,wrong,3,0.9034398794174194,0.8753163536097212,96.24742585470182
+composite_019_far_48p_template_12.png,seat_17,Han Hyo-joo,Emma Watson,wrong,29,0.8635879755020142,0.9053676718966955,105.96607328150289
+composite_019_far_48p_template_12.png,seat_18,Lee Sung Min,Mark Sheppard,wrong,15,0.8792468309402466,0.720676835448845,119.94953449513639
+composite_019_far_48p_template_12.png,seat_19,Tyler Hoechlin,Gwyneth Paltrow,wrong,34,0.854931116104126,0.8656672223650512,100.7261521789155
+composite_019_far_48p_template_12.png,seat_20,Kareena Kapoor,Emma Watson,wrong,33,0.855077862739563,0.9532177297135505,94.55791768113596
+composite_019_far_48p_template_12.png,seat_21,Ayushmann Khurrana,Priyanka Chopra Jonas,wrong,45,0.8230302333831787,0.9169078194521914,97.69080809864064
+composite_019_far_48p_template_12.png,seat_22,Michael B. Jordan,Hrithik Roshan,wrong,39,0.8449199199676514,0.8113871740696367,101.83469415250318
+composite_019_far_48p_template_12.png,seat_23,Shraddha Kapoor,Emma Watson,wrong,21,0.8746384978294373,0.8710820720087881,103.14619772096648
+composite_019_far_48p_template_12.png,seat_24,Park Bo-gum,Paul Wesley,wrong,9,0.8872079849243164,0.9187032001753169,98.06029322671515
+composite_019_far_48p_template_12.png,seat_25,Mark Sheppard,Hrithik Roshan,wrong,42,0.8364558219909668,0.854280718538126,98.58231188970728
+composite_019_far_48p_template_12.png,seat_26,Anne Hathaway,Halle Berry,wrong,22,0.8733773827552795,0.8878096795454322,97.89453805132115
+composite_019_far_48p_template_12.png,seat_27,Lee Min Ho,Nargis Fakhri,wrong,47,0.8127500414848328,0.8613938482715733,106.62819694069054
+composite_019_far_48p_template_12.png,seat_28,Robert De Niro,Angela Lansbury,wrong,25,0.871427059173584,0.9476361851738178,103.40439807664808
+composite_019_far_48p_template_12.png,seat_29,Shaquille O_Neal,Keke Palmer,wrong,48,0.7452471852302551,0.6000566843661206,113.14538917323873
+composite_019_far_48p_template_12.png,seat_30,Park Shin-hye,Salman Khan,wrong,27,0.8673141002655029,0.8495648482813324,99.08327996162205
+composite_019_far_48p_template_12.png,seat_31,Lee Jong Suk,Emma Watson,wrong,14,0.8809458017349243,0.8797644689756438,102.08864513799021
+composite_019_far_48p_template_12.png,seat_32,Ian McKellen,Patrick Stewart,wrong,31,0.8597232103347778,0.8585632933084169,106.9809292680626
+composite_019_far_48p_template_12.png,seat_33,Ranveer Singh Bhavnani,Salman Khan,wrong,10,0.8847341537475586,0.8491415358762422,105.21924904540913
+composite_019_far_48p_template_12.png,seat_34,Angela Bassett,Natalie Portman,wrong,8,0.8877460360527039,0.8382213749454613,101.81788775698604
+composite_019_far_48p_template_12.png,seat_35,Jamie Foxx,Gwyneth Paltrow,wrong,35,0.8540235757827759,0.8620955431378715,102.21240625682083
+composite_019_far_48p_template_12.png,seat_36,Angela Lansbury,Rakul Preet Singh,wrong,28,0.8660194873809814,0.9044056535216375,104.1005538816333
+composite_019_far_48p_template_12.png,seat_37,Ko So-young,Daniel Radcliffe,wrong,18,0.8785592317581177,0.8328321523193485,109.23646432716345
+composite_019_far_48p_template_12.png,seat_38,Viola Davis,Hema Malini,wrong,11,0.8837159276008606,0.873062676065509,86.15824964751766
+composite_019_far_48p_template_12.png,seat_39,Sean Connery,Priyanka Chopra Jonas,wrong,30,0.8628537058830261,0.9461576557754565,96.76604565225512
+composite_019_far_48p_template_12.png,seat_40,Liu Wen,Hrithik Roshan,wrong,32,0.857530415058136,0.9141095919789586,101.60529523081452
+composite_019_far_48p_template_12.png,seat_41,Logan Lerman,Hrithik Roshan,wrong,36,0.8487297296524048,0.9128050673207154,102.69673547411494
+composite_019_far_48p_template_12.png,seat_42,Sunny Leone,Hrithik Roshan,wrong,12,0.8817647695541382,0.8596424396569464,95.6751323110062
+composite_019_far_48p_template_12.png,seat_43,Anupam Kher,Paul Wesley,wrong,46,0.8229578733444214,0.8571243740303495,105.07582192808951
+composite_019_far_48p_template_12.png,seat_44,Dustin Hoffman,Paul Wesley,wrong,41,0.8390487432479858,0.8852912232828719,104.39978518746338
+composite_019_far_48p_template_12.png,seat_45,Park Hyung Sik,Rakul Preet Singh,wrong,37,0.8469250202178955,0.8488818008264305,107.06715327624488
+composite_019_far_48p_template_12.png,seat_46,Will Smith,Hrithik Roshan,wrong,43,0.8291884660720825,0.9214083588792084,97.32438689922773
+composite_019_far_48p_template_12.png,seat_47,Choi Soo Jong,Kim Woo Bin,wrong,38,0.8449664115905762,0.8565471079814002,101.57884474226546
+composite_019_far_48p_template_12.png,seat_48,Robert Downey Jr,Paul Wesley,wrong,17,0.8788992166519165,0.8090257522800468,104.59184077496957

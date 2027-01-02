@@ -1,0 +1,8 @@
+﻿image,gt_faces,detections,matched_detections,missed_faces,correct_identity,wrong_identity,unknown,false_detections,end_to_end_accuracy,correct_per_detection
+composite_001_near_08p_template_01.png,8,8,8,0,0,8,0,0,0.0,0.0
+composite_002_near_08p_template_01.png,8,8,8,0,0,8,0,0,0.0,0.0
+composite_003_near_08p_template_02.png,8,8,8,0,0,8,0,0,0.0,0.0
+composite_004_near_08p_template_02.png,8,8,8,0,0,8,0,0,0.0,0.0
+composite_005_near_08p_template_03.png,8,8,8,0,0,8,0,0,0.0,0.0
+composite_006_near_08p_template_04.png,8,8,8,0,0,8,0,0,0.0,0.0
+composite_007_near_08p_template_04_test.png,8,8,8,0,0,8,0,0,0.0,0.0
