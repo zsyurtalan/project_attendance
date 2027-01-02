@@ -1,0 +1,62 @@
+﻿image,seat_id,true_identity,predicted_identity,result,detection_id,scrfd_score,iou,lbph_distance
+classroom_11_composite_01.png,seat_01,Rachel McAdams,Natalie Portman,wrong,9,0.885635256767273,0.9284682326245494,100.3901870875591
+classroom_11_composite_01.png,seat_02,Salman Khan,Paul Wesley,wrong,8,0.8859722018241882,0.813747084367329,102.84184449415173
+classroom_11_composite_01.png,seat_03,Hema Malini,Bae Suzy,wrong,3,0.8978071212768555,0.9318213854585888,90.05751065400895
+classroom_11_composite_01.png,seat_04,Nicole Kidman,Gwyneth Paltrow,wrong,16,0.8628178834915161,0.9246620590700483,114.22852346016572
+classroom_11_composite_01.png,seat_05,Daniel Sharman,Paul Wesley,wrong,12,0.8801283836364746,0.8997157611990142,102.38623859790997
+classroom_11_composite_01.png,seat_06,Morgan Freeman,Patrick Stewart,wrong,17,0.860671877861023,0.848325509874655,106.37911143109343
+classroom_11_composite_01.png,seat_07,Jung Yu-mi,Hema Malini,wrong,1,0.908350944519043,0.9491478103206947,104.40103440354704
+classroom_11_composite_01.png,seat_08,Christopher Lloyd,Paul Wesley,wrong,2,0.9030988812446594,0.8813952594032888,105.24940040712562
+classroom_11_composite_01.png,seat_09,Kerry Washington,Hema Malini,wrong,15,0.8674027919769287,0.9049147968106208,104.43846923527283
+classroom_11_composite_01.png,seat_10,Kim Hee-sun,Gwyneth Paltrow,wrong,23,0.8539784550666809,0.905692158900413,102.49405044166178
+classroom_11_composite_01.png,seat_11,Katrina Kaif,Kim Woo Bin,wrong,7,0.8863837718963623,0.8740141990920324,101.64260937505063
+classroom_11_composite_01.png,seat_12,Lee Seung-gi,Hrithik Roshan,wrong,21,0.8568880558013916,0.7979985615195958,109.31364402401289
+classroom_11_composite_01.png,seat_13,Kirsten Dunst,Emma Watson,wrong,10,0.8849639892578125,0.8577262977266832,98.52324574356182
+classroom_11_composite_01.png,seat_14,Gong Hyo-jin,Emma Watson,wrong,5,0.890705943107605,0.9158629076948268,100.6117958739989
+classroom_11_composite_01.png,seat_15,Daniel Radcliffe,Daniel Radcliffe,correct,27,0.8418712615966797,0.8982150998758313,103.10079512466089
+classroom_11_composite_01.png,seat_16,Tang Wei,Halle Berry,wrong,20,0.857456386089325,0.8967023320005516,94.82756088567017
+classroom_11_composite_01.png,seat_17,Yoo Joon Sang,Chris Hemsworth,wrong,24,0.8537504076957703,0.8180910072931342,101.90208830900946
+classroom_11_composite_01.png,seat_18,Lee Young-ae,Angelina Jolie,wrong,6,0.8889307975769043,0.8825260205300085,103.24974139408313
+classroom_11_composite_01.png,seat_19,Akshay Kumar,Priyanka Chopra Jonas,wrong,22,0.8566808700561523,0.9151711250315782,109.82240887454131
+classroom_11_composite_01.png,seat_20,Choi Ji-woo,Emma Watson,wrong,37,0.8215919733047485,0.8842504962701073,104.5857355693869
+classroom_11_composite_01.png,seat_21,Amitabh Bachchan,Kim Woo Bin,wrong,33,0.8320630192756653,0.8703536239390188,106.19020596755604
+classroom_11_composite_01.png,seat_22,Jackie Chan,Hrithik Roshan,wrong,14,0.8699301481246948,0.9421804067151766,101.8801457395804
+classroom_11_composite_01.png,seat_23,Jennifer Connelly,Jessica Chastain,wrong,30,0.8332163095474243,0.842679699922636,111.08467399318572
+classroom_11_composite_01.png,seat_24,Park Bo-gum,Hrithik Roshan,wrong,13,0.875405490398407,0.9478837073243593,113.92062825036933
+classroom_11_composite_01.png,seat_25,Kim Go-eun,Emma Watson,wrong,29,0.8349014520645142,0.8834671298597122,108.6359454894336
+classroom_11_composite_01.png,seat_26,Chris Rock,Patrick Stewart,wrong,44,0.8020960092544556,0.8360746071079044,104.88619056819049
+classroom_11_composite_01.png,seat_27,Lee Da-hae,Patrick Stewart,wrong,4,0.8961764574050903,0.8827930687792828,105.121515678426
+classroom_11_composite_01.png,seat_28,Andrew Garfield,Jensen Ackles,wrong,47,0.7989910840988159,0.8387816890822484,107.94528401404284
+classroom_11_composite_01.png,seat_29,Aamir Khan,Paul Wesley,wrong,43,0.8027222156524658,0.7925856543323985,107.06731933985955
+classroom_11_composite_01.png,seat_30,Clint Eastwood,Emma Watson,wrong,42,0.802727460861206,0.8261972353451702,107.04024373232153
+classroom_11_composite_01.png,seat_31,Rakul Preet Singh,Emma Watson,wrong,39,0.8132637739181519,0.8600640414296574,109.15824510324236
+classroom_11_composite_01.png,seat_32,Martin Sheen,Priyanka Chopra Jonas,wrong,31,0.8330028057098389,0.9392924728428471,111.41219129453594
+classroom_11_composite_01.png,seat_33,Denzel Washington,Emma Watson,wrong,36,0.8248516917228699,0.763902518160683,104.80135823171801
+classroom_11_composite_01.png,seat_34,Disha Patani,Emma Watson,wrong,34,0.8319289684295654,0.8744474753336777,100.20572426708229
+classroom_11_composite_01.png,seat_35,Angelababy,Natalie Portman,wrong,50,0.7812137603759766,0.8458627209607877,97.79892389751174
+classroom_11_composite_01.png,seat_36,Harrison Ford,Hrithik Roshan,wrong,40,0.8054472804069519,0.8967576105890661,102.1528712563795
+classroom_11_composite_01.png,seat_37,Forest Whitaker,Hrithik Roshan,wrong,32,0.83286452293396,0.6590043451115911,101.23244753000805
+classroom_11_composite_01.png,seat_38,Ayushmann Khurrana,Hrithik Roshan,wrong,18,0.8598525524139404,0.9366071393991873,100.25656960397755
+classroom_11_composite_01.png,seat_39,Taraji Henson,Natalie Portman,wrong,11,0.8844751119613647,0.8627806790986503,96.84273319716968
+classroom_11_composite_01.png,seat_40,Donald Sutherland,Hrithik Roshan,wrong,28,0.834909975528717,0.769978446346378,100.09882816087294
+classroom_11_composite_01.png,seat_41,Kim Hye-ja,Emma Watson,wrong,19,0.8594115972518921,0.7846269855474434,107.89316506418847
+classroom_11_composite_01.png,seat_42,Angela Lansbury,Rakul Preet Singh,wrong,48,0.7988601326942444,0.8893237029071909,97.69608477263426
+classroom_11_composite_01.png,seat_43,Neha Sharma,Priyanka Chopra Jonas,wrong,35,0.8268917798995972,0.8364949945694709,102.43025604352418
+classroom_11_composite_01.png,seat_44,Sean Connery,Hrithik Roshan,wrong,49,0.7980133295059204,0.8456131168605601,100.85621544768082
+classroom_11_composite_01.png,seat_45,Liu Xiaoqing,Emma Watson,wrong,57,0.754116415977478,0.7759403153440944,104.49239371130814
+classroom_11_composite_01.png,seat_46,Yami Gautam,Natalie Portman,wrong,59,0.6932964324951172,0.7445829646349135,108.77520501866087
+classroom_11_composite_01.png,seat_47,Robert Downey Jr,Patrick Stewart,wrong,58,0.7240324020385742,0.5845752182684164,107.63796782372339
+classroom_11_composite_01.png,seat_48,Irrfan Khan,Hrithik Roshan,wrong,25,0.8449804186820984,0.8913380918098451,100.5863173475733
+classroom_11_composite_01.png,seat_49,Song Ok-sook,Emma Watson,wrong,41,0.8047119975090027,0.9063586603656114,104.12649338369397
+classroom_11_composite_01.png,seat_50,Saif Ali Khan,Hrithik Roshan,wrong,52,0.7741984724998474,0.9235053519133319,105.51337327037456
+classroom_11_composite_01.png,seat_51,Han Hyo-joo,Rakul Preet Singh,wrong,38,0.8150460720062256,0.8384382329129445,100.58744791345345
+classroom_11_composite_01.png,seat_52,Sameera Reddy,Hrithik Roshan,wrong,51,0.7805894017219543,0.7527558605785276,107.81877036096462
+classroom_11_composite_01.png,seat_53,Lee Min Ho,Rakul Preet Singh,wrong,46,0.7990572452545166,0.6889484818835195,100.93562748935632
+classroom_11_composite_01.png,seat_54,Ranbir Kapoor,Gong Yoo,wrong,54,0.7608164548873901,0.8346075165235195,109.6657644554522
+classroom_11_composite_01.png,seat_55,Park Bo-young,Natalie Portman,wrong,45,0.8009778261184692,0.7009181492596123,112.6536667248682
+classroom_11_composite_01.png,seat_56,Ranveer Singh Bhavnani,Hrithik Roshan,wrong,56,0.7583531737327576,0.8633673865566778,106.38149011299839
+classroom_11_composite_01.png,seat_57,Sunny Leone,Natalie Portman,wrong,26,0.8420073986053467,0.6085289049538408,101.52117933165167
+classroom_11_composite_01.png,seat_58,Keke Palmer,Anne Hathaway,wrong,55,0.760534405708313,0.7692618332401474,119.46101537856484
+classroom_11_composite_01.png,seat_59,Jung Hae-in,Hrithik Roshan,wrong,53,0.7671826481819153,0.7986094242798701,121.81741772708632
+classroom_11_composite_01.png,seat_60,Kang Ha-neul,Rakul Preet Singh,wrong,61,0.5506048798561096,0.7767626643891712,109.5785051538223
+classroom_11_composite_01.png,seat_61,Yoon Yeo-jeong,Hrithik Roshan,wrong,60,0.6831432580947876,0.787892139150286,115.90628859646932
