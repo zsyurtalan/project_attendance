@@ -1,0 +1,11 @@
+﻿image,gt_faces,detections,matched_detections,missed_faces,correct_identity,wrong_identity,unknown,false_detections,end_to_end_accuracy,correct_per_detection
+classroom_09_composite_02.png,59,58,58,1,54,4,0,0,0.9152542372881356,0.9310344827586207
+classroom_10_composite_01.png,48,48,47,1,43,4,0,1,0.8958333333333334,0.8958333333333334
+classroom_11_composite_01.png,61,61,61,0,54,7,0,0,0.8852459016393442,0.8852459016393442
+composite_013_far_59p_template_09.png,59,59,59,0,56,3,0,0,0.9491525423728814,0.9491525423728814
+composite_014_far_59p_template_09.png,59,59,59,0,57,2,0,0,0.9661016949152542,0.9661016949152542
+composite_015_far_59p_template_09.png,59,59,59,0,57,2,0,0,0.9661016949152542,0.9661016949152542
+composite_016_near_29p_template_08.png,29,29,29,0,29,0,0,0,1.0,1.0
+composite_017_near_29p_template_08.png,29,29,29,0,29,0,0,0,1.0,1.0
+composite_018_far_48p_template_12.png,48,48,48,0,46,2,0,0,0.9583333333333334,0.9583333333333334
+composite_019_far_48p_template_12.png,48,48,48,0,46,2,0,0,0.9583333333333334,0.9583333333333334
