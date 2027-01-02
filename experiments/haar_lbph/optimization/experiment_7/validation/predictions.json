@@ -1,0 +1,6709 @@
+[
+  {
+    "image": "val_01_classroom_09.png",
+    "width": 2688,
+    "height": 1512,
+    "sha256": "77ebc772cbc95fdeaeb33e95b951893e18e40c3e03f645ae01be4497721ab127",
+    "error": "",
+    "detections": [
+      {
+        "detection_id": 1,
+        "bbox_xyxy": [
+          281,
+          988,
+          380,
+          1087
+        ],
+        "neighbors": 30,
+        "label": 138,
+        "predicted_identity": "Lee Min Ho",
+        "reference_index": 2230,
+        "lbph_distance": 60.77550405771106,
+        "decision_score": 61.97871518756938,
+        "winning_distances": [
+          60.77550405771106,
+          61.74908417694566,
+          63.411557328051416
+        ]
+      },
+      {
+        "detection_id": 2,
+        "bbox_xyxy": [
+          603,
+          978,
+          688,
+          1063
+        ],
+        "neighbors": 11,
+        "label": 217,
+        "predicted_identity": "Taapsee Pannu",
+        "reference_index": 3319,
+        "lbph_distance": 65.02894442631792,
+        "decision_score": 65.5873705488562,
+        "winning_distances": [
+          65.02894442631792,
+          65.22968359252374,
+          66.50348362772695
+        ]
+      },
+      {
+        "detection_id": 3,
+        "bbox_xyxy": [
+          2017,
+          979,
+          2099,
+          1061
+        ],
+        "neighbors": 152,
+        "label": 203,
+        "predicted_identity": "Shah Rukh Khan",
+        "reference_index": 3137,
+        "lbph_distance": 52.13079224684824,
+        "decision_score": 53.22306716621833,
+        "winning_distances": [
+          52.13079224684824,
+          52.744366825375764,
+          54.794042426430984
+        ]
+      },
+      {
+        "detection_id": 4,
+        "bbox_xyxy": [
+          894,
+          969,
+          976,
+          1051
+        ],
+        "neighbors": 64,
+        "label": 155,
+        "predicted_identity": "Nam Joo Hyuk",
+        "reference_index": 2436,
+        "lbph_distance": 56.78662411732141,
+        "decision_score": 59.32323222292109,
+        "winning_distances": [
+          56.78662411732141,
+          59.984863739384096,
+          61.19820881205776
+        ]
+      },
+      {
+        "detection_id": 5,
+        "bbox_xyxy": [
+          1452,
+          964,
+          1531,
+          1043
+        ],
+        "neighbors": 50,
+        "label": 24,
+        "predicted_identity": "Cameron Diaz",
+        "reference_index": 421,
+        "lbph_distance": 60.83619724635674,
+        "decision_score": 61.638483654657044,
+        "winning_distances": [
+          60.83619724635674,
+          61.81457101188951,
+          62.264682705724866
+        ]
+      },
+      {
+        "detection_id": 6,
+        "bbox_xyxy": [
+          1725,
+          971,
+          1803,
+          1049
+        ],
+        "neighbors": 20,
+        "label": 34,
+        "predicted_identity": "Chris Pratt",
+        "reference_index": 604,
+        "lbph_distance": 61.19468240477862,
+        "decision_score": 62.4894937614872,
+        "winning_distances": [
+          61.19468240477862,
+          62.350808717152965,
+          63.92299016253003
+        ]
+      },
+      {
+        "detection_id": 7,
+        "bbox_xyxy": [
+          1171,
+          971,
+          1248,
+          1048
+        ],
+        "neighbors": 80,
+        "label": 66,
+        "predicted_identity": "Han Hyo-joo",
+        "reference_index": 1112,
+        "lbph_distance": 42.25073743453302,
+        "decision_score": 49.682452201279666,
+        "winning_distances": [
+          42.25073743453302,
+          48.94380395260649,
+          57.8528152166995
+        ]
+      },
+      {
+        "detection_id": 8,
+        "bbox_xyxy": [
+          2420,
+          848,
+          2490,
+          918
+        ],
+        "neighbors": 71,
+        "label": 212,
+        "predicted_identity": "Stephen Amell",
+        "reference_index": 3272,
+        "lbph_distance": 50.39411641368054,
+        "decision_score": 52.614962186763314,
+        "winning_distances": [
+          50.39411641368054,
+          53.5204106225836,
+          53.93035952402582
+        ]
+      },
+      {
+        "detection_id": 9,
+        "bbox_xyxy": [
+          1666,
+          829,
+          1736,
+          899
+        ],
+        "neighbors": 13,
+        "label": 75,
+        "predicted_identity": "Ian McKellen",
+        "reference_index": 1252,
+        "lbph_distance": 65.35384016916518,
+        "decision_score": 67.46967289353701,
+        "winning_distances": [
+          65.35384016916518,
+          67.46864683241971,
+          69.58653167902618
+        ]
+      },
+      {
+        "detection_id": 10,
+        "bbox_xyxy": [
+          485,
+          842,
+          554,
+          911
+        ],
+        "neighbors": 100,
+        "label": 54,
+        "predicted_identity": "Emma Watson",
+        "reference_index": 832,
+        "lbph_distance": 44.609442182480386,
+        "decision_score": 45.77788726761046,
+        "winning_distances": [
+          44.609442182480386,
+          45.26539709266781,
+          47.45882252768321
+        ]
+      },
+      {
+        "detection_id": 11,
+        "bbox_xyxy": [
+          233,
+          846,
+          300,
+          913
+        ],
+        "neighbors": 57,
+        "label": 107,
+        "predicted_identity": "Kareena Kapoor",
+        "reference_index": 1750,
+        "lbph_distance": 45.63059786843696,
+        "decision_score": 48.7860380891759,
+        "winning_distances": [
+          45.63059786843696,
+          50.01357491282704,
+          50.71394148626369
+        ]
+      },
+      {
+        "detection_id": 12,
+        "bbox_xyxy": [
+          2174,
+          847,
+          2239,
+          912
+        ],
+        "neighbors": 119,
+        "label": 162,
+        "predicted_identity": "Oprah Winfrey",
+        "reference_index": 2611,
+        "lbph_distance": 46.898054870141046,
+        "decision_score": 47.86088983384707,
+        "winning_distances": [
+          46.898054870141046,
+          48.19473218917048,
+          48.48988244222969
+        ]
+      },
+      {
+        "detection_id": 13,
+        "bbox_xyxy": [
+          1201,
+          828,
+          1266,
+          893
+        ],
+        "neighbors": 32,
+        "label": 121,
+        "predicted_identity": "Kim Woo Bin",
+        "reference_index": 1973,
+        "lbph_distance": 48.23763777910925,
+        "decision_score": 56.88820268661909,
+        "winning_distances": [
+          48.23763777910925,
+          60.7507888344353,
+          61.676181446312725
+        ]
+      },
+      {
+        "detection_id": 14,
+        "bbox_xyxy": [
+          741,
+          837,
+          803,
+          899
+        ],
+        "neighbors": 73,
+        "label": 217,
+        "predicted_identity": "Taapsee Pannu",
+        "reference_index": 3315,
+        "lbph_distance": 47.85368588723029,
+        "decision_score": 48.862757441781945,
+        "winning_distances": [
+          47.85368588723029,
+          48.76183925317662,
+          49.97274718493893
+        ]
+      },
+      {
+        "detection_id": 15,
+        "bbox_xyxy": [
+          977,
+          832,
+          1039,
+          894
+        ],
+        "neighbors": 60,
+        "label": 54,
+        "predicted_identity": "Emma Watson",
+        "reference_index": 869,
+        "lbph_distance": 61.322897809293224,
+        "decision_score": 62.49984542545661,
+        "winning_distances": [
+          61.322897809293224,
+          62.167878137581184,
+          64.00876032949544
+        ]
+      },
+      {
+        "detection_id": 16,
+        "bbox_xyxy": [
+          1428,
+          830,
+          1489,
+          891
+        ],
+        "neighbors": 127,
+        "label": 100,
+        "predicted_identity": "Julia Roberts",
+        "reference_index": 1623,
+        "lbph_distance": 44.61785185695361,
+        "decision_score": 45.75135987471856,
+        "winning_distances": [
+          44.61785185695361,
+          45.06697445089057,
+          47.56925331631152
+        ]
+      },
+      {
+        "detection_id": 17,
+        "bbox_xyxy": [
+          2197,
+          731,
+          2257,
+          791
+        ],
+        "neighbors": 99,
+        "label": 203,
+        "predicted_identity": "Shah Rukh Khan",
+        "reference_index": 3137,
+        "lbph_distance": 52.841803428349955,
+        "decision_score": 54.770750387437545,
+        "winning_distances": [
+          52.841803428349955,
+          54.29264433054041,
+          57.17780340342229
+        ]
+      },
+      {
+        "detection_id": 18,
+        "bbox_xyxy": [
+          1995,
+          730,
+          2053,
+          788
+        ],
+        "neighbors": 81,
+        "label": 89,
+        "predicted_identity": "Jensen Ackles",
+        "reference_index": 1470,
+        "lbph_distance": 56.76566335328026,
+        "decision_score": 57.396014747068456,
+        "winning_distances": [
+          56.76566335328026,
+          57.4100484855846,
+          58.01233240234052
+        ]
+      },
+      {
+        "detection_id": 19,
+        "bbox_xyxy": [
+          1408,
+          719,
+          1464,
+          775
+        ],
+        "neighbors": 87,
+        "label": 143,
+        "predicted_identity": "Liu Wen",
+        "reference_index": 2321,
+        "lbph_distance": 46.78739634798288,
+        "decision_score": 47.360389251324754,
+        "winning_distances": [
+          46.78739634798288,
+          47.568395777727446,
+          47.72537562826393
+        ]
+      },
+      {
+        "detection_id": 20,
+        "bbox_xyxy": [
+          1789,
+          723,
+          1845,
+          779
+        ],
+        "neighbors": 44,
+        "label": 12,
+        "predicted_identity": "Angelina Jolie",
+        "reference_index": 242,
+        "lbph_distance": 56.61005254932856,
+        "decision_score": 57.521104996731516,
+        "winning_distances": [
+          56.61005254932856,
+          56.87985518970588,
+          59.073407251160106
+        ]
+      },
+      {
+        "detection_id": 21,
+        "bbox_xyxy": [
+          1911,
+          841,
+          1967,
+          897
+        ],
+        "neighbors": 28,
+        "label": 162,
+        "predicted_identity": "Oprah Winfrey",
+        "reference_index": 2583,
+        "lbph_distance": 50.25639371073746,
+        "decision_score": 51.31784061832105,
+        "winning_distances": [
+          50.25639371073746,
+          50.89751285444342,
+          52.79961528978228
+        ]
+      },
+      {
+        "detection_id": 22,
+        "bbox_xyxy": [
+          1037,
+          721,
+          1093,
+          777
+        ],
+        "neighbors": 26,
+        "label": 14,
+        "predicted_identity": "Anne Hathaway",
+        "reference_index": 306,
+        "lbph_distance": 54.528117314353366,
+        "decision_score": 56.63110864189509,
+        "winning_distances": [
+          54.528117314353366,
+          57.53735212915416,
+          57.82785648217775
+        ]
+      },
+      {
+        "detection_id": 23,
+        "bbox_xyxy": [
+          438,
+          733,
+          493,
+          788
+        ],
+        "neighbors": 39,
+        "label": 14,
+        "predicted_identity": "Anne Hathaway",
+        "reference_index": 291,
+        "lbph_distance": 54.992935108404154,
+        "decision_score": 56.137134088541984,
+        "winning_distances": [
+          54.992935108404154,
+          56.392291972380576,
+          57.02617518484122
+        ]
+      },
+      {
+        "detection_id": 24,
+        "bbox_xyxy": [
+          645,
+          723,
+          700,
+          778
+        ],
+        "neighbors": 6,
+        "label": 138,
+        "predicted_identity": "Lee Min Ho",
+        "reference_index": 2241,
+        "lbph_distance": 64.91204875350356,
+        "decision_score": 65.75465177339659,
+        "winning_distances": [
+          64.91204875350356,
+          65.38712760689438,
+          66.9647789597918
+        ]
+      },
+      {
+        "detection_id": 25,
+        "bbox_xyxy": [
+          1603,
+          732,
+          1656,
+          785
+        ],
+        "neighbors": 40,
+        "label": 100,
+        "predicted_identity": "Julia Roberts",
+        "reference_index": 1645,
+        "lbph_distance": 52.92883702035192,
+        "decision_score": 54.19543477862674,
+        "winning_distances": [
+          52.92883702035192,
+          53.639475425591726,
+          56.01799188993656
+        ]
+      },
+      {
+        "detection_id": 26,
+        "bbox_xyxy": [
+          855,
+          727,
+          908,
+          780
+        ],
+        "neighbors": 31,
+        "label": 14,
+        "predicted_identity": "Anne Hathaway",
+        "reference_index": 273,
+        "lbph_distance": 58.04026365189573,
+        "decision_score": 58.870980670898234,
+        "winning_distances": [
+          58.04026365189573,
+          58.55621408330377,
+          60.0164642774952
+        ]
+      },
+      {
+        "detection_id": 27,
+        "bbox_xyxy": [
+          396,
+          646,
+          448,
+          698
+        ],
+        "neighbors": 35,
+        "label": 54,
+        "predicted_identity": "Emma Watson",
+        "reference_index": 838,
+        "lbph_distance": 63.46629866167592,
+        "decision_score": 64.45907179589982,
+        "winning_distances": [
+          63.46629866167592,
+          64.19578673971614,
+          65.71512998630736
+        ]
+      },
+      {
+        "detection_id": 28,
+        "bbox_xyxy": [
+          1230,
+          725,
+          1280,
+          775
+        ],
+        "neighbors": 36,
+        "label": 187,
+        "predicted_identity": "Robert Redford",
+        "reference_index": 2930,
+        "lbph_distance": 55.21164155758126,
+        "decision_score": 57.11301971208843,
+        "winning_distances": [
+          55.21164155758126,
+          55.78238205885051,
+          60.3450355198335
+        ]
+      },
+      {
+        "detection_id": 29,
+        "bbox_xyxy": [
+          2271,
+          646,
+          2320,
+          695
+        ],
+        "neighbors": 31,
+        "label": 108,
+        "predicted_identity": "Katrina Kaif",
+        "reference_index": 1792,
+        "lbph_distance": 49.118888544292304,
+        "decision_score": 50.49088961760348,
+        "winning_distances": [
+          49.118888544292304,
+          50.455391176925914,
+          51.89838913159221
+        ]
+      },
+      {
+        "detection_id": 30,
+        "bbox_xyxy": [
+          573,
+          648,
+          621,
+          696
+        ],
+        "neighbors": 39,
+        "label": 88,
+        "predicted_identity": "Jennifer Lawrence",
+        "reference_index": 1445,
+        "lbph_distance": 44.86469651134628,
+        "decision_score": 49.39222541750138,
+        "winning_distances": [
+          44.86469651134628,
+          50.97798627740441,
+          52.33399346375343
+        ]
+      },
+      {
+        "detection_id": 31,
+        "bbox_xyxy": [
+          2084,
+          648,
+          2132,
+          696
+        ],
+        "neighbors": 22,
+        "label": 14,
+        "predicted_identity": "Anne Hathaway",
+        "reference_index": 306,
+        "lbph_distance": 52.844570735849445,
+        "decision_score": 55.319407424519824,
+        "winning_distances": [
+          52.844570735849445,
+          56.34583071518135,
+          56.76782082252868
+        ]
+      },
+      {
+        "detection_id": 32,
+        "bbox_xyxy": [
+          1829,
+          589,
+          1876,
+          636
+        ],
+        "neighbors": 22,
+        "label": 198,
+        "predicted_identity": "Scarlett Johansson",
+        "reference_index": 3109,
+        "lbph_distance": 60.067612994974766,
+        "decision_score": 61.01376774387966,
+        "winning_distances": [
+          60.067612994974766,
+          61.02752002191015,
+          61.94617021475406
+        ]
+      },
+      {
+        "detection_id": 33,
+        "bbox_xyxy": [
+          750,
+          657,
+          797,
+          704
+        ],
+        "neighbors": 13,
+        "label": 130,
+        "predicted_identity": "Lee Byung-hun",
+        "reference_index": 2080,
+        "lbph_distance": 64.71678714408964,
+        "decision_score": 65.8154159660309,
+        "winning_distances": [
+          64.71678714408964,
+          65.73586384811628,
+          66.99359690588676
+        ]
+      },
+      {
+        "detection_id": 34,
+        "bbox_xyxy": [
+          671,
+          588,
+          717,
+          634
+        ],
+        "neighbors": 30,
+        "label": 31,
+        "predicted_identity": "Chris Evans",
+        "reference_index": 544,
+        "lbph_distance": 56.83163287202332,
+        "decision_score": 57.76216097770197,
+        "winning_distances": [
+          56.83163287202332,
+          57.56525173343152,
+          58.88959832765104
+        ]
+      },
+      {
+        "detection_id": 35,
+        "bbox_xyxy": [
+          1246,
+          653,
+          1291,
+          698
+        ],
+        "neighbors": 38,
+        "label": 14,
+        "predicted_identity": "Anne Hathaway",
+        "reference_index": 279,
+        "lbph_distance": 56.53185882119782,
+        "decision_score": 58.38981261529938,
+        "winning_distances": [
+          56.53185882119782,
+          59.030574341874484,
+          59.60700468282582
+        ]
+      },
+      {
+        "detection_id": 36,
+        "bbox_xyxy": [
+          1085,
+          650,
+          1130,
+          695
+        ],
+        "neighbors": 27,
+        "label": 143,
+        "predicted_identity": "Liu Wen",
+        "reference_index": 2321,
+        "lbph_distance": 52.869301649212034,
+        "decision_score": 54.99654446238861,
+        "winning_distances": [
+          52.869301649212034,
+          55.13209364719007,
+          56.98823809076373
+        ]
+      },
+      {
+        "detection_id": 37,
+        "bbox_xyxy": [
+          921,
+          650,
+          966,
+          695
+        ],
+        "neighbors": 26,
+        "label": 73,
+        "predicted_identity": "Hugh Jackman",
+        "reference_index": 1200,
+        "lbph_distance": 54.93352396756856,
+        "decision_score": 56.10839237817399,
+        "winning_distances": [
+          54.93352396756856,
+          56.35696450441148,
+          57.03468866254192
+        ]
+      },
+      {
+        "detection_id": 38,
+        "bbox_xyxy": [
+          1563,
+          654,
+          1608,
+          699
+        ],
+        "neighbors": 17,
+        "label": 198,
+        "predicted_identity": "Scarlett Johansson",
+        "reference_index": 3109,
+        "lbph_distance": 64.25970455759183,
+        "decision_score": 65.39093357985261,
+        "winning_distances": [
+          64.25970455759183,
+          65.70625709659868,
+          66.20683908536733
+        ]
+      },
+      {
+        "detection_id": 39,
+        "bbox_xyxy": [
+          1400,
+          652,
+          1444,
+          696
+        ],
+        "neighbors": 33,
+        "label": 198,
+        "predicted_identity": "Scarlett Johansson",
+        "reference_index": 3081,
+        "lbph_distance": 51.4814032229349,
+        "decision_score": 52.55208691377195,
+        "winning_distances": [
+          51.4814032229349,
+          52.28472785899585,
+          53.890129659385096
+        ]
+      },
+      {
+        "detection_id": 40,
+        "bbox_xyxy": [
+          1905,
+          651,
+          1948,
+          694
+        ],
+        "neighbors": 35,
+        "label": 102,
+        "predicted_identity": "Jung Hae-in",
+        "reference_index": 1672,
+        "lbph_distance": 45.10051018051455,
+        "decision_score": 47.684456433325416,
+        "winning_distances": [
+          45.10051018051455,
+          47.266166028519635,
+          50.686693090942065
+        ]
+      },
+      {
+        "detection_id": 41,
+        "bbox_xyxy": [
+          1397,
+          593,
+          1439,
+          635
+        ],
+        "neighbors": 20,
+        "label": 176,
+        "predicted_identity": "Rachel McAdams",
+        "reference_index": 2836,
+        "lbph_distance": 61.67853424427442,
+        "decision_score": 63.45713153804717,
+        "winning_distances": [
+          61.67853424427442,
+          62.597258043196256,
+          66.09560232667084
+        ]
+      },
+      {
+        "detection_id": 42,
+        "bbox_xyxy": [
+          1733,
+          656,
+          1773,
+          696
+        ],
+        "neighbors": 21,
+        "label": 7,
+        "predicted_identity": "Amy Adams",
+        "reference_index": 120,
+        "lbph_distance": 56.403933392085264,
+        "decision_score": 56.62740880323458,
+        "winning_distances": [
+          56.403933392085264,
+          56.63563789352058,
+          56.8426551240979
+        ]
+      },
+      {
+        "detection_id": 43,
+        "bbox_xyxy": [
+          1684,
+          589,
+          1724,
+          629
+        ],
+        "neighbors": 8,
+        "label": 217,
+        "predicted_identity": "Taapsee Pannu",
+        "reference_index": 3330,
+        "lbph_distance": 58.08901142083579,
+        "decision_score": 58.53222676275959,
+        "winning_distances": [
+          58.08901142083579,
+          58.73716607738279,
+          58.770502790060206
+        ]
+      },
+      {
+        "detection_id": 44,
+        "bbox_xyxy": [
+          1990,
+          597,
+          2029,
+          636
+        ],
+        "neighbors": 30,
+        "label": 228,
+        "predicted_identity": "Vidya Balan",
+        "reference_index": 3435,
+        "lbph_distance": 50.68777956344323,
+        "decision_score": 52.256258300005015,
+        "winning_distances": [
+          50.68777956344323,
+          52.06004107626292,
+          54.02095426030888
+        ]
+      },
+      {
+        "detection_id": 45,
+        "bbox_xyxy": [
+          1537,
+          596,
+          1575,
+          634
+        ],
+        "neighbors": 26,
+        "label": 65,
+        "predicted_identity": "Halle Berry",
+        "reference_index": 1084,
+        "lbph_distance": 52.02642292238709,
+        "decision_score": 54.01349434670203,
+        "winning_distances": [
+          52.02642292238709,
+          54.84915529636112,
+          55.16490482135787
+        ]
+      },
+      {
+        "detection_id": 46,
+        "bbox_xyxy": [
+          824,
+          597,
+          860,
+          633
+        ],
+        "neighbors": 25,
+        "label": 100,
+        "predicted_identity": "Julia Roberts",
+        "reference_index": 1613,
+        "lbph_distance": 57.83588418207346,
+        "decision_score": 57.99568434825847,
+        "winning_distances": [
+          57.83588418207346,
+          57.9876227076451,
+          58.16354615505687
+        ]
+      },
+      {
+        "detection_id": 47,
+        "bbox_xyxy": [
+          1122,
+          598,
+          1157,
+          633
+        ],
+        "neighbors": 24,
+        "label": 143,
+        "predicted_identity": "Liu Wen",
+        "reference_index": 2321,
+        "lbph_distance": 46.26993554034838,
+        "decision_score": 47.833570935460976,
+        "winning_distances": [
+          46.26993554034838,
+          46.84918153972724,
+          50.38159572630731
+        ]
+      },
+      {
+        "detection_id": 48,
+        "bbox_xyxy": [
+          743,
+          545,
+          777,
+          579
+        ],
+        "neighbors": 10,
+        "label": 111,
+        "predicted_identity": "Kim Go-eun",
+        "reference_index": 1820,
+        "lbph_distance": 57.499636259871906,
+        "decision_score": 60.922638333394296,
+        "winning_distances": [
+          57.499636259871906,
+          62.60503500930358,
+          62.663243731007384
+        ]
+      },
+      {
+        "detection_id": 49,
+        "bbox_xyxy": [
+          1394,
+          547,
+          1427,
+          580
+        ],
+        "neighbors": 15,
+        "label": 89,
+        "predicted_identity": "Jensen Ackles",
+        "reference_index": 1475,
+        "lbph_distance": 62.51298732196127,
+        "decision_score": 63.047973798565856,
+        "winning_distances": [
+          62.51298732196127,
+          63.13839902828664,
+          63.49253504544964
+        ]
+      },
+      {
+        "detection_id": 50,
+        "bbox_xyxy": [
+          1141,
+          551,
+          1173,
+          583
+        ],
+        "neighbors": 30,
+        "label": 143,
+        "predicted_identity": "Liu Wen",
+        "reference_index": 2321,
+        "lbph_distance": 44.04330477373857,
+        "decision_score": 46.66168810845671,
+        "winning_distances": [
+          44.04330477373857,
+          46.72714448197353,
+          49.21461506965804
+        ]
+      },
+      {
+        "detection_id": 51,
+        "bbox_xyxy": [
+          1632,
+          554,
+          1664,
+          586
+        ],
+        "neighbors": 19,
+        "label": 12,
+        "predicted_identity": "Angelina Jolie",
+        "reference_index": 185,
+        "lbph_distance": 57.00055810463711,
+        "decision_score": 57.875817604417755,
+        "winning_distances": [
+          57.00055810463711,
+          57.3851046594024,
+          59.24179004921374
+        ]
+      },
+      {
+        "detection_id": 52,
+        "bbox_xyxy": [
+          1513,
+          556,
+          1544,
+          587
+        ],
+        "neighbors": 27,
+        "label": 46,
+        "predicted_identity": "Deepika Padukone",
+        "reference_index": 720,
+        "lbph_distance": 49.69085539994115,
+        "decision_score": 52.31906992644148,
+        "winning_distances": [
+          49.69085539994115,
+          53.07669976995183,
+          54.189654609431486
+        ]
+      },
+      {
+        "detection_id": 53,
+        "bbox_xyxy": [
+          1381,
+          511,
+          1412,
+          542
+        ],
+        "neighbors": 12,
+        "label": 20,
+        "predicted_identity": "Bae Suzy",
+        "reference_index": 364,
+        "lbph_distance": 59.900382301494,
+        "decision_score": 60.71580065629146,
+        "winning_distances": [
+          59.900382301494,
+          60.86073879702464,
+          61.38628087035572
+        ]
+      },
+      {
+        "detection_id": 54,
+        "bbox_xyxy": [
+          1270,
+          554,
+          1299,
+          583
+        ],
+        "neighbors": 18,
+        "label": 143,
+        "predicted_identity": "Liu Wen",
+        "reference_index": 2333,
+        "lbph_distance": 48.39499171665625,
+        "decision_score": 49.34748870055656,
+        "winning_distances": [
+          48.39499171665625,
+          48.64550886769422,
+          51.00196551731922
+        ]
+      },
+      {
+        "detection_id": 55,
+        "bbox_xyxy": [
+          1270,
+          509,
+          1299,
+          538
+        ],
+        "neighbors": 16,
+        "label": 107,
+        "predicted_identity": "Kareena Kapoor",
+        "reference_index": 1743,
+        "lbph_distance": 60.510281104551154,
+        "decision_score": 62.305608833817594,
+        "winning_distances": [
+          60.510281104551154,
+          62.13887656326796,
+          64.26766883363368
+        ]
+      }
+    ]
+  },
+  {
+    "image": "val_02_classroom_12.png",
+    "width": 2688,
+    "height": 1512,
+    "sha256": "fb88ca5525d68fede81b030df558379bf6f0b0c80a7b949e3d16dc996155f805",
+    "error": "",
+    "detections": [
+      {
+        "detection_id": 1,
+        "bbox_xyxy": [
+          1745,
+          944,
+          1831,
+          1030
+        ],
+        "neighbors": 104,
+        "label": 34,
+        "predicted_identity": "Chris Pratt",
+        "reference_index": 617,
+        "lbph_distance": 56.558220303901464,
+        "decision_score": 57.780392254986374,
+        "winning_distances": [
+          56.558220303901464,
+          56.95772288690455,
+          59.82523357415313
+        ]
+      },
+      {
+        "detection_id": 2,
+        "bbox_xyxy": [
+          567,
+          957,
+          653,
+          1043
+        ],
+        "neighbors": 37,
+        "label": 12,
+        "predicted_identity": "Angelina Jolie",
+        "reference_index": 227,
+        "lbph_distance": 62.38586778235039,
+        "decision_score": 63.809953674011844,
+        "winning_distances": [
+          62.38586778235039,
+          64.11050693044248,
+          64.93348630924265
+        ]
+      },
+      {
+        "detection_id": 3,
+        "bbox_xyxy": [
+          1160,
+          917,
+          1245,
+          1002
+        ],
+        "neighbors": 13,
+        "label": 22,
+        "predicted_identity": "Bhanurekha Ganesan",
+        "reference_index": 390,
+        "lbph_distance": 64.01576113836336,
+        "decision_score": 66.31152315782833,
+        "winning_distances": [
+          64.01576113836336,
+          67.0819160330323,
+          67.83689230208934
+        ]
+      },
+      {
+        "detection_id": 4,
+        "bbox_xyxy": [
+          684,
+          781,
+          767,
+          864
+        ],
+        "neighbors": 33,
+        "label": 76,
+        "predicted_identity": "Ian Somerhalder",
+        "reference_index": 1276,
+        "lbph_distance": 58.6700312795086,
+        "decision_score": 60.845764800245206,
+        "winning_distances": [
+          58.6700312795086,
+          61.27899889419673,
+          62.58826422703028
+        ]
+      },
+      {
+        "detection_id": 5,
+        "bbox_xyxy": [
+          280,
+          929,
+          362,
+          1011
+        ],
+        "neighbors": 55,
+        "label": 27,
+        "predicted_identity": "Charlize Theron",
+        "reference_index": 499,
+        "lbph_distance": 42.098924649715514,
+        "decision_score": 45.34189818344672,
+        "winning_distances": [
+          42.098924649715514,
+          45.68546797579834,
+          48.24130192482632
+        ]
+      },
+      {
+        "detection_id": 6,
+        "bbox_xyxy": [
+          2346,
+          965,
+          2427,
+          1046
+        ],
+        "neighbors": 49,
+        "label": 89,
+        "predicted_identity": "Jensen Ackles",
+        "reference_index": 1474,
+        "lbph_distance": 62.93322720391831,
+        "decision_score": 64.64268534691773,
+        "winning_distances": [
+          62.93322720391831,
+          64.27268685293575,
+          66.7221419838991
+        ]
+      },
+      {
+        "detection_id": 7,
+        "bbox_xyxy": [
+          1455,
+          951,
+          1536,
+          1032
+        ],
+        "neighbors": 43,
+        "label": 143,
+        "predicted_identity": "Liu Wen",
+        "reference_index": 2322,
+        "lbph_distance": 57.30073695654283,
+        "decision_score": 57.734794626220186,
+        "winning_distances": [
+          57.30073695654283,
+          57.642075294002794,
+          58.26157162811494
+        ]
+      },
+      {
+        "detection_id": 8,
+        "bbox_xyxy": [
+          882,
+          942,
+          962,
+          1022
+        ],
+        "neighbors": 44,
+        "label": 14,
+        "predicted_identity": "Anne Hathaway",
+        "reference_index": 273,
+        "lbph_distance": 49.66432408742012,
+        "decision_score": 50.596404601285855,
+        "winning_distances": [
+          49.66432408742012,
+          50.1204815342505,
+          52.00440818218695
+        ]
+      },
+      {
+        "detection_id": 9,
+        "bbox_xyxy": [
+          1931,
+          800,
+          2003,
+          872
+        ],
+        "neighbors": 18,
+        "label": 54,
+        "predicted_identity": "Emma Watson",
+        "reference_index": 905,
+        "lbph_distance": 62.32113995167337,
+        "decision_score": 63.01013067060753,
+        "winning_distances": [
+          62.32113995167337,
+          62.95140263720486,
+          63.75784942294436
+        ]
+      },
+      {
+        "detection_id": 10,
+        "bbox_xyxy": [
+          994,
+          681,
+          1065,
+          752
+        ],
+        "neighbors": 38,
+        "label": 130,
+        "predicted_identity": "Lee Byung-hun",
+        "reference_index": 2096,
+        "lbph_distance": 57.533714126498424,
+        "decision_score": 62.92941370140884,
+        "winning_distances": [
+          57.533714126498424,
+          63.934954500971834,
+          67.31957247675625
+        ]
+      },
+      {
+        "detection_id": 11,
+        "bbox_xyxy": [
+          949,
+          789,
+          1019,
+          859
+        ],
+        "neighbors": 98,
+        "label": 91,
+        "predicted_identity": "Jessica Chastain",
+        "reference_index": 1522,
+        "lbph_distance": 43.05550908029831,
+        "decision_score": 47.62362463633949,
+        "winning_distances": [
+          43.05550908029831,
+          48.94241501925462,
+          50.87294980946557
+        ]
+      },
+      {
+        "detection_id": 12,
+        "bbox_xyxy": [
+          435,
+          814,
+          504,
+          883
+        ],
+        "neighbors": 53,
+        "label": 198,
+        "predicted_identity": "Scarlett Johansson",
+        "reference_index": 3062,
+        "lbph_distance": 58.821045032035016,
+        "decision_score": 60.48976842752489,
+        "winning_distances": [
+          58.821045032035016,
+          61.25753770621857,
+          61.39072254432109
+        ]
+      },
+      {
+        "detection_id": 13,
+        "bbox_xyxy": [
+          1686,
+          791,
+          1755,
+          860
+        ],
+        "neighbors": 34,
+        "label": 23,
+        "predicted_identity": "Billy Dee Williams",
+        "reference_index": 398,
+        "lbph_distance": 56.19704255840629,
+        "decision_score": 59.29750134935417,
+        "winning_distances": [
+          56.19704255840629,
+          60.12575689426298,
+          61.56970459539323
+        ]
+      },
+      {
+        "detection_id": 14,
+        "bbox_xyxy": [
+          2056,
+          977,
+          2125,
+          1046
+        ],
+        "neighbors": 26,
+        "label": 152,
+        "predicted_identity": "Michael Fassbender",
+        "reference_index": 2414,
+        "lbph_distance": 59.74419957619198,
+        "decision_score": 63.39805558581344,
+        "winning_distances": [
+          59.74419957619198,
+          60.499328822048724,
+          69.95063835919963
+        ]
+      },
+      {
+        "detection_id": 15,
+        "bbox_xyxy": [
+          1630,
+          681,
+          1697,
+          748
+        ],
+        "neighbors": 81,
+        "label": 65,
+        "predicted_identity": "Halle Berry",
+        "reference_index": 1063,
+        "lbph_distance": 59.019360913554046,
+        "decision_score": 59.7819716597238,
+        "winning_distances": [
+          59.019360913554046,
+          59.23596003201509,
+          61.09059403360226
+        ]
+      },
+      {
+        "detection_id": 16,
+        "bbox_xyxy": [
+          2290,
+          683,
+          2356,
+          749
+        ],
+        "neighbors": 56,
+        "label": 65,
+        "predicted_identity": "Halle Berry",
+        "reference_index": 1086,
+        "lbph_distance": 63.02537126736994,
+        "decision_score": 63.56862743869649,
+        "winning_distances": [
+          63.02537126736994,
+          63.703316465673694,
+          63.9771945830458
+        ]
+      },
+      {
+        "detection_id": 17,
+        "bbox_xyxy": [
+          172,
+          793,
+          238,
+          859
+        ],
+        "neighbors": 26,
+        "label": 76,
+        "predicted_identity": "Ian Somerhalder",
+        "reference_index": 1272,
+        "lbph_distance": 66.16161206852922,
+        "decision_score": 68.18844112603887,
+        "winning_distances": [
+          66.16161206852922,
+          66.76313148356779,
+          71.64057982601958
+        ]
+      },
+      {
+        "detection_id": 18,
+        "bbox_xyxy": [
+          504,
+          1278,
+          570,
+          1344
+        ],
+        "neighbors": 11,
+        "label": 187,
+        "predicted_identity": "Robert Redford",
+        "reference_index": 2926,
+        "lbph_distance": 68.46103670950684,
+        "decision_score": 71.4924738398836,
+        "winning_distances": [
+          68.46103670950684,
+          71.33558870771006,
+          74.6807961024339
+        ]
+      },
+      {
+        "detection_id": 19,
+        "bbox_xyxy": [
+          569,
+          679,
+          634,
+          744
+        ],
+        "neighbors": 110,
+        "label": 7,
+        "predicted_identity": "Amy Adams",
+        "reference_index": 111,
+        "lbph_distance": 41.384274935592046,
+        "decision_score": 45.327717469409436,
+        "winning_distances": [
+          41.384274935592046,
+          44.3636320718893,
+          50.23524540074697
+        ]
+      },
+      {
+        "detection_id": 20,
+        "bbox_xyxy": [
+          2190,
+          799,
+          2255,
+          864
+        ],
+        "neighbors": 81,
+        "label": 9,
+        "predicted_identity": "Angela Bassett",
+        "reference_index": 150,
+        "lbph_distance": 46.381010858999105,
+        "decision_score": 47.535791790171004,
+        "winning_distances": [
+          46.381010858999105,
+          46.43328908450208,
+          49.79307542701184
+        ]
+      },
+      {
+        "detection_id": 21,
+        "bbox_xyxy": [
+          1189,
+          779,
+          1254,
+          844
+        ],
+        "neighbors": 42,
+        "label": 193,
+        "predicted_identity": "Samantha Ruth Prabhu",
+        "reference_index": 2991,
+        "lbph_distance": 59.0281478260759,
+        "decision_score": 60.99202621923717,
+        "winning_distances": [
+          59.0281478260759,
+          61.0620684928754,
+          62.885862338760205
+        ]
+      },
+      {
+        "detection_id": 22,
+        "bbox_xyxy": [
+          2461,
+          818,
+          2526,
+          883
+        ],
+        "neighbors": 17,
+        "label": 53,
+        "predicted_identity": "Emily Blunt",
+        "reference_index": 791,
+        "lbph_distance": 64.16408481384076,
+        "decision_score": 67.10259781213865,
+        "winning_distances": [
+          64.16408481384076,
+          68.1018922859457,
+          69.0418163366295
+        ]
+      },
+      {
+        "detection_id": 23,
+        "bbox_xyxy": [
+          1764,
+          599,
+          1829,
+          664
+        ],
+        "neighbors": 15,
+        "label": 176,
+        "predicted_identity": "Rachel McAdams",
+        "reference_index": 2836,
+        "lbph_distance": 68.51791943019309,
+        "decision_score": 69.6871349725869,
+        "winning_distances": [
+          68.51791943019309,
+          69.3646825753881,
+          71.17880291217952
+        ]
+      },
+      {
+        "detection_id": 24,
+        "bbox_xyxy": [
+          1430,
+          807,
+          1494,
+          871
+        ],
+        "neighbors": 24,
+        "label": 14,
+        "predicted_identity": "Anne Hathaway",
+        "reference_index": 299,
+        "lbph_distance": 61.25513558687594,
+        "decision_score": 63.91757642302712,
+        "winning_distances": [
+          61.25513558687594,
+          64.63988439755562,
+          65.8577092846498
+        ]
+      },
+      {
+        "detection_id": 25,
+        "bbox_xyxy": [
+          2065,
+          683,
+          2128,
+          746
+        ],
+        "neighbors": 85,
+        "label": 209,
+        "predicted_identity": "Song Joong Ki",
+        "reference_index": 3221,
+        "lbph_distance": 51.72269891188009,
+        "decision_score": 52.448101019845005,
+        "winning_distances": [
+          51.72269891188009,
+          52.23789269620217,
+          53.38371145145275
+        ]
+      },
+      {
+        "detection_id": 26,
+        "bbox_xyxy": [
+          778,
+          674,
+          841,
+          737
+        ],
+        "neighbors": 34,
+        "label": 14,
+        "predicted_identity": "Anne Hathaway",
+        "reference_index": 289,
+        "lbph_distance": 55.85750379287974,
+        "decision_score": 59.02872669926558,
+        "winning_distances": [
+          55.85750379287974,
+          60.50213123339307,
+          60.726545071523944
+        ]
+      },
+      {
+        "detection_id": 27,
+        "bbox_xyxy": [
+          1420,
+          678,
+          1482,
+          740
+        ],
+        "neighbors": 54,
+        "label": 77,
+        "predicted_identity": "Ice Cube",
+        "reference_index": 1296,
+        "lbph_distance": 52.47728431945974,
+        "decision_score": 54.54986179611088,
+        "winning_distances": [
+          52.47728431945974,
+          53.8360529401918,
+          57.33624812868108
+        ]
+      },
+      {
+        "detection_id": 28,
+        "bbox_xyxy": [
+          355,
+          688,
+          416,
+          749
+        ],
+        "neighbors": 61,
+        "label": 27,
+        "predicted_identity": "Charlize Theron",
+        "reference_index": 489,
+        "lbph_distance": 56.146256567883505,
+        "decision_score": 56.57064066044841,
+        "winning_distances": [
+          56.146256567883505,
+          56.70873540164049,
+          56.85693001182123
+        ]
+      },
+      {
+        "detection_id": 29,
+        "bbox_xyxy": [
+          1210,
+          685,
+          1271,
+          746
+        ],
+        "neighbors": 49,
+        "label": 73,
+        "predicted_identity": "Hugh Jackman",
+        "reference_index": 1214,
+        "lbph_distance": 56.70646936383426,
+        "decision_score": 58.91871483466761,
+        "winning_distances": [
+          56.70646936383426,
+          59.942553023856306,
+          60.10712211631227
+        ]
+      },
+      {
+        "detection_id": 30,
+        "bbox_xyxy": [
+          1596,
+          607,
+          1655,
+          666
+        ],
+        "neighbors": 71,
+        "label": 204,
+        "predicted_identity": "Shahid Kapoor",
+        "reference_index": 3169,
+        "lbph_distance": 53.760310923964425,
+        "decision_score": 54.74162133422146,
+        "winning_distances": [
+          53.760310923964425,
+          54.04211874284172,
+          56.42243433585823
+        ]
+      },
+      {
+        "detection_id": 31,
+        "bbox_xyxy": [
+          1844,
+          679,
+          1902,
+          737
+        ],
+        "neighbors": 10,
+        "label": 65,
+        "predicted_identity": "Halle Berry",
+        "reference_index": 1077,
+        "lbph_distance": 53.28757463613898,
+        "decision_score": 53.812875813525125,
+        "winning_distances": [
+          53.28757463613898,
+          53.46836510355826,
+          54.682687700878134
+        ]
+      },
+      {
+        "detection_id": 32,
+        "bbox_xyxy": [
+          665,
+          609,
+          721,
+          665
+        ],
+        "neighbors": 92,
+        "label": 17,
+        "predicted_identity": "Anushka Sharma",
+        "reference_index": 345,
+        "lbph_distance": 44.210704446100095,
+        "decision_score": 46.11475652089021,
+        "winning_distances": [
+          44.210704446100095,
+          46.52617898618881,
+          47.607386130381734
+        ]
+      },
+      {
+        "detection_id": 33,
+        "bbox_xyxy": [
+          856,
+          605,
+          911,
+          660
+        ],
+        "neighbors": 51,
+        "label": 14,
+        "predicted_identity": "Anne Hathaway",
+        "reference_index": 287,
+        "lbph_distance": 53.884770983638234,
+        "decision_score": 56.36480787270914,
+        "winning_distances": [
+          53.884770983638234,
+          57.41056477807025,
+          57.79908785641894
+        ]
+      },
+      {
+        "detection_id": 34,
+        "bbox_xyxy": [
+          1394,
+          537,
+          1449,
+          592
+        ],
+        "neighbors": 28,
+        "label": 14,
+        "predicted_identity": "Anne Hathaway",
+        "reference_index": 306,
+        "lbph_distance": 61.063043446567555,
+        "decision_score": 63.0189187766768,
+        "winning_distances": [
+          61.063043446567555,
+          63.96457150777704,
+          64.02914137568581
+        ]
+      },
+      {
+        "detection_id": 35,
+        "bbox_xyxy": [
+          2060,
+          545,
+          2112,
+          597
+        ],
+        "neighbors": 56,
+        "label": 204,
+        "predicted_identity": "Shahid Kapoor",
+        "reference_index": 3166,
+        "lbph_distance": 54.71982638120242,
+        "decision_score": 60.76337916831594,
+        "winning_distances": [
+          54.71982638120242,
+          58.825785796507894,
+          68.74452532723754
+        ]
+      },
+      {
+        "detection_id": 36,
+        "bbox_xyxy": [
+          2167,
+          611,
+          2219,
+          663
+        ],
+        "neighbors": 37,
+        "label": 9,
+        "predicted_identity": "Angela Bassett",
+        "reference_index": 149,
+        "lbph_distance": 49.25319320451824,
+        "decision_score": 54.08021975065196,
+        "winning_distances": [
+          49.25319320451824,
+          54.51597696463375,
+          58.47148908280391
+        ]
+      },
+      {
+        "detection_id": 37,
+        "bbox_xyxy": [
+          917,
+          541,
+          969,
+          593
+        ],
+        "neighbors": 36,
+        "label": 65,
+        "predicted_identity": "Halle Berry",
+        "reference_index": 1059,
+        "lbph_distance": 58.512242770643056,
+        "decision_score": 59.40421564660824,
+        "winning_distances": [
+          58.512242770643056,
+          59.64311080450629,
+          60.057293364675395
+        ]
+      },
+      {
+        "detection_id": 38,
+        "bbox_xyxy": [
+          1407,
+          606,
+          1459,
+          658
+        ],
+        "neighbors": 30,
+        "label": 218,
+        "predicted_identity": "Tamannaah Bhatia",
+        "reference_index": 3352,
+        "lbph_distance": 55.60065070597067,
+        "decision_score": 56.57037932192143,
+        "winning_distances": [
+          55.60065070597067,
+          56.135187230282156,
+          57.97530002951146
+        ]
+      },
+      {
+        "detection_id": 39,
+        "bbox_xyxy": [
+          1148,
+          789,
+          1200,
+          841
+        ],
+        "neighbors": 6,
+        "label": 69,
+        "predicted_identity": "Harrison Ford",
+        "reference_index": 1167,
+        "lbph_distance": 73.00818366628789,
+        "decision_score": 73.86322232487045,
+        "winning_distances": [
+          73.00818366628789,
+          73.83351511682643,
+          74.747968191497
+        ]
+      },
+      {
+        "detection_id": 40,
+        "bbox_xyxy": [
+          750,
+          549,
+          801,
+          600
+        ],
+        "neighbors": 24,
+        "label": 115,
+        "predicted_identity": "Kim Hyun-Joong",
+        "reference_index": 1890,
+        "lbph_distance": 55.23237428827931,
+        "decision_score": 58.34657656606299,
+        "winning_distances": [
+          55.23237428827931,
+          57.297715535341794,
+          62.509639874567895
+        ]
+      },
+      {
+        "detection_id": 41,
+        "bbox_xyxy": [
+          1046,
+          608,
+          1097,
+          659
+        ],
+        "neighbors": 11,
+        "label": 161,
+        "predicted_identity": "Octavia Spencer",
+        "reference_index": 2570,
+        "lbph_distance": 57.77546010091848,
+        "decision_score": 62.51960200939268,
+        "winning_distances": [
+          57.77546010091848,
+          64.17351579647988,
+          65.60983013077967
+        ]
+      },
+      {
+        "detection_id": 42,
+        "bbox_xyxy": [
+          1978,
+          620,
+          2028,
+          670
+        ],
+        "neighbors": 23,
+        "label": 111,
+        "predicted_identity": "Kim Go-eun",
+        "reference_index": 1821,
+        "lbph_distance": 53.362607642661885,
+        "decision_score": 55.204223518511064,
+        "winning_distances": [
+          53.362607642661885,
+          54.31890444392181,
+          57.9311584689495
+        ]
+      },
+      {
+        "detection_id": 43,
+        "bbox_xyxy": [
+          1723,
+          541,
+          1773,
+          591
+        ],
+        "neighbors": 11,
+        "label": 217,
+        "predicted_identity": "Taapsee Pannu",
+        "reference_index": 3330,
+        "lbph_distance": 54.709260336030994,
+        "decision_score": 56.86442981476114,
+        "winning_distances": [
+          54.709260336030994,
+          57.88086375810605,
+          58.00316535014636
+        ]
+      },
+      {
+        "detection_id": 44,
+        "bbox_xyxy": [
+          1247,
+          545,
+          1296,
+          594
+        ],
+        "neighbors": 46,
+        "label": 89,
+        "predicted_identity": "Jensen Ackles",
+        "reference_index": 1482,
+        "lbph_distance": 57.824302212322124,
+        "decision_score": 59.48362017264051,
+        "winning_distances": [
+          57.824302212322124,
+          60.24311684791166,
+          60.38344145768772
+        ]
+      },
+      {
+        "detection_id": 45,
+        "bbox_xyxy": [
+          582,
+          544,
+          630,
+          592
+        ],
+        "neighbors": 24,
+        "label": 9,
+        "predicted_identity": "Angela Bassett",
+        "reference_index": 150,
+        "lbph_distance": 48.75386331995753,
+        "decision_score": 51.04757934081507,
+        "winning_distances": [
+          48.75386331995753,
+          51.70410324770298,
+          52.68477145478468
+        ]
+      },
+      {
+        "detection_id": 46,
+        "bbox_xyxy": [
+          1084,
+          551,
+          1131,
+          598
+        ],
+        "neighbors": 58,
+        "label": 7,
+        "predicted_identity": "Amy Adams",
+        "reference_index": 111,
+        "lbph_distance": 50.00596185042251,
+        "decision_score": 51.87449274033609,
+        "winning_distances": [
+          50.00596185042251,
+          50.31603396708548,
+          55.30148240350029
+        ]
+      },
+      {
+        "detection_id": 47,
+        "bbox_xyxy": [
+          1898,
+          556,
+          1945,
+          603
+        ],
+        "neighbors": 17,
+        "label": 163,
+        "predicted_identity": "Park Bo-gum",
+        "reference_index": 2621,
+        "lbph_distance": 56.482077066881416,
+        "decision_score": 60.374789222806506,
+        "winning_distances": [
+          56.482077066881416,
+          61.33549494104598,
+          63.30679566049212
+        ]
+      },
+      {
+        "detection_id": 48,
+        "bbox_xyxy": [
+          1463,
+          627,
+          1490,
+          654
+        ],
+        "neighbors": 6,
+        "label": 73,
+        "predicted_identity": "Hugh Jackman",
+        "reference_index": 1218,
+        "lbph_distance": 74.86058186274201,
+        "decision_score": 75.93332047959397,
+        "winning_distances": [
+          74.86058186274201,
+          75.81317752498977,
+          77.12620205105017
+        ]
+      }
+    ]
+  },
+  {
+    "image": "val_03_classroom_08.png",
+    "width": 2688,
+    "height": 1512,
+    "sha256": "c6825c38a4ea9d410f5eb8d7b2e2d99c4a907ee3fbc6459c7842e4a535990e2b",
+    "error": "",
+    "detections": [
+      {
+        "detection_id": 1,
+        "bbox_xyxy": [
+          497,
+          976,
+          665,
+          1144
+        ],
+        "neighbors": 11,
+        "label": 139,
+        "predicted_identity": "Lee Seung-gi",
+        "reference_index": 2285,
+        "lbph_distance": 62.66648591360101,
+        "decision_score": 67.05376219490682,
+        "winning_distances": [
+          62.66648591360101,
+          68.74524343926402,
+          69.74955723185545
+        ]
+      },
+      {
+        "detection_id": 2,
+        "bbox_xyxy": [
+          1794,
+          893,
+          1926,
+          1025
+        ],
+        "neighbors": 72,
+        "label": 198,
+        "predicted_identity": "Scarlett Johansson",
+        "reference_index": 3097,
+        "lbph_distance": 57.872989619868505,
+        "decision_score": 58.58164682594019,
+        "winning_distances": [
+          57.872989619868505,
+          58.74825792585923,
+          59.12369293209284
+        ]
+      },
+      {
+        "detection_id": 3,
+        "bbox_xyxy": [
+          2184,
+          897,
+          2310,
+          1023
+        ],
+        "neighbors": 27,
+        "label": 22,
+        "predicted_identity": "Bhanurekha Ganesan",
+        "reference_index": 392,
+        "lbph_distance": 63.07263684300262,
+        "decision_score": 63.70792061792895,
+        "winning_distances": [
+          63.07263684300262,
+          63.9239416200039,
+          64.12718339078033
+        ]
+      },
+      {
+        "detection_id": 4,
+        "bbox_xyxy": [
+          682,
+          1227,
+          805,
+          1350
+        ],
+        "neighbors": 13,
+        "label": 75,
+        "predicted_identity": "Ian McKellen",
+        "reference_index": 1258,
+        "lbph_distance": 72.10610372430332,
+        "decision_score": 72.73770749006167,
+        "winning_distances": [
+          72.10610372430332,
+          72.70482467058585,
+          73.40219407529582
+        ]
+      },
+      {
+        "detection_id": 5,
+        "bbox_xyxy": [
+          1411,
+          907,
+          1531,
+          1027
+        ],
+        "neighbors": 102,
+        "label": 12,
+        "predicted_identity": "Angelina Jolie",
+        "reference_index": 194,
+        "lbph_distance": 46.50662344672435,
+        "decision_score": 47.610850099839105,
+        "winning_distances": [
+          46.50662344672435,
+          47.98403203151028,
+          48.34189482128268
+        ]
+      },
+      {
+        "detection_id": 6,
+        "bbox_xyxy": [
+          297,
+          749,
+          403,
+          855
+        ],
+        "neighbors": 37,
+        "label": 233,
+        "predicted_identity": "William Shatner",
+        "reference_index": 3502,
+        "lbph_distance": 60.513974169488776,
+        "decision_score": 61.10359839598258,
+        "winning_distances": [
+          60.513974169488776,
+          61.00436872824416,
+          61.7924522902148
+        ]
+      },
+      {
+        "detection_id": 7,
+        "bbox_xyxy": [
+          1990,
+          718,
+          2086,
+          814
+        ],
+        "neighbors": 58,
+        "label": 73,
+        "predicted_identity": "Hugh Jackman",
+        "reference_index": 1228,
+        "lbph_distance": 57.20199555782807,
+        "decision_score": 59.214257328615,
+        "winning_distances": [
+          57.20199555782807,
+          58.93575732441039,
+          61.50501910360653
+        ]
+      },
+      {
+        "detection_id": 8,
+        "bbox_xyxy": [
+          1259,
+          728,
+          1351,
+          820
+        ],
+        "neighbors": 74,
+        "label": 7,
+        "predicted_identity": "Amy Adams",
+        "reference_index": 111,
+        "lbph_distance": 53.06732904805063,
+        "decision_score": 55.5002181719679,
+        "winning_distances": [
+          53.06732904805063,
+          55.86932770721783,
+          57.56399776063523
+        ]
+      },
+      {
+        "detection_id": 9,
+        "bbox_xyxy": [
+          604,
+          604,
+          694,
+          694
+        ],
+        "neighbors": 31,
+        "label": 73,
+        "predicted_identity": "Hugh Jackman",
+        "reference_index": 1205,
+        "lbph_distance": 58.93733152786813,
+        "decision_score": 59.45370450353685,
+        "winning_distances": [
+          58.93733152786813,
+          59.57728655271,
+          59.84649543003243
+        ]
+      },
+      {
+        "detection_id": 10,
+        "bbox_xyxy": [
+          1592,
+          721,
+          1679,
+          808
+        ],
+        "neighbors": 79,
+        "label": 107,
+        "predicted_identity": "Kareena Kapoor",
+        "reference_index": 1741,
+        "lbph_distance": 43.66468982436777,
+        "decision_score": 46.16551892198887,
+        "winning_distances": [
+          43.66468982436777,
+          46.33184025217288,
+          48.50002668942594
+        ]
+      },
+      {
+        "detection_id": 11,
+        "bbox_xyxy": [
+          825,
+          777,
+          907,
+          859
+        ],
+        "neighbors": 72,
+        "label": 87,
+        "predicted_identity": "Jennifer Hudson",
+        "reference_index": 1409,
+        "lbph_distance": 51.86149656256649,
+        "decision_score": 54.53864526947405,
+        "winning_distances": [
+          51.86149656256649,
+          53.80534208702788,
+          57.9490971588278
+        ]
+      },
+      {
+        "detection_id": 12,
+        "bbox_xyxy": [
+          1602,
+          589,
+          1680,
+          667
+        ],
+        "neighbors": 76,
+        "label": 228,
+        "predicted_identity": "Vidya Balan",
+        "reference_index": 3430,
+        "lbph_distance": 57.18817219816846,
+        "decision_score": 57.445343379181175,
+        "winning_distances": [
+          57.18817219816846,
+          57.56568805436751,
+          57.58216988500756
+        ]
+      },
+      {
+        "detection_id": 13,
+        "bbox_xyxy": [
+          2089,
+          589,
+          2164,
+          664
+        ],
+        "neighbors": 134,
+        "label": 27,
+        "predicted_identity": "Charlize Theron",
+        "reference_index": 465,
+        "lbph_distance": 40.18422240547655,
+        "decision_score": 44.76031713075966,
+        "winning_distances": [
+          40.18422240547655,
+          45.65784059449086,
+          48.438888392311576
+        ]
+      },
+      {
+        "detection_id": 14,
+        "bbox_xyxy": [
+          1100,
+          598,
+          1175,
+          673
+        ],
+        "neighbors": 66,
+        "label": 217,
+        "predicted_identity": "Taapsee Pannu",
+        "reference_index": 3318,
+        "lbph_distance": 51.53813729584387,
+        "decision_score": 52.46682770459898,
+        "winning_distances": [
+          51.53813729584387,
+          52.600059282192085,
+          53.26228653576098
+        ]
+      },
+      {
+        "detection_id": 15,
+        "bbox_xyxy": [
+          1859,
+          492,
+          1930,
+          563
+        ],
+        "neighbors": 58,
+        "label": 184,
+        "predicted_identity": "Robert De Niro",
+        "reference_index": 2894,
+        "lbph_distance": 60.07766401245351,
+        "decision_score": 60.68884531665683,
+        "winning_distances": [
+          60.07766401245351,
+          60.79846446838655,
+          61.190407469130434
+        ]
+      },
+      {
+        "detection_id": 16,
+        "bbox_xyxy": [
+          978,
+          510,
+          1048,
+          580
+        ],
+        "neighbors": 73,
+        "label": 65,
+        "predicted_identity": "Halle Berry",
+        "reference_index": 1063,
+        "lbph_distance": 59.42807321906487,
+        "decision_score": 60.42877848270542,
+        "winning_distances": [
+          59.42807321906487,
+          60.51104400725268,
+          61.34721822179871
+        ]
+      },
+      {
+        "detection_id": 17,
+        "bbox_xyxy": [
+          876,
+          609,
+          946,
+          679
+        ],
+        "neighbors": 16,
+        "label": 209,
+        "predicted_identity": "Song Joong Ki",
+        "reference_index": 3224,
+        "lbph_distance": 61.317812631109504,
+        "decision_score": 63.86004636914558,
+        "winning_distances": [
+          61.317812631109504,
+          64.53204395401552,
+          65.73028252231171
+        ]
+      },
+      {
+        "detection_id": 18,
+        "bbox_xyxy": [
+          419,
+          510,
+          488,
+          579
+        ],
+        "neighbors": 148,
+        "label": 192,
+        "predicted_identity": "Salman Khan",
+        "reference_index": 2976,
+        "lbph_distance": 49.36374293879064,
+        "decision_score": 49.66830486395448,
+        "winning_distances": [
+          49.36374293879064,
+          49.39376526286955,
+          50.24740639020325
+        ]
+      },
+      {
+        "detection_id": 19,
+        "bbox_xyxy": [
+          205,
+          437,
+          274,
+          506
+        ],
+        "neighbors": 99,
+        "label": 107,
+        "predicted_identity": "Kareena Kapoor",
+        "reference_index": 1745,
+        "lbph_distance": 51.755918080947154,
+        "decision_score": 54.086397833058705,
+        "winning_distances": [
+          51.755918080947154,
+          53.82667766276571,
+          56.676597755463256
+        ]
+      },
+      {
+        "detection_id": 20,
+        "bbox_xyxy": [
+          759,
+          508,
+          828,
+          577
+        ],
+        "neighbors": 96,
+        "label": 218,
+        "predicted_identity": "Tamannaah Bhatia",
+        "reference_index": 3342,
+        "lbph_distance": 52.65848412221716,
+        "decision_score": 53.129257404455444,
+        "winning_distances": [
+          52.65848412221716,
+          53.305704526568164,
+          53.42358356458101
+        ]
+      },
+      {
+        "detection_id": 21,
+        "bbox_xyxy": [
+          1206,
+          519,
+          1271,
+          584
+        ],
+        "neighbors": 68,
+        "label": 65,
+        "predicted_identity": "Halle Berry",
+        "reference_index": 1059,
+        "lbph_distance": 53.674740249981014,
+        "decision_score": 55.2583000746728,
+        "winning_distances": [
+          53.674740249981014,
+          55.458793014364225,
+          56.64136695967317
+        ]
+      },
+      {
+        "detection_id": 22,
+        "bbox_xyxy": [
+          2290,
+          520,
+          2354,
+          584
+        ],
+        "neighbors": 135,
+        "label": 217,
+        "predicted_identity": "Taapsee Pannu",
+        "reference_index": 3339,
+        "lbph_distance": 54.263626060533376,
+        "decision_score": 57.93390735954957,
+        "winning_distances": [
+          54.263626060533376,
+          59.68595061050615,
+          59.85214540760919
+        ]
+      },
+      {
+        "detection_id": 23,
+        "bbox_xyxy": [
+          1398,
+          510,
+          1460,
+          572
+        ],
+        "neighbors": 25,
+        "label": 198,
+        "predicted_identity": "Scarlett Johansson",
+        "reference_index": 3074,
+        "lbph_distance": 55.9599755400768,
+        "decision_score": 58.78502333025141,
+        "winning_distances": [
+          55.9599755400768,
+          60.18639556572999,
+          60.20869888494744
+        ]
+      },
+      {
+        "detection_id": 24,
+        "bbox_xyxy": [
+          2030,
+          448,
+          2090,
+          508
+        ],
+        "neighbors": 99,
+        "label": 14,
+        "predicted_identity": "Anne Hathaway",
+        "reference_index": 279,
+        "lbph_distance": 54.44260723320061,
+        "decision_score": 56.72556326244381,
+        "winning_distances": [
+          54.44260723320061,
+          57.49216968415206,
+          58.24191286997875
+        ]
+      },
+      {
+        "detection_id": 25,
+        "bbox_xyxy": [
+          860,
+          592,
+          920,
+          652
+        ],
+        "neighbors": 6,
+        "label": 76,
+        "predicted_identity": "Ian Somerhalder",
+        "reference_index": 1267,
+        "lbph_distance": 75.10735076845359,
+        "decision_score": 75.64542589557283,
+        "winning_distances": [
+          75.10735076845359,
+          75.3405519622122,
+          76.4883749560527
+        ]
+      },
+      {
+        "detection_id": 26,
+        "bbox_xyxy": [
+          600,
+          445,
+          659,
+          504
+        ],
+        "neighbors": 68,
+        "label": 111,
+        "predicted_identity": "Kim Go-eun",
+        "reference_index": 1818,
+        "lbph_distance": 48.45071222717499,
+        "decision_score": 51.574311942525334,
+        "winning_distances": [
+          48.45071222717499,
+          52.9209247971115,
+          53.35129880328954
+        ]
+      },
+      {
+        "detection_id": 27,
+        "bbox_xyxy": [
+          1525,
+          453,
+          1583,
+          511
+        ],
+        "neighbors": 62,
+        "label": 166,
+        "predicted_identity": "Park Min-young",
+        "reference_index": 2664,
+        "lbph_distance": 46.469200299594775,
+        "decision_score": 52.60247754796183,
+        "winning_distances": [
+          46.469200299594775,
+          54.272905856457896,
+          57.06532648783283
+        ]
+      },
+      {
+        "detection_id": 28,
+        "bbox_xyxy": [
+          1715,
+          458,
+          1772,
+          515
+        ],
+        "neighbors": 100,
+        "label": 69,
+        "predicted_identity": "Harrison Ford",
+        "reference_index": 1166,
+        "lbph_distance": 45.52691156064714,
+        "decision_score": 52.107073810231604,
+        "winning_distances": [
+          45.52691156064714,
+          52.34247884590108,
+          58.451831024146585
+        ]
+      },
+      {
+        "detection_id": 29,
+        "bbox_xyxy": [
+          1072,
+          452,
+          1129,
+          509
+        ],
+        "neighbors": 41,
+        "label": 209,
+        "predicted_identity": "Song Joong Ki",
+        "reference_index": 3229,
+        "lbph_distance": 54.443466220410514,
+        "decision_score": 56.514435128693265,
+        "winning_distances": [
+          54.443466220410514,
+          57.49029711411394,
+          57.60954205155535
+        ]
+      },
+      {
+        "detection_id": 30,
+        "bbox_xyxy": [
+          984,
+          616,
+          1036,
+          668
+        ],
+        "neighbors": 8,
+        "label": 189,
+        "predicted_identity": "Ruby Dee",
+        "reference_index": 2947,
+        "lbph_distance": 70.51001778745828,
+        "decision_score": 72.03575916219235,
+        "winning_distances": [
+          70.51001778745828,
+          73.56150053692642
+        ]
+      }
+    ]
+  },
+  {
+    "image": "val_04_classroom_05.png",
+    "width": 2688,
+    "height": 1512,
+    "sha256": "cf15203a5ce61d6c8e9dbc23f5f948c2c02c4000f29c0ea5b465115a67acfcda",
+    "error": "",
+    "detections": [
+      {
+        "detection_id": 1,
+        "bbox_xyxy": [
+          367,
+          764,
+          571,
+          968
+        ],
+        "neighbors": 68,
+        "label": 168,
+        "predicted_identity": "Park Shin Yang",
+        "reference_index": 2695,
+        "lbph_distance": 59.187337802538835,
+        "decision_score": 61.23347717879392,
+        "winning_distances": [
+          59.187337802538835,
+          61.80664293457893,
+          62.706450799263976
+        ]
+      },
+      {
+        "detection_id": 2,
+        "bbox_xyxy": [
+          1923,
+          745,
+          2104,
+          926
+        ],
+        "neighbors": 70,
+        "label": 73,
+        "predicted_identity": "Hugh Jackman",
+        "reference_index": 1195,
+        "lbph_distance": 39.61195337462354,
+        "decision_score": 44.790804121334624,
+        "winning_distances": [
+          39.61195337462354,
+          46.74323516189392,
+          48.017223827486404
+        ]
+      },
+      {
+        "detection_id": 3,
+        "bbox_xyxy": [
+          1152,
+          781,
+          1331,
+          960
+        ],
+        "neighbors": 111,
+        "label": 228,
+        "predicted_identity": "Vidya Balan",
+        "reference_index": 3435,
+        "lbph_distance": 56.09047845761056,
+        "decision_score": 59.077233000375394,
+        "winning_distances": [
+          56.09047845761056,
+          59.704372577308234,
+          61.43684796620738
+        ]
+      },
+      {
+        "detection_id": 4,
+        "bbox_xyxy": [
+          1693,
+          1112,
+          1846,
+          1265
+        ],
+        "neighbors": 9,
+        "label": 233,
+        "predicted_identity": "William Shatner",
+        "reference_index": 3502,
+        "lbph_distance": 70.93231204803465,
+        "decision_score": 72.39701212057118,
+        "winning_distances": [
+          70.93231204803465,
+          72.40573448107978,
+          73.85298983259912
+        ]
+      },
+      {
+        "detection_id": 5,
+        "bbox_xyxy": [
+          2281,
+          575,
+          2417,
+          711
+        ],
+        "neighbors": 59,
+        "label": 62,
+        "predicted_identity": "Gong Yoo",
+        "reference_index": 1016,
+        "lbph_distance": 51.92580184506485,
+        "decision_score": 52.985143731885444,
+        "winning_distances": [
+          51.92580184506485,
+          52.34790854602189,
+          54.681720804569565
+        ]
+      },
+      {
+        "detection_id": 6,
+        "bbox_xyxy": [
+          785,
+          589,
+          910,
+          714
+        ],
+        "neighbors": 27,
+        "label": 53,
+        "predicted_identity": "Emily Blunt",
+        "reference_index": 812,
+        "lbph_distance": 61.15687451650712,
+        "decision_score": 66.53821589146973,
+        "winning_distances": [
+          61.15687451650712,
+          68.58992369990084,
+          69.8678494580012
+        ]
+      },
+      {
+        "detection_id": 7,
+        "bbox_xyxy": [
+          1522,
+          591,
+          1640,
+          709
+        ],
+        "neighbors": 64,
+        "label": 53,
+        "predicted_identity": "Emily Blunt",
+        "reference_index": 790,
+        "lbph_distance": 54.507231955557884,
+        "decision_score": 56.98717625369505,
+        "winning_distances": [
+          54.507231955557884,
+          57.91874442244097,
+          58.53555238308627
+        ]
+      },
+      {
+        "detection_id": 8,
+        "bbox_xyxy": [
+          254,
+          494,
+          363,
+          603
+        ],
+        "neighbors": 85,
+        "label": 7,
+        "predicted_identity": "Amy Adams",
+        "reference_index": 111,
+        "lbph_distance": 49.1272709129299,
+        "decision_score": 49.573738342852444,
+        "winning_distances": [
+          49.1272709129299,
+          49.725171660761646,
+          49.86877245486579
+        ]
+      },
+      {
+        "detection_id": 9,
+        "bbox_xyxy": [
+          1094,
+          477,
+          1201,
+          584
+        ],
+        "neighbors": 76,
+        "label": 64,
+        "predicted_identity": "Gwyneth Paltrow",
+        "reference_index": 1029,
+        "lbph_distance": 52.00926668732902,
+        "decision_score": 52.24041574904021,
+        "winning_distances": [
+          52.00926668732902,
+          52.20386196014644,
+          52.50811859964517
+        ]
+      },
+      {
+        "detection_id": 10,
+        "bbox_xyxy": [
+          1812,
+          470,
+          1916,
+          574
+        ],
+        "neighbors": 99,
+        "label": 198,
+        "predicted_identity": "Scarlett Johansson",
+        "reference_index": 3058,
+        "lbph_distance": 58.45182941728204,
+        "decision_score": 61.32913148165935,
+        "winning_distances": [
+          58.45182941728204,
+          62.52236197014176,
+          63.01320305755425
+        ]
+      },
+      {
+        "detection_id": 11,
+        "bbox_xyxy": [
+          1394,
+          517,
+          1494,
+          617
+        ],
+        "neighbors": 83,
+        "label": 89,
+        "predicted_identity": "Jensen Ackles",
+        "reference_index": 1486,
+        "lbph_distance": 52.854720232537154,
+        "decision_score": 54.18619368364508,
+        "winning_distances": [
+          52.854720232537154,
+          54.58715169082967,
+          55.11670912756843
+        ]
+      },
+      {
+        "detection_id": 12,
+        "bbox_xyxy": [
+          2071,
+          442,
+          2154,
+          525
+        ],
+        "neighbors": 45,
+        "label": 217,
+        "predicted_identity": "Taapsee Pannu",
+        "reference_index": 3319,
+        "lbph_distance": 57.02148270570504,
+        "decision_score": 58.3378957617439,
+        "winning_distances": [
+          57.02148270570504,
+          58.82605931011016,
+          59.166145269416496
+        ]
+      },
+      {
+        "detection_id": 13,
+        "bbox_xyxy": [
+          950,
+          440,
+          1029,
+          519
+        ],
+        "neighbors": 88,
+        "label": 12,
+        "predicted_identity": "Angelina Jolie",
+        "reference_index": 240,
+        "lbph_distance": 51.43795232983776,
+        "decision_score": 53.36097757263891,
+        "winning_distances": [
+          51.43795232983776,
+          53.78939626483939,
+          54.85558412323957
+        ]
+      },
+      {
+        "detection_id": 14,
+        "bbox_xyxy": [
+          1642,
+          440,
+          1721,
+          519
+        ],
+        "neighbors": 25,
+        "label": 60,
+        "predicted_identity": "Gong Hyo-jin",
+        "reference_index": 977,
+        "lbph_distance": 61.21309438241056,
+        "decision_score": 61.85715889909232,
+        "winning_distances": [
+          61.21309438241056,
+          61.307968648431256,
+          63.05041366643513
+        ]
+      },
+      {
+        "detection_id": 15,
+        "bbox_xyxy": [
+          1337,
+          453,
+          1409,
+          525
+        ],
+        "neighbors": 57,
+        "label": 28,
+        "predicted_identity": "Choi Ji-woo",
+        "reference_index": 516,
+        "lbph_distance": 54.098283093044685,
+        "decision_score": 60.34611896661286,
+        "winning_distances": [
+          54.098283093044685,
+          56.862108147588145,
+          70.07796565920576
+        ]
+      },
+      {
+        "detection_id": 16,
+        "bbox_xyxy": [
+          607,
+          461,
+          677,
+          531
+        ],
+        "neighbors": 46,
+        "label": 232,
+        "predicted_identity": "Will Smith",
+        "reference_index": 3472,
+        "lbph_distance": 53.05822959893435,
+        "decision_score": 57.51902119860779,
+        "winning_distances": [
+          53.05822959893435,
+          57.48387463528022,
+          62.01495936160879
+        ]
+      },
+      {
+        "detection_id": 17,
+        "bbox_xyxy": [
+          1302,
+          705,
+          1370,
+          773
+        ],
+        "neighbors": 8,
+        "label": 75,
+        "predicted_identity": "Ian McKellen",
+        "reference_index": 1253,
+        "lbph_distance": 70.29751883360777,
+        "decision_score": 71.610548829794,
+        "winning_distances": [
+          70.29751883360777,
+          72.14934700060982,
+          72.3847806551644
+        ]
+      },
+      {
+        "detection_id": 18,
+        "bbox_xyxy": [
+          2147,
+          1442,
+          2203,
+          1498
+        ],
+        "neighbors": 6,
+        "label": 69,
+        "predicted_identity": "Harrison Ford",
+        "reference_index": 1156,
+        "lbph_distance": 68.82158093430533,
+        "decision_score": 70.69628587711662,
+        "winning_distances": [
+          68.82158093430533,
+          71.39641816257222,
+          71.87085853447233
+        ]
+      }
+    ]
+  },
+  {
+    "image": "val_05_classroom_06.png",
+    "width": 2688,
+    "height": 1512,
+    "sha256": "beb14b00115fd1a90161d9ac1a971a536ca142df2e52fcd22dca7d8df547ce62",
+    "error": "",
+    "detections": [
+      {
+        "detection_id": 1,
+        "bbox_xyxy": [
+          1243,
+          871,
+          1438,
+          1066
+        ],
+        "neighbors": 16,
+        "label": 184,
+        "predicted_identity": "Robert De Niro",
+        "reference_index": 2895,
+        "lbph_distance": 58.24212218917188,
+        "decision_score": 64.04536049641466,
+        "winning_distances": [
+          58.24212218917188,
+          66.75955759548361,
+          67.1344017045885
+        ]
+      },
+      {
+        "detection_id": 2,
+        "bbox_xyxy": [
+          591,
+          904,
+          741,
+          1054
+        ],
+        "neighbors": 48,
+        "label": 24,
+        "predicted_identity": "Cameron Diaz",
+        "reference_index": 417,
+        "lbph_distance": 62.4279363367494,
+        "decision_score": 64.58532559537214,
+        "winning_distances": [
+          62.4279363367494,
+          64.80220113397739,
+          66.52583931538965
+        ]
+      },
+      {
+        "detection_id": 3,
+        "bbox_xyxy": [
+          1936,
+          946,
+          2073,
+          1083
+        ],
+        "neighbors": 74,
+        "label": 62,
+        "predicted_identity": "Gong Yoo",
+        "reference_index": 1016,
+        "lbph_distance": 61.15441709969776,
+        "decision_score": 61.335880663854425,
+        "winning_distances": [
+          61.15441709969776,
+          61.302832422250404,
+          61.5503924696151
+        ]
+      },
+      {
+        "detection_id": 4,
+        "bbox_xyxy": [
+          2228,
+          660,
+          2364,
+          796
+        ],
+        "neighbors": 112,
+        "label": 22,
+        "predicted_identity": "Bhanurekha Ganesan",
+        "reference_index": 394,
+        "lbph_distance": 53.679729683137005,
+        "decision_score": 56.106853857851696,
+        "winning_distances": [
+          53.679729683137005,
+          55.91736940330898,
+          58.7234624871091
+        ]
+      },
+      {
+        "detection_id": 5,
+        "bbox_xyxy": [
+          344,
+          681,
+          478,
+          815
+        ],
+        "neighbors": 36,
+        "label": 65,
+        "predicted_identity": "Halle Berry",
+        "reference_index": 1059,
+        "lbph_distance": 56.03967942729799,
+        "decision_score": 57.46489421359655,
+        "winning_distances": [
+          56.03967942729799,
+          57.24839141452246,
+          59.10661179896918
+        ]
+      },
+      {
+        "detection_id": 6,
+        "bbox_xyxy": [
+          891,
+          660,
+          1022,
+          791
+        ],
+        "neighbors": 94,
+        "label": 54,
+        "predicted_identity": "Emma Watson",
+        "reference_index": 825,
+        "lbph_distance": 51.32787936113779,
+        "decision_score": 53.35011122403474,
+        "winning_distances": [
+          51.32787936113779,
+          52.979150121931276,
+          55.74330418903513
+        ]
+      },
+      {
+        "detection_id": 7,
+        "bbox_xyxy": [
+          1658,
+          665,
+          1783,
+          790
+        ],
+        "neighbors": 80,
+        "label": 14,
+        "predicted_identity": "Anne Hathaway",
+        "reference_index": 279,
+        "lbph_distance": 59.33314309341321,
+        "decision_score": 62.08893180201264,
+        "winning_distances": [
+          59.33314309341321,
+          62.96980170952503,
+          63.96385060309967
+        ]
+      },
+      {
+        "detection_id": 8,
+        "bbox_xyxy": [
+          654,
+          543,
+          755,
+          644
+        ],
+        "neighbors": 63,
+        "label": 12,
+        "predicted_identity": "Angelina Jolie",
+        "reference_index": 244,
+        "lbph_distance": 54.02529696173341,
+        "decision_score": 54.73883556927897,
+        "winning_distances": [
+          54.02529696173341,
+          54.37900596764908,
+          55.81220377845443
+        ]
+      },
+      {
+        "detection_id": 9,
+        "bbox_xyxy": [
+          1496,
+          524,
+          1597,
+          625
+        ],
+        "neighbors": 30,
+        "label": 192,
+        "predicted_identity": "Salman Khan",
+        "reference_index": 2986,
+        "lbph_distance": 61.68641940405195,
+        "decision_score": 63.47531359972188,
+        "winning_distances": [
+          61.68641940405195,
+          63.35607828541231,
+          65.38344310970137
+        ]
+      },
+      {
+        "detection_id": 10,
+        "bbox_xyxy": [
+          1935,
+          543,
+          2033,
+          641
+        ],
+        "neighbors": 118,
+        "label": 198,
+        "predicted_identity": "Scarlett Johansson",
+        "reference_index": 3097,
+        "lbph_distance": 55.6229717212837,
+        "decision_score": 57.563163153370624,
+        "winning_distances": [
+          55.6229717212837,
+          56.328301235289786,
+          60.73821650353837
+        ]
+      },
+      {
+        "detection_id": 11,
+        "bbox_xyxy": [
+          1128,
+          534,
+          1226,
+          632
+        ],
+        "neighbors": 50,
+        "label": 87,
+        "predicted_identity": "Jennifer Hudson",
+        "reference_index": 1417,
+        "lbph_distance": 46.12265201058271,
+        "decision_score": 48.99551736336647,
+        "winning_distances": [
+          46.12265201058271,
+          48.769549205827936,
+          52.094350873688725
+        ]
+      },
+      {
+        "detection_id": 12,
+        "bbox_xyxy": [
+          1721,
+          444,
+          1814,
+          537
+        ],
+        "neighbors": 32,
+        "label": 65,
+        "predicted_identity": "Halle Berry",
+        "reference_index": 1064,
+        "lbph_distance": 62.92885428080403,
+        "decision_score": 64.98695280746502,
+        "winning_distances": [
+          62.92885428080403,
+          65.82047084778127,
+          66.21153329380977
+        ]
+      },
+      {
+        "detection_id": 13,
+        "bbox_xyxy": [
+          926,
+          448,
+          1015,
+          537
+        ],
+        "neighbors": 45,
+        "label": 14,
+        "predicted_identity": "Anne Hathaway",
+        "reference_index": 306,
+        "lbph_distance": 52.01350278559204,
+        "decision_score": 53.23975407919213,
+        "winning_distances": [
+          52.01350278559204,
+          52.075557514159335,
+          55.63020193782502
+        ]
+      },
+      {
+        "detection_id": 14,
+        "bbox_xyxy": [
+          2133,
+          452,
+          2214,
+          533
+        ],
+        "neighbors": 19,
+        "label": 132,
+        "predicted_identity": "Lee Dong Wook",
+        "reference_index": 2120,
+        "lbph_distance": 53.319191235457964,
+        "decision_score": 56.89781021020388,
+        "winning_distances": [
+          53.319191235457964,
+          57.34889783532911,
+          60.025341559824554
+        ]
+      },
+      {
+        "detection_id": 15,
+        "bbox_xyxy": [
+          1325,
+          446,
+          1405,
+          526
+        ],
+        "neighbors": 17,
+        "label": 197,
+        "predicted_identity": "Sandra Bullock",
+        "reference_index": 3047,
+        "lbph_distance": 53.015912491505475,
+        "decision_score": 56.96266490928832,
+        "winning_distances": [
+          53.015912491505475,
+          58.80400794208692,
+          59.06807429427259
+        ]
+      },
+      {
+        "detection_id": 16,
+        "bbox_xyxy": [
+          1424,
+          1182,
+          1485,
+          1243
+        ],
+        "neighbors": 10,
+        "label": 184,
+        "predicted_identity": "Robert De Niro",
+        "reference_index": 2904,
+        "lbph_distance": 66.32892150215508,
+        "decision_score": 68.20296912149739,
+        "winning_distances": [
+          66.32892150215508,
+          68.35906152179857,
+          69.9209243405385
+        ]
+      },
+      {
+        "detection_id": 17,
+        "bbox_xyxy": [
+          1262,
+          1151,
+          1315,
+          1204
+        ],
+        "neighbors": 8,
+        "label": 73,
+        "predicted_identity": "Hugh Jackman",
+        "reference_index": 1216,
+        "lbph_distance": 74.1745642133196,
+        "decision_score": 74.3346420177587,
+        "winning_distances": [
+          74.1745642133196,
+          74.28590498888043,
+          74.54345685107606
+        ]
+      }
+    ]
+  },
+  {
+    "image": "val_06_classroom_02.png",
+    "width": 1344,
+    "height": 756,
+    "sha256": "4d5414cda5a0fce2e14060ae583be5f6057fb409faf6c76553e7810f104affa0",
+    "error": "",
+    "detections": [
+      {
+        "detection_id": 1,
+        "bbox_xyxy": [
+          186,
+          384,
+          282,
+          480
+        ],
+        "neighbors": 75,
+        "label": 26,
+        "predicted_identity": "Cha In Pyo",
+        "reference_index": 451,
+        "lbph_distance": 55.87252667413527,
+        "decision_score": 60.17452488825998,
+        "winning_distances": [
+          55.87252667413527,
+          61.81073621846116,
+          62.84031177218352
+        ]
+      },
+      {
+        "detection_id": 2,
+        "bbox_xyxy": [
+          956,
+          371,
+          1052,
+          467
+        ],
+        "neighbors": 11,
+        "label": 14,
+        "predicted_identity": "Anne Hathaway",
+        "reference_index": 277,
+        "lbph_distance": 59.476564239385226,
+        "decision_score": 63.513937455155805,
+        "winning_distances": [
+          59.476564239385226,
+          65.31866625782826,
+          65.74658186825394
+        ]
+      },
+      {
+        "detection_id": 3,
+        "bbox_xyxy": [
+          580,
+          391,
+          664,
+          475
+        ],
+        "neighbors": 64,
+        "label": 218,
+        "predicted_identity": "Tamannaah Bhatia",
+        "reference_index": 3342,
+        "lbph_distance": 55.20743809122939,
+        "decision_score": 56.00849884453081,
+        "winning_distances": [
+          55.20743809122939,
+          55.29998379916974,
+          57.5180746431933
+        ]
+      },
+      {
+        "detection_id": 4,
+        "bbox_xyxy": [
+          846,
+          560,
+          918,
+          632
+        ],
+        "neighbors": 9,
+        "label": 75,
+        "predicted_identity": "Ian McKellen",
+        "reference_index": 1246,
+        "lbph_distance": 72.12334015927001,
+        "decision_score": 74.33101160879387,
+        "winning_distances": [
+          72.12334015927001,
+          75.10843843916368,
+          75.76125622794791
+        ]
+      },
+      {
+        "detection_id": 5,
+        "bbox_xyxy": [
+          1140,
+          287,
+          1208,
+          355
+        ],
+        "neighbors": 24,
+        "label": 119,
+        "predicted_identity": "Kim Soo Hyun",
+        "reference_index": 1950,
+        "lbph_distance": 62.88640460943468,
+        "decision_score": 64.96443591537773,
+        "winning_distances": [
+          62.88640460943468,
+          65.98129505721262,
+          66.02560807948592
+        ]
+      },
+      {
+        "detection_id": 6,
+        "bbox_xyxy": [
+          392,
+          292,
+          458,
+          358
+        ],
+        "neighbors": 13,
+        "label": 119,
+        "predicted_identity": "Kim Soo Hyun",
+        "reference_index": 1939,
+        "lbph_distance": 61.2557118730315,
+        "decision_score": 61.87619831081421,
+        "winning_distances": [
+          61.2557118730315,
+          61.950204682319466,
+          62.42267837709167
+        ]
+      },
+      {
+        "detection_id": 7,
+        "bbox_xyxy": [
+          760,
+          293,
+          823,
+          356
+        ],
+        "neighbors": 97,
+        "label": 12,
+        "predicted_identity": "Angelina Jolie",
+        "reference_index": 206,
+        "lbph_distance": 52.82614449993228,
+        "decision_score": 54.19225390084978,
+        "winning_distances": [
+          52.82614449993228,
+          53.90559482004025,
+          55.845022382576786
+        ]
+      },
+      {
+        "detection_id": 8,
+        "bbox_xyxy": [
+          589,
+          482,
+          647,
+          540
+        ],
+        "neighbors": 6,
+        "label": 168,
+        "predicted_identity": "Park Shin Yang",
+        "reference_index": 2692,
+        "lbph_distance": 72.8877082897551,
+        "decision_score": 76.73959325876864,
+        "winning_distances": [
+          72.8877082897551,
+          78.38730349838018,
+          78.94376798817066
+        ]
+      },
+      {
+        "detection_id": 9,
+        "bbox_xyxy": [
+          904,
+          232,
+          961,
+          289
+        ],
+        "neighbors": 57,
+        "label": 12,
+        "predicted_identity": "Angelina Jolie",
+        "reference_index": 226,
+        "lbph_distance": 60.96242787330637,
+        "decision_score": 61.8426738572255,
+        "winning_distances": [
+          60.96242787330637,
+          61.876120689858844,
+          62.689473008511314
+        ]
+      },
+      {
+        "detection_id": 10,
+        "bbox_xyxy": [
+          550,
+          247,
+          594,
+          291
+        ],
+        "neighbors": 17,
+        "label": 12,
+        "predicted_identity": "Angelina Jolie",
+        "reference_index": 190,
+        "lbph_distance": 52.61690485477824,
+        "decision_score": 53.985570363935956,
+        "winning_distances": [
+          52.61690485477824,
+          53.949682929421925,
+          55.39012330760771
+        ]
+      }
+    ]
+  },
+  {
+    "image": "val_07_classroom_03.png",
+    "width": 1344,
+    "height": 756,
+    "sha256": "f88a6ef33157f31f554f62927f6c8de5c52e0cc33f417aca4477596baf4342c7",
+    "error": "",
+    "detections": [
+      {
+        "detection_id": 1,
+        "bbox_xyxy": [
+          1108,
+          238,
+          1237,
+          367
+        ],
+        "neighbors": 12,
+        "label": 184,
+        "predicted_identity": "Robert De Niro",
+        "reference_index": 2900,
+        "lbph_distance": 71.2308869444689,
+        "decision_score": 72.19105293509159,
+        "winning_distances": [
+          71.2308869444689,
+          72.03071908823568,
+          73.31155277257018
+        ]
+      },
+      {
+        "detection_id": 2,
+        "bbox_xyxy": [
+          186,
+          382,
+          282,
+          478
+        ],
+        "neighbors": 39,
+        "label": 120,
+        "predicted_identity": "Kim Tae-ri",
+        "reference_index": 1965,
+        "lbph_distance": 59.16707707265524,
+        "decision_score": 59.973450023910864,
+        "winning_distances": [
+          59.16707707265524,
+          60.21039818297865,
+          60.54287481609871
+        ]
+      },
+      {
+        "detection_id": 3,
+        "bbox_xyxy": [
+          1138,
+          288,
+          1207,
+          357
+        ],
+        "neighbors": 34,
+        "label": 233,
+        "predicted_identity": "William Shatner",
+        "reference_index": 3490,
+        "lbph_distance": 63.53223490085366,
+        "decision_score": 64.64032588139536,
+        "winning_distances": [
+          63.53223490085366,
+          65.01159789911611,
+          65.37714484421626
+        ]
+      },
+      {
+        "detection_id": 4,
+        "bbox_xyxy": [
+          391,
+          302,
+          458,
+          369
+        ],
+        "neighbors": 82,
+        "label": 218,
+        "predicted_identity": "Tamannaah Bhatia",
+        "reference_index": 3359,
+        "lbph_distance": 55.26920535713046,
+        "decision_score": 55.96068386628762,
+        "winning_distances": [
+          55.26920535713046,
+          55.76334452134276,
+          56.84950172038965
+        ]
+      },
+      {
+        "detection_id": 5,
+        "bbox_xyxy": [
+          758,
+          294,
+          823,
+          359
+        ],
+        "neighbors": 77,
+        "label": 14,
+        "predicted_identity": "Anne Hathaway",
+        "reference_index": 273,
+        "lbph_distance": 48.68288387246357,
+        "decision_score": 49.64201327265087,
+        "winning_distances": [
+          48.68288387246357,
+          49.767616143627365,
+          50.47553980186168
+        ]
+      },
+      {
+        "detection_id": 6,
+        "bbox_xyxy": [
+          543,
+          234,
+          603,
+          294
+        ],
+        "neighbors": 55,
+        "label": 27,
+        "predicted_identity": "Charlize Theron",
+        "reference_index": 481,
+        "lbph_distance": 60.813911134519984,
+        "decision_score": 62.523068778301756,
+        "winning_distances": [
+          60.813911134519984,
+          61.959662400758404,
+          64.79563279962687
+        ]
+      },
+      {
+        "detection_id": 7,
+        "bbox_xyxy": [
+          907,
+          243,
+          963,
+          299
+        ],
+        "neighbors": 72,
+        "label": 119,
+        "predicted_identity": "Kim Soo Hyun",
+        "reference_index": 1934,
+        "lbph_distance": 59.00819689332606,
+        "decision_score": 61.29121892653112,
+        "winning_distances": [
+          59.00819689332606,
+          61.41808054153026,
+          63.447379344737044
+        ]
+      },
+      {
+        "detection_id": 8,
+        "bbox_xyxy": [
+          103,
+          272,
+          149,
+          318
+        ],
+        "neighbors": 38,
+        "label": 218,
+        "predicted_identity": "Tamannaah Bhatia",
+        "reference_index": 3343,
+        "lbph_distance": 51.00992362116352,
+        "decision_score": 52.99422806022685,
+        "winning_distances": [
+          51.00992362116352,
+          53.52066920391533,
+          54.4520913556017
+        ]
+      },
+      {
+        "detection_id": 9,
+        "bbox_xyxy": [
+          683,
+          235,
+          726,
+          278
+        ],
+        "neighbors": 16,
+        "label": 164,
+        "predicted_identity": "Park Bo-young",
+        "reference_index": 2639,
+        "lbph_distance": 61.682556248169945,
+        "decision_score": 62.00595205738213,
+        "winning_distances": [
+          61.682556248169945,
+          61.822345264793725,
+          62.512954659182725
+        ]
+      }
+    ]
+  },
+  {
+    "image": "val_08_classroom_04.png",
+    "width": 1344,
+    "height": 756,
+    "sha256": "37962383114012b1fdf0de25f377e13f370f9ec17a99ff2769463a5111871895",
+    "error": "",
+    "detections": [
+      {
+        "detection_id": 1,
+        "bbox_xyxy": [
+          197,
+          399,
+          271,
+          473
+        ],
+        "neighbors": 16,
+        "label": 94,
+        "predicted_identity": "Jo Bo-ah",
+        "reference_index": 1568,
+        "lbph_distance": 58.09627207948222,
+        "decision_score": 63.63501157271545,
+        "winning_distances": [
+          58.09627207948222,
+          63.22046010600413,
+          69.58830253265998
+        ]
+      },
+      {
+        "detection_id": 2,
+        "bbox_xyxy": [
+          756,
+          294,
+          824,
+          362
+        ],
+        "neighbors": 43,
+        "label": 236,
+        "predicted_identity": "Yoo Joon Sang",
+        "reference_index": 3517,
+        "lbph_distance": 61.66129944581647,
+        "decision_score": 63.048915532041974,
+        "winning_distances": [
+          61.66129944581647,
+          61.67776981823537,
+          65.80767733207409
+        ]
+      },
+      {
+        "detection_id": 3,
+        "bbox_xyxy": [
+          391,
+          302,
+          458,
+          369
+        ],
+        "neighbors": 64,
+        "label": 100,
+        "predicted_identity": "Julia Roberts",
+        "reference_index": 1633,
+        "lbph_distance": 60.397976590160425,
+        "decision_score": 62.03222093449234,
+        "winning_distances": [
+          60.397976590160425,
+          62.68913106962373,
+          63.009555143692864
+        ]
+      },
+      {
+        "detection_id": 4,
+        "bbox_xyxy": [
+          1142,
+          293,
+          1206,
+          357
+        ],
+        "neighbors": 31,
+        "label": 217,
+        "predicted_identity": "Taapsee Pannu",
+        "reference_index": 3331,
+        "lbph_distance": 50.37508390373051,
+        "decision_score": 51.516836905382355,
+        "winning_distances": [
+          50.37508390373051,
+          51.57125084897352,
+          52.604175963443026
+        ]
+      },
+      {
+        "detection_id": 5,
+        "bbox_xyxy": [
+          544,
+          236,
+          602,
+          294
+        ],
+        "neighbors": 17,
+        "label": 229,
+        "predicted_identity": "Viola Davis",
+        "reference_index": 3448,
+        "lbph_distance": 58.06876199188093,
+        "decision_score": 60.848500507151584,
+        "winning_distances": [
+          58.06876199188093,
+          60.13729239033056,
+          64.33944713924328
+        ]
+      },
+      {
+        "detection_id": 6,
+        "bbox_xyxy": [
+          907,
+          241,
+          962,
+          296
+        ],
+        "neighbors": 21,
+        "label": 14,
+        "predicted_identity": "Anne Hathaway",
+        "reference_index": 266,
+        "lbph_distance": 68.18190652391796,
+        "decision_score": 70.22946278197118,
+        "winning_distances": [
+          68.18190652391796,
+          70.63889830015859,
+          71.86758352183698
+        ]
+      },
+      {
+        "detection_id": 7,
+        "bbox_xyxy": [
+          100,
+          268,
+          152,
+          320
+        ],
+        "neighbors": 44,
+        "label": 143,
+        "predicted_identity": "Liu Wen",
+        "reference_index": 2332,
+        "lbph_distance": 56.67453289380455,
+        "decision_score": 58.11389795937527,
+        "winning_distances": [
+          56.67453289380455,
+          57.757936337972254,
+          59.90922464634901
+        ]
+      },
+      {
+        "detection_id": 8,
+        "bbox_xyxy": [
+          689,
+          239,
+          723,
+          273
+        ],
+        "neighbors": 8,
+        "label": 76,
+        "predicted_identity": "Ian Somerhalder",
+        "reference_index": 1268,
+        "lbph_distance": 66.27742490174961,
+        "decision_score": 67.29361558435241,
+        "winning_distances": [
+          66.27742490174961,
+          67.7381444735079,
+          67.86527737779971
+        ]
+      }
+    ]
+  },
+  {
+    "image": "val_09_classroom_09.png",
+    "width": 2688,
+    "height": 1512,
+    "sha256": "df25777d58ee7544d51096b0eb32790e78982b6e0923ee30aca3cc00b4f22242",
+    "error": "",
+    "detections": [
+      {
+        "detection_id": 1,
+        "bbox_xyxy": [
+          286,
+          993,
+          375,
+          1082
+        ],
+        "neighbors": 114,
+        "label": 198,
+        "predicted_identity": "Scarlett Johansson",
+        "reference_index": 3109,
+        "lbph_distance": 42.77914131363325,
+        "decision_score": 44.80940019554446,
+        "winning_distances": [
+          42.77914131363325,
+          45.66403625526294,
+          45.985023017737184
+        ]
+      },
+      {
+        "detection_id": 2,
+        "bbox_xyxy": [
+          2018,
+          978,
+          2103,
+          1063
+        ],
+        "neighbors": 46,
+        "label": 174,
+        "predicted_identity": "Priyanka Chopra Jonas",
+        "reference_index": 2790,
+        "lbph_distance": 61.82394951950389,
+        "decision_score": 67.25407132987011,
+        "winning_distances": [
+          61.82394951950389,
+          69.8306486736636,
+          70.10761579644287
+        ]
+      },
+      {
+        "detection_id": 3,
+        "bbox_xyxy": [
+          898,
+          969,
+          977,
+          1048
+        ],
+        "neighbors": 64,
+        "label": 50,
+        "predicted_identity": "Donnie Yen",
+        "reference_index": 764,
+        "lbph_distance": 58.867010677983544,
+        "decision_score": 62.18969714430495,
+        "winning_distances": [
+          58.867010677983544,
+          62.08899750697406,
+          65.61308324795726
+        ]
+      },
+      {
+        "detection_id": 4,
+        "bbox_xyxy": [
+          1170,
+          972,
+          1246,
+          1048
+        ],
+        "neighbors": 28,
+        "label": 14,
+        "predicted_identity": "Anne Hathaway",
+        "reference_index": 279,
+        "lbph_distance": 59.845724449851055,
+        "decision_score": 62.81400738835297,
+        "winning_distances": [
+          59.845724449851055,
+          64.1735233442371,
+          64.42277437097074
+        ]
+      },
+      {
+        "detection_id": 5,
+        "bbox_xyxy": [
+          1731,
+          972,
+          1803,
+          1044
+        ],
+        "neighbors": 30,
+        "label": 139,
+        "predicted_identity": "Lee Seung-gi",
+        "reference_index": 2281,
+        "lbph_distance": 61.87466254423191,
+        "decision_score": 63.42416882376733,
+        "winning_distances": [
+          61.87466254423191,
+          63.42867483916469,
+          64.96916908790539
+        ]
+      },
+      {
+        "detection_id": 6,
+        "bbox_xyxy": [
+          485,
+          841,
+          553,
+          909
+        ],
+        "neighbors": 118,
+        "label": 226,
+        "predicted_identity": "Tyler Hoechlin",
+        "reference_index": 3407,
+        "lbph_distance": 38.23518577602641,
+        "decision_score": 44.67071073379295,
+        "winning_distances": [
+          38.23518577602641,
+          44.479103727806304,
+          51.297842697546145
+        ]
+      },
+      {
+        "detection_id": 7,
+        "bbox_xyxy": [
+          2172,
+          846,
+          2239,
+          913
+        ],
+        "neighbors": 104,
+        "label": 143,
+        "predicted_identity": "Liu Wen",
+        "reference_index": 2322,
+        "lbph_distance": 47.712125151035394,
+        "decision_score": 48.939663666470246,
+        "winning_distances": [
+          47.712125151035394,
+          47.898430706905614,
+          51.20843514146975
+        ]
+      },
+      {
+        "detection_id": 8,
+        "bbox_xyxy": [
+          2421,
+          849,
+          2488,
+          916
+        ],
+        "neighbors": 31,
+        "label": 218,
+        "predicted_identity": "Tamannaah Bhatia",
+        "reference_index": 3352,
+        "lbph_distance": 50.09018618554015,
+        "decision_score": 51.1933025408199,
+        "winning_distances": [
+          50.09018618554015,
+          50.5019753822943,
+          52.98774605462525
+        ]
+      },
+      {
+        "detection_id": 9,
+        "bbox_xyxy": [
+          1200,
+          828,
+          1266,
+          894
+        ],
+        "neighbors": 63,
+        "label": 32,
+        "predicted_identity": "Chris Hemsworth",
+        "reference_index": 556,
+        "lbph_distance": 60.03036300706946,
+        "decision_score": 60.6424799764597,
+        "winning_distances": [
+          60.03036300706946,
+          60.74975119183307,
+          61.14732573047654
+        ]
+      },
+      {
+        "detection_id": 10,
+        "bbox_xyxy": [
+          233,
+          848,
+          298,
+          913
+        ],
+        "neighbors": 65,
+        "label": 97,
+        "predicted_identity": "Jon Voight",
+        "reference_index": 1587,
+        "lbph_distance": 44.63170648756591,
+        "decision_score": 49.212195001221716,
+        "winning_distances": [
+          44.63170648756591,
+          49.31822189384264,
+          53.686656622256606
+        ]
+      },
+      {
+        "detection_id": 11,
+        "bbox_xyxy": [
+          1427,
+          830,
+          1489,
+          892
+        ],
+        "neighbors": 101,
+        "label": 65,
+        "predicted_identity": "Halle Berry",
+        "reference_index": 1084,
+        "lbph_distance": 45.65568968811887,
+        "decision_score": 45.79969659815743,
+        "winning_distances": [
+          45.65568968811887,
+          45.78624204746954,
+          45.957158058883884
+        ]
+      },
+      {
+        "detection_id": 12,
+        "bbox_xyxy": [
+          976,
+          833,
+          1038,
+          895
+        ],
+        "neighbors": 83,
+        "label": 89,
+        "predicted_identity": "Jensen Ackles",
+        "reference_index": 1475,
+        "lbph_distance": 48.44135782270061,
+        "decision_score": 50.99812367763201,
+        "winning_distances": [
+          48.44135782270061,
+          49.49421299447613,
+          55.05880021571928
+        ]
+      },
+      {
+        "detection_id": 13,
+        "bbox_xyxy": [
+          1669,
+          831,
+          1730,
+          892
+        ],
+        "neighbors": 85,
+        "label": 100,
+        "predicted_identity": "Julia Roberts",
+        "reference_index": 1623,
+        "lbph_distance": 38.81972962632645,
+        "decision_score": 42.00857597981567,
+        "winning_distances": [
+          38.81972962632645,
+          40.93071612000138,
+          46.27528219311917
+        ]
+      },
+      {
+        "detection_id": 14,
+        "bbox_xyxy": [
+          1910,
+          838,
+          1971,
+          899
+        ],
+        "neighbors": 63,
+        "label": 160,
+        "predicted_identity": "Nicole Kidman",
+        "reference_index": 2550,
+        "lbph_distance": 45.147344969988644,
+        "decision_score": 48.473367021658696,
+        "winning_distances": [
+          45.147344969988644,
+          48.72364758990696,
+          51.549108505080476
+        ]
+      },
+      {
+        "detection_id": 15,
+        "bbox_xyxy": [
+          642,
+          721,
+          703,
+          782
+        ],
+        "neighbors": 42,
+        "label": 184,
+        "predicted_identity": "Robert De Niro",
+        "reference_index": 2902,
+        "lbph_distance": 52.673327293250054,
+        "decision_score": 55.54194570480411,
+        "winning_distances": [
+          52.673327293250054,
+          55.75517604539442,
+          58.19733377576783
+        ]
+      },
+      {
+        "detection_id": 16,
+        "bbox_xyxy": [
+          437,
+          732,
+          494,
+          789
+        ],
+        "neighbors": 60,
+        "label": 54,
+        "predicted_identity": "Emma Watson",
+        "reference_index": 864,
+        "lbph_distance": 52.90530182374597,
+        "decision_score": 54.4129210660144,
+        "winning_distances": [
+          52.90530182374597,
+          54.86320354600734,
+          55.47025782828987
+        ]
+      },
+      {
+        "detection_id": 17,
+        "bbox_xyxy": [
+          1789,
+          722,
+          1845,
+          778
+        ],
+        "neighbors": 85,
+        "label": 119,
+        "predicted_identity": "Kim Soo Hyun",
+        "reference_index": 1959,
+        "lbph_distance": 54.48524837882264,
+        "decision_score": 55.75941934744492,
+        "winning_distances": [
+          54.48524837882264,
+          55.53756667311333,
+          57.255442990398805
+        ]
+      },
+      {
+        "detection_id": 18,
+        "bbox_xyxy": [
+          1408,
+          719,
+          1464,
+          775
+        ],
+        "neighbors": 79,
+        "label": 228,
+        "predicted_identity": "Vidya Balan",
+        "reference_index": 3435,
+        "lbph_distance": 53.47005085540527,
+        "decision_score": 56.23082493203475,
+        "winning_distances": [
+          53.47005085540527,
+          55.748911315640214,
+          59.473512625058774
+        ]
+      },
+      {
+        "detection_id": 19,
+        "bbox_xyxy": [
+          1996,
+          731,
+          2051,
+          786
+        ],
+        "neighbors": 51,
+        "label": 218,
+        "predicted_identity": "Tamannaah Bhatia",
+        "reference_index": 3347,
+        "lbph_distance": 52.00877134984978,
+        "decision_score": 54.79004757650199,
+        "winning_distances": [
+          52.00877134984978,
+          55.86693600516435,
+          56.49443537449184
+        ]
+      },
+      {
+        "detection_id": 20,
+        "bbox_xyxy": [
+          570,
+          646,
+          625,
+          701
+        ],
+        "neighbors": 31,
+        "label": 91,
+        "predicted_identity": "Jessica Chastain",
+        "reference_index": 1513,
+        "lbph_distance": 60.18239704690608,
+        "decision_score": 62.01305537332828,
+        "winning_distances": [
+          60.18239704690608,
+          61.621019679447045,
+          64.2357493936317
+        ]
+      },
+      {
+        "detection_id": 21,
+        "bbox_xyxy": [
+          2200,
+          733,
+          2254,
+          787
+        ],
+        "neighbors": 45,
+        "label": 108,
+        "predicted_identity": "Katrina Kaif",
+        "reference_index": 1785,
+        "lbph_distance": 58.470641182616426,
+        "decision_score": 59.305420342890045,
+        "winning_distances": [
+          58.470641182616426,
+          58.619096653449475,
+          60.82652319260424
+        ]
+      },
+      {
+        "detection_id": 22,
+        "bbox_xyxy": [
+          2268,
+          644,
+          2321,
+          697
+        ],
+        "neighbors": 32,
+        "label": 101,
+        "predicted_identity": "Jun Ji-hyun",
+        "reference_index": 1651,
+        "lbph_distance": 51.26827583060228,
+        "decision_score": 53.88081196237538,
+        "winning_distances": [
+          51.26827583060228,
+          51.48847008733409,
+          58.88568996918977
+        ]
+      },
+      {
+        "detection_id": 23,
+        "bbox_xyxy": [
+          856,
+          728,
+          908,
+          780
+        ],
+        "neighbors": 53,
+        "label": 108,
+        "predicted_identity": "Katrina Kaif",
+        "reference_index": 1761,
+        "lbph_distance": 50.084933574206886,
+        "decision_score": 52.90650048610994,
+        "winning_distances": [
+          50.084933574206886,
+          54.247478023085435,
+          54.387089861037495
+        ]
+      },
+      {
+        "detection_id": 24,
+        "bbox_xyxy": [
+          1229,
+          724,
+          1281,
+          776
+        ],
+        "neighbors": 36,
+        "label": 9,
+        "predicted_identity": "Angela Bassett",
+        "reference_index": 149,
+        "lbph_distance": 46.99085453223218,
+        "decision_score": 50.02856248646973,
+        "winning_distances": [
+          46.99085453223218,
+          51.15163853252183,
+          51.94319439465518
+        ]
+      },
+      {
+        "detection_id": 25,
+        "bbox_xyxy": [
+          396,
+          648,
+          447,
+          699
+        ],
+        "neighbors": 43,
+        "label": 31,
+        "predicted_identity": "Chris Evans",
+        "reference_index": 537,
+        "lbph_distance": 55.332365031127715,
+        "decision_score": 58.52709213974555,
+        "winning_distances": [
+          55.332365031127715,
+          59.504361245935186,
+          60.744550142173736
+        ]
+      },
+      {
+        "detection_id": 26,
+        "bbox_xyxy": [
+          1039,
+          723,
+          1090,
+          774
+        ],
+        "neighbors": 18,
+        "label": 118,
+        "predicted_identity": "Kim So-hyun",
+        "reference_index": 1911,
+        "lbph_distance": 51.92707588749501,
+        "decision_score": 57.383816462156005,
+        "winning_distances": [
+          51.92707588749501,
+          58.75163101754295,
+          61.47274248143006
+        ]
+      },
+      {
+        "detection_id": 27,
+        "bbox_xyxy": [
+          2085,
+          648,
+          2133,
+          696
+        ],
+        "neighbors": 33,
+        "label": 218,
+        "predicted_identity": "Tamannaah Bhatia",
+        "reference_index": 3343,
+        "lbph_distance": 46.188101618134155,
+        "decision_score": 47.299155317490126,
+        "winning_distances": [
+          46.188101618134155,
+          47.82283093120549,
+          47.88653340313073
+        ]
+      },
+      {
+        "detection_id": 28,
+        "bbox_xyxy": [
+          1903,
+          650,
+          1950,
+          697
+        ],
+        "neighbors": 27,
+        "label": 162,
+        "predicted_identity": "Oprah Winfrey",
+        "reference_index": 2596,
+        "lbph_distance": 49.48523629847233,
+        "decision_score": 51.25498636594955,
+        "winning_distances": [
+          49.48523629847233,
+          51.75293852825722,
+          52.526784271119084
+        ]
+      },
+      {
+        "detection_id": 29,
+        "bbox_xyxy": [
+          671,
+          588,
+          718,
+          635
+        ],
+        "neighbors": 11,
+        "label": 75,
+        "predicted_identity": "Ian McKellen",
+        "reference_index": 1259,
+        "lbph_distance": 61.74223169329247,
+        "decision_score": 63.08914602096735,
+        "winning_distances": [
+          61.74223169329247,
+          63.6407720678304,
+          63.88443430177918
+        ]
+      },
+      {
+        "detection_id": 30,
+        "bbox_xyxy": [
+          920,
+          649,
+          967,
+          696
+        ],
+        "neighbors": 10,
+        "label": 91,
+        "predicted_identity": "Jessica Chastain",
+        "reference_index": 1534,
+        "lbph_distance": 61.70586515869092,
+        "decision_score": 63.26698621177724,
+        "winning_distances": [
+          61.70586515869092,
+          62.98331702041918,
+          65.1117764562216
+        ]
+      },
+      {
+        "detection_id": 31,
+        "bbox_xyxy": [
+          1562,
+          654,
+          1608,
+          700
+        ],
+        "neighbors": 26,
+        "label": 12,
+        "predicted_identity": "Angelina Jolie",
+        "reference_index": 226,
+        "lbph_distance": 58.28406598548874,
+        "decision_score": 60.33800712941227,
+        "winning_distances": [
+          58.28406598548874,
+          59.84714232798237,
+          62.88281307476571
+        ]
+      },
+      {
+        "detection_id": 32,
+        "bbox_xyxy": [
+          752,
+          657,
+          797,
+          702
+        ],
+        "neighbors": 14,
+        "label": 60,
+        "predicted_identity": "Gong Hyo-jin",
+        "reference_index": 975,
+        "lbph_distance": 62.96692443620833,
+        "decision_score": 65.50628906550645,
+        "winning_distances": [
+          62.96692443620833,
+          66.40513585060624,
+          67.14680690970476
+        ]
+      },
+      {
+        "detection_id": 33,
+        "bbox_xyxy": [
+          1401,
+          651,
+          1445,
+          695
+        ],
+        "neighbors": 27,
+        "label": 174,
+        "predicted_identity": "Priyanka Chopra Jonas",
+        "reference_index": 2790,
+        "lbph_distance": 56.798634850966636,
+        "decision_score": 59.24251979839777,
+        "winning_distances": [
+          56.798634850966636,
+          58.21011895880743,
+          62.71880558541925
+        ]
+      },
+      {
+        "detection_id": 34,
+        "bbox_xyxy": [
+          1261,
+          594,
+          1305,
+          638
+        ],
+        "neighbors": 13,
+        "label": 65,
+        "predicted_identity": "Halle Berry",
+        "reference_index": 1059,
+        "lbph_distance": 58.79421696908594,
+        "decision_score": 60.10975309833614,
+        "winning_distances": [
+          58.79421696908594,
+          60.50774826855579,
+          61.0272940573667
+        ]
+      },
+      {
+        "detection_id": 35,
+        "bbox_xyxy": [
+          1832,
+          589,
+          1875,
+          632
+        ],
+        "neighbors": 40,
+        "label": 203,
+        "predicted_identity": "Shah Rukh Khan",
+        "reference_index": 3162,
+        "lbph_distance": 56.46441054140654,
+        "decision_score": 58.28096840348409,
+        "winning_distances": [
+          56.46441054140654,
+          58.70208702248651,
+          59.676407646559234
+        ]
+      },
+      {
+        "detection_id": 36,
+        "bbox_xyxy": [
+          1248,
+          653,
+          1291,
+          696
+        ],
+        "neighbors": 31,
+        "label": 206,
+        "predicted_identity": "Shraddha Kapoor",
+        "reference_index": 3178,
+        "lbph_distance": 56.02343184681915,
+        "decision_score": 58.465630136921824,
+        "winning_distances": [
+          56.02343184681915,
+          57.45338996160865,
+          61.92006860233769
+        ]
+      },
+      {
+        "detection_id": 37,
+        "bbox_xyxy": [
+          1732,
+          655,
+          1774,
+          697
+        ],
+        "neighbors": 27,
+        "label": 65,
+        "predicted_identity": "Halle Berry",
+        "reference_index": 1063,
+        "lbph_distance": 56.15701480861156,
+        "decision_score": 60.482099048494696,
+        "winning_distances": [
+          56.15701480861156,
+          62.49843753154891,
+          62.79084480532363
+        ]
+      },
+      {
+        "detection_id": 38,
+        "bbox_xyxy": [
+          1989,
+          595,
+          2030,
+          636
+        ],
+        "neighbors": 32,
+        "label": 94,
+        "predicted_identity": "Jo Bo-ah",
+        "reference_index": 1574,
+        "lbph_distance": 61.241154134776764,
+        "decision_score": 63.98534505847679,
+        "winning_distances": [
+          61.241154134776764,
+          62.47241910880115,
+          68.24246193185245
+        ]
+      },
+      {
+        "detection_id": 39,
+        "bbox_xyxy": [
+          1399,
+          594,
+          1439,
+          634
+        ],
+        "neighbors": 38,
+        "label": 171,
+        "predicted_identity": "Paul Wesley",
+        "reference_index": 2758,
+        "lbph_distance": 64.08794482279352,
+        "decision_score": 65.0087621599912,
+        "winning_distances": [
+          64.08794482279352,
+          65.30434770457234,
+          65.63399395260777
+        ]
+      },
+      {
+        "detection_id": 40,
+        "bbox_xyxy": [
+          1122,
+          597,
+          1160,
+          635
+        ],
+        "neighbors": 31,
+        "label": 212,
+        "predicted_identity": "Stephen Amell",
+        "reference_index": 3275,
+        "lbph_distance": 61.501084621209074,
+        "decision_score": 62.98817726677563,
+        "winning_distances": [
+          61.501084621209074,
+          63.505307931024745,
+          63.95813924809305
+        ]
+      },
+      {
+        "detection_id": 41,
+        "bbox_xyxy": [
+          1685,
+          589,
+          1723,
+          627
+        ],
+        "neighbors": 15,
+        "label": 54,
+        "predicted_identity": "Emma Watson",
+        "reference_index": 862,
+        "lbph_distance": 55.971197019226366,
+        "decision_score": 57.42428287107941,
+        "winning_distances": [
+          55.971197019226366,
+          57.82440280733093,
+          58.47724878668093
+        ]
+      },
+      {
+        "detection_id": 42,
+        "bbox_xyxy": [
+          823,
+          596,
+          860,
+          633
+        ],
+        "neighbors": 32,
+        "label": 162,
+        "predicted_identity": "Oprah Winfrey",
+        "reference_index": 2585,
+        "lbph_distance": 53.0815907435381,
+        "decision_score": 53.84266714794773,
+        "winning_distances": [
+          53.0815907435381,
+          54.09258014851173,
+          54.35383055179335
+        ]
+      },
+      {
+        "detection_id": 43,
+        "bbox_xyxy": [
+          743,
+          544,
+          779,
+          580
+        ],
+        "neighbors": 24,
+        "label": 198,
+        "predicted_identity": "Scarlett Johansson",
+        "reference_index": 3078,
+        "lbph_distance": 50.830443321358686,
+        "decision_score": 52.5599694941535,
+        "winning_distances": [
+          50.830443321358686,
+          51.834494014595535,
+          55.01497114650626
+        ]
+      },
+      {
+        "detection_id": 44,
+        "bbox_xyxy": [
+          1538,
+          597,
+          1573,
+          632
+        ],
+        "neighbors": 19,
+        "label": 102,
+        "predicted_identity": "Jung Hae-in",
+        "reference_index": 1667,
+        "lbph_distance": 53.19053827749326,
+        "decision_score": 57.275925110020324,
+        "winning_distances": [
+          53.19053827749326,
+          57.72048201861636,
+          60.91675503395134
+        ]
+      },
+      {
+        "detection_id": 45,
+        "bbox_xyxy": [
+          618,
+          541,
+          653,
+          576
+        ],
+        "neighbors": 12,
+        "label": 209,
+        "predicted_identity": "Song Joong Ki",
+        "reference_index": 3245,
+        "lbph_distance": 54.4928621887741,
+        "decision_score": 56.72918792182313,
+        "winning_distances": [
+          54.4928621887741,
+          56.67365462156795,
+          59.021046955127375
+        ]
+      },
+      {
+        "detection_id": 46,
+        "bbox_xyxy": [
+          1512,
+          554,
+          1545,
+          587
+        ],
+        "neighbors": 9,
+        "label": 94,
+        "predicted_identity": "Jo Bo-ah",
+        "reference_index": 1575,
+        "lbph_distance": 64.03578563043777,
+        "decision_score": 64.88458152505319,
+        "winning_distances": [
+          64.03578563043777,
+          64.5681213889781,
+          66.04983755574371
+        ]
+      },
+      {
+        "detection_id": 47,
+        "bbox_xyxy": [
+          1141,
+          551,
+          1173,
+          583
+        ],
+        "neighbors": 7,
+        "label": 20,
+        "predicted_identity": "Bae Suzy",
+        "reference_index": 371,
+        "lbph_distance": 53.93586162784345,
+        "decision_score": 58.92783617089384,
+        "winning_distances": [
+          53.93586162784345,
+          57.91192248835893,
+          64.93572439647916
+        ]
+      },
+      {
+        "detection_id": 48,
+        "bbox_xyxy": [
+          1632,
+          554,
+          1662,
+          584
+        ],
+        "neighbors": 24,
+        "label": 197,
+        "predicted_identity": "Sandra Bullock",
+        "reference_index": 3035,
+        "lbph_distance": 46.22923425678057,
+        "decision_score": 49.64670983728456,
+        "winning_distances": [
+          46.22923425678057,
+          51.25280143417105,
+          51.45809382090205
+        ]
+      },
+      {
+        "detection_id": 49,
+        "bbox_xyxy": [
+          1382,
+          511,
+          1412,
+          541
+        ],
+        "neighbors": 12,
+        "label": 197,
+        "predicted_identity": "Sandra Bullock",
+        "reference_index": 3037,
+        "lbph_distance": 59.11535951638312,
+        "decision_score": 59.99180044246727,
+        "winning_distances": [
+          59.11535951638312,
+          59.30558838117847,
+          61.55445342984024
+        ]
+      },
+      {
+        "detection_id": 50,
+        "bbox_xyxy": [
+          1270,
+          554,
+          1299,
+          583
+        ],
+        "neighbors": 29,
+        "label": 218,
+        "predicted_identity": "Tamannaah Bhatia",
+        "reference_index": 3343,
+        "lbph_distance": 53.7610082190284,
+        "decision_score": 54.031504167352324,
+        "winning_distances": [
+          53.7610082190284,
+          53.819996743233204,
+          54.51350753979537
+        ]
+      },
+      {
+        "detection_id": 51,
+        "bbox_xyxy": [
+          1270,
+          509,
+          1299,
+          538
+        ],
+        "neighbors": 10,
+        "label": 89,
+        "predicted_identity": "Jensen Ackles",
+        "reference_index": 1486,
+        "lbph_distance": 63.12446413234145,
+        "decision_score": 64.91055692567488,
+        "winning_distances": [
+          63.12446413234145,
+          65.60135439027285,
+          66.00585225441034
+        ]
+      },
+      {
+        "detection_id": 52,
+        "bbox_xyxy": [
+          1157,
+          510,
+          1185,
+          538
+        ],
+        "neighbors": 16,
+        "label": 111,
+        "predicted_identity": "Kim Go-eun",
+        "reference_index": 1825,
+        "lbph_distance": 53.430198068325325,
+        "decision_score": 55.84950650106046,
+        "winning_distances": [
+          53.430198068325325,
+          55.14210633496727,
+          58.97621509988878
+        ]
+      }
+    ]
+  },
+  {
+    "image": "val_10_classroom_12.png",
+    "width": 2688,
+    "height": 1512,
+    "sha256": "0b2145d657550bef97b6d9907bff75a42b63ef434883d26b94695028b674d2fc",
+    "error": "",
+    "detections": [
+      {
+        "detection_id": 1,
+        "bbox_xyxy": [
+          1154,
+          913,
+          1251,
+          1010
+        ],
+        "neighbors": 36,
+        "label": 43,
+        "predicted_identity": "Daniel Radcliffe",
+        "reference_index": 692,
+        "lbph_distance": 58.84328450956163,
+        "decision_score": 61.135976718007925,
+        "winning_distances": [
+          58.84328450956163,
+          60.995227630174554,
+          63.5694180142876
+        ]
+      },
+      {
+        "detection_id": 2,
+        "bbox_xyxy": [
+          1744,
+          943,
+          1833,
+          1032
+        ],
+        "neighbors": 77,
+        "label": 204,
+        "predicted_identity": "Shahid Kapoor",
+        "reference_index": 3169,
+        "lbph_distance": 50.21332674313575,
+        "decision_score": 52.536268077660026,
+        "winning_distances": [
+          50.21332674313575,
+          52.562275329634716,
+          54.83320216020961
+        ]
+      },
+      {
+        "detection_id": 3,
+        "bbox_xyxy": [
+          276,
+          927,
+          364,
+          1015
+        ],
+        "neighbors": 44,
+        "label": 73,
+        "predicted_identity": "Hugh Jackman",
+        "reference_index": 1196,
+        "lbph_distance": 65.90883144830006,
+        "decision_score": 66.15462077038053,
+        "winning_distances": [
+          65.90883144830006,
+          66.11781381397068,
+          66.43721704887089
+        ]
+      },
+      {
+        "detection_id": 4,
+        "bbox_xyxy": [
+          1453,
+          950,
+          1539,
+          1036
+        ],
+        "neighbors": 12,
+        "label": 14,
+        "predicted_identity": "Anne Hathaway",
+        "reference_index": 291,
+        "lbph_distance": 61.46086131910681,
+        "decision_score": 62.48142225586988,
+        "winning_distances": [
+          61.46086131910681,
+          62.70617431281679,
+          63.27723113568604
+        ]
+      },
+      {
+        "detection_id": 5,
+        "bbox_xyxy": [
+          877,
+          939,
+          961,
+          1023
+        ],
+        "neighbors": 52,
+        "label": 46,
+        "predicted_identity": "Deepika Padukone",
+        "reference_index": 714,
+        "lbph_distance": 60.0852918705556,
+        "decision_score": 60.631148583395266,
+        "winning_distances": [
+          60.0852918705556,
+          60.39986796824376,
+          61.40828591138645
+        ]
+      },
+      {
+        "detection_id": 6,
+        "bbox_xyxy": [
+          569,
+          958,
+          651,
+          1040
+        ],
+        "neighbors": 79,
+        "label": 108,
+        "predicted_identity": "Katrina Kaif",
+        "reference_index": 1777,
+        "lbph_distance": 51.7050893828379,
+        "decision_score": 53.625743343208775,
+        "winning_distances": [
+          51.7050893828379,
+          54.52432813850648,
+          54.64781250828196
+        ]
+      },
+      {
+        "detection_id": 7,
+        "bbox_xyxy": [
+          2345,
+          965,
+          2426,
+          1046
+        ],
+        "neighbors": 60,
+        "label": 146,
+        "predicted_identity": "Logan Lerman",
+        "reference_index": 2352,
+        "lbph_distance": 55.44883433775243,
+        "decision_score": 57.05646129243669,
+        "winning_distances": [
+          55.44883433775243,
+          57.56235794502318,
+          58.15819159453444
+        ]
+      },
+      {
+        "detection_id": 8,
+        "bbox_xyxy": [
+          2055,
+          972,
+          2131,
+          1048
+        ],
+        "neighbors": 39,
+        "label": 119,
+        "predicted_identity": "Kim Soo Hyun",
+        "reference_index": 1947,
+        "lbph_distance": 58.87527273694319,
+        "decision_score": 61.6544658297971,
+        "winning_distances": [
+          58.87527273694319,
+          62.7169743675543,
+          63.37115038489382
+        ]
+      },
+      {
+        "detection_id": 9,
+        "bbox_xyxy": [
+          945,
+          787,
+          1020,
+          862
+        ],
+        "neighbors": 66,
+        "label": 53,
+        "predicted_identity": "Emily Blunt",
+        "reference_index": 795,
+        "lbph_distance": 58.62259339385988,
+        "decision_score": 61.491119711952756,
+        "winning_distances": [
+          58.62259339385988,
+          61.934074532705274,
+          63.916691209293106
+        ]
+      },
+      {
+        "detection_id": 10,
+        "bbox_xyxy": [
+          172,
+          789,
+          244,
+          861
+        ],
+        "neighbors": 97,
+        "label": 171,
+        "predicted_identity": "Paul Wesley",
+        "reference_index": 2758,
+        "lbph_distance": 54.521739777196956,
+        "decision_score": 54.67324347246656,
+        "winning_distances": [
+          54.521739777196956,
+          54.525869499169815,
+          54.97212114103289
+        ]
+      },
+      {
+        "detection_id": 11,
+        "bbox_xyxy": [
+          1686,
+          789,
+          1757,
+          860
+        ],
+        "neighbors": 70,
+        "label": 75,
+        "predicted_identity": "Ian McKellen",
+        "reference_index": 1244,
+        "lbph_distance": 57.00776458390854,
+        "decision_score": 57.1841545171143,
+        "winning_distances": [
+          57.00776458390854,
+          57.24831128721173,
+          57.29638768022265
+        ]
+      },
+      {
+        "detection_id": 12,
+        "bbox_xyxy": [
+          1186,
+          776,
+          1257,
+          847
+        ],
+        "neighbors": 25,
+        "label": 225,
+        "predicted_identity": "Troy Baker",
+        "reference_index": 3399,
+        "lbph_distance": 55.997706505967976,
+        "decision_score": 66.08744075145415,
+        "winning_distances": [
+          55.997706505967976,
+          64.71761526023393,
+          77.54700048816056
+        ]
+      },
+      {
+        "detection_id": 13,
+        "bbox_xyxy": [
+          2186,
+          797,
+          2255,
+          866
+        ],
+        "neighbors": 33,
+        "label": 216,
+        "predicted_identity": "Sushant Singh Rajput",
+        "reference_index": 3306,
+        "lbph_distance": 68.97838061615684,
+        "decision_score": 71.39822559866975,
+        "winning_distances": [
+          68.97838061615684,
+          70.58427649138818,
+          74.63201968846424
+        ]
+      },
+      {
+        "detection_id": 14,
+        "bbox_xyxy": [
+          1932,
+          803,
+          2000,
+          871
+        ],
+        "neighbors": 42,
+        "label": 54,
+        "predicted_identity": "Emma Watson",
+        "reference_index": 916,
+        "lbph_distance": 56.807990095499555,
+        "decision_score": 58.370166790274254,
+        "winning_distances": [
+          56.807990095499555,
+          57.97075548120286,
+          60.33175479412033
+        ]
+      },
+      {
+        "detection_id": 15,
+        "bbox_xyxy": [
+          503,
+          1278,
+          570,
+          1345
+        ],
+        "neighbors": 11,
+        "label": 187,
+        "predicted_identity": "Robert Redford",
+        "reference_index": 2926,
+        "lbph_distance": 69.89162987097313,
+        "decision_score": 72.08400564679752,
+        "winning_distances": [
+          69.89162987097313,
+          71.84172883085945,
+          74.51865823856
+        ]
+      },
+      {
+        "detection_id": 16,
+        "bbox_xyxy": [
+          896,
+          1443,
+          963,
+          1510
+        ],
+        "neighbors": 6,
+        "label": 154,
+        "predicted_identity": "Morgan Freeman",
+        "reference_index": 2423,
+        "lbph_distance": 68.75834608051804,
+        "decision_score": 71.31610936763056,
+        "winning_distances": [
+          68.75834608051804,
+          71.8525749527751,
+          73.33740706959853
+        ]
+      },
+      {
+        "detection_id": 17,
+        "bbox_xyxy": [
+          568,
+          679,
+          634,
+          745
+        ],
+        "neighbors": 73,
+        "label": 218,
+        "predicted_identity": "Tamannaah Bhatia",
+        "reference_index": 3343,
+        "lbph_distance": 57.84851391549296,
+        "decision_score": 58.104929960176754,
+        "winning_distances": [
+          57.84851391549296,
+          58.189251262941184,
+          58.27702470209613
+        ]
+      },
+      {
+        "detection_id": 18,
+        "bbox_xyxy": [
+          1430,
+          807,
+          1495,
+          872
+        ],
+        "neighbors": 106,
+        "label": 54,
+        "predicted_identity": "Emma Watson",
+        "reference_index": 905,
+        "lbph_distance": 49.22383880299304,
+        "decision_score": 50.53124156022187,
+        "winning_distances": [
+          49.22383880299304,
+          51.179670288971664,
+          51.19021558870091
+        ]
+      },
+      {
+        "detection_id": 19,
+        "bbox_xyxy": [
+          1001,
+          686,
+          1066,
+          751
+        ],
+        "neighbors": 20,
+        "label": 119,
+        "predicted_identity": "Kim Soo Hyun",
+        "reference_index": 1940,
+        "lbph_distance": 66.20773541145807,
+        "decision_score": 67.88817084468121,
+        "winning_distances": [
+          66.20773541145807,
+          68.24790732493429,
+          69.2088697976513
+        ]
+      },
+      {
+        "detection_id": 20,
+        "bbox_xyxy": [
+          777,
+          675,
+          841,
+          739
+        ],
+        "neighbors": 66,
+        "label": 162,
+        "predicted_identity": "Oprah Winfrey",
+        "reference_index": 2591,
+        "lbph_distance": 58.725096338868866,
+        "decision_score": 59.455118959707626,
+        "winning_distances": [
+          58.725096338868866,
+          58.92990138432768,
+          60.71035915592633
+        ]
+      },
+      {
+        "detection_id": 21,
+        "bbox_xyxy": [
+          437,
+          819,
+          500,
+          882
+        ],
+        "neighbors": 28,
+        "label": 157,
+        "predicted_identity": "Natalie Portman",
+        "reference_index": 2481,
+        "lbph_distance": 58.8502739006363,
+        "decision_score": 62.29411112039941,
+        "winning_distances": [
+          58.8502739006363,
+          63.79087440283152,
+          64.24118505773042
+        ]
+      },
+      {
+        "detection_id": 22,
+        "bbox_xyxy": [
+          2066,
+          683,
+          2128,
+          745
+        ],
+        "neighbors": 37,
+        "label": 12,
+        "predicted_identity": "Angelina Jolie",
+        "reference_index": 219,
+        "lbph_distance": 64.92166607120002,
+        "decision_score": 67.01108790231406,
+        "winning_distances": [
+          64.92166607120002,
+          67.89450678888207,
+          68.21709084686009
+        ]
+      },
+      {
+        "detection_id": 23,
+        "bbox_xyxy": [
+          693,
+          789,
+          754,
+          850
+        ],
+        "neighbors": 15,
+        "label": 73,
+        "predicted_identity": "Hugh Jackman",
+        "reference_index": 1211,
+        "lbph_distance": 66.12447064608597,
+        "decision_score": 67.61144820201017,
+        "winning_distances": [
+          66.12447064608597,
+          67.49529614211917,
+          69.21457781782536
+        ]
+      },
+      {
+        "detection_id": 24,
+        "bbox_xyxy": [
+          1423,
+          678,
+          1484,
+          739
+        ],
+        "neighbors": 11,
+        "label": 73,
+        "predicted_identity": "Hugh Jackman",
+        "reference_index": 1214,
+        "lbph_distance": 63.36637670043356,
+        "decision_score": 65.38222194590922,
+        "winning_distances": [
+          63.36637670043356,
+          65.66908550251682,
+          67.11120363477727
+        ]
+      },
+      {
+        "detection_id": 25,
+        "bbox_xyxy": [
+          1209,
+          686,
+          1269,
+          746
+        ],
+        "neighbors": 109,
+        "label": 7,
+        "predicted_identity": "Amy Adams",
+        "reference_index": 111,
+        "lbph_distance": 42.95065155046774,
+        "decision_score": 45.35334904738658,
+        "winning_distances": [
+          42.95065155046774,
+          44.71662695248534,
+          48.39276863920665
+        ]
+      },
+      {
+        "detection_id": 26,
+        "bbox_xyxy": [
+          355,
+          688,
+          415,
+          748
+        ],
+        "neighbors": 13,
+        "label": 14,
+        "predicted_identity": "Anne Hathaway",
+        "reference_index": 281,
+        "lbph_distance": 56.28080667427679,
+        "decision_score": 57.85768552791405,
+        "winning_distances": [
+          56.28080667427679,
+          57.643713798285745,
+          59.64853611117963
+        ]
+      },
+      {
+        "detection_id": 27,
+        "bbox_xyxy": [
+          2464,
+          822,
+          2524,
+          882
+        ],
+        "neighbors": 11,
+        "label": 143,
+        "predicted_identity": "Liu Wen",
+        "reference_index": 2326,
+        "lbph_distance": 65.41336814894076,
+        "decision_score": 67.61300660399499,
+        "winning_distances": [
+          65.41336814894076,
+          68.30877115199738,
+          69.11688051104684
+        ]
+      },
+      {
+        "detection_id": 28,
+        "bbox_xyxy": [
+          1634,
+          683,
+          1693,
+          742
+        ],
+        "neighbors": 77,
+        "label": 217,
+        "predicted_identity": "Taapsee Pannu",
+        "reference_index": 3320,
+        "lbph_distance": 49.42875370150381,
+        "decision_score": 52.184189877471276,
+        "winning_distances": [
+          49.42875370150381,
+          52.41882908325961,
+          54.7049868476504
+        ]
+      },
+      {
+        "detection_id": 29,
+        "bbox_xyxy": [
+          855,
+          603,
+          914,
+          662
+        ],
+        "neighbors": 72,
+        "label": 174,
+        "predicted_identity": "Priyanka Chopra Jonas",
+        "reference_index": 2791,
+        "lbph_distance": 57.10685156307928,
+        "decision_score": 60.04862402601273,
+        "winning_distances": [
+          57.10685156307928,
+          61.011889229154164,
+          62.02713128580476
+        ]
+      },
+      {
+        "detection_id": 30,
+        "bbox_xyxy": [
+          1844,
+          678,
+          1903,
+          737
+        ],
+        "neighbors": 46,
+        "label": 33,
+        "predicted_identity": "Chris Pine",
+        "reference_index": 596,
+        "lbph_distance": 53.22090132015029,
+        "decision_score": 56.75226184935351,
+        "winning_distances": [
+          53.22090132015029,
+          55.75925148860584,
+          61.276632739304404
+        ]
+      },
+      {
+        "detection_id": 31,
+        "bbox_xyxy": [
+          663,
+          606,
+          721,
+          664
+        ],
+        "neighbors": 91,
+        "label": 50,
+        "predicted_identity": "Donnie Yen",
+        "reference_index": 773,
+        "lbph_distance": 61.61205823043113,
+        "decision_score": 62.43542438164968,
+        "winning_distances": [
+          61.61205823043113,
+          62.44373122566154,
+          63.25048368885638
+        ]
+      },
+      {
+        "detection_id": 32,
+        "bbox_xyxy": [
+          1773,
+          601,
+          1831,
+          659
+        ],
+        "neighbors": 62,
+        "label": 14,
+        "predicted_identity": "Anne Hathaway",
+        "reference_index": 306,
+        "lbph_distance": 54.70163891210842,
+        "decision_score": 56.48817986315479,
+        "winning_distances": [
+          54.70163891210842,
+          55.26785741610163,
+          59.49504326125431
+        ]
+      },
+      {
+        "detection_id": 33,
+        "bbox_xyxy": [
+          1405,
+          605,
+          1460,
+          660
+        ],
+        "neighbors": 48,
+        "label": 111,
+        "predicted_identity": "Kim Go-eun",
+        "reference_index": 1824,
+        "lbph_distance": 54.875997843569536,
+        "decision_score": 56.323317812353174,
+        "winning_distances": [
+          54.875997843569536,
+          56.264450535649765,
+          57.82950505784022
+        ]
+      },
+      {
+        "detection_id": 34,
+        "bbox_xyxy": [
+          1598,
+          608,
+          1653,
+          663
+        ],
+        "neighbors": 39,
+        "label": 14,
+        "predicted_identity": "Anne Hathaway",
+        "reference_index": 306,
+        "lbph_distance": 49.530045402532004,
+        "decision_score": 51.24256143269437,
+        "winning_distances": [
+          49.530045402532004,
+          51.80978994377462,
+          52.387848951776505
+        ]
+      },
+      {
+        "detection_id": 35,
+        "bbox_xyxy": [
+          1225,
+          609,
+          1280,
+          664
+        ],
+        "neighbors": 34,
+        "label": 149,
+        "predicted_identity": "Michael B. Jordan",
+        "reference_index": 2378,
+        "lbph_distance": 59.88346181188206,
+        "decision_score": 60.97292784356998,
+        "winning_distances": [
+          59.88346181188206,
+          61.209443393035386,
+          61.82587832579249
+        ]
+      },
+      {
+        "detection_id": 36,
+        "bbox_xyxy": [
+          580,
+          541,
+          634,
+          595
+        ],
+        "neighbors": 24,
+        "label": 24,
+        "predicted_identity": "Cameron Diaz",
+        "reference_index": 430,
+        "lbph_distance": 59.77879222820457,
+        "decision_score": 61.142650395066006,
+        "winning_distances": [
+          59.77879222820457,
+          61.77060030572339,
+          61.87855865127005
+        ]
+      },
+      {
+        "detection_id": 37,
+        "bbox_xyxy": [
+          752,
+          548,
+          805,
+          601
+        ],
+        "neighbors": 6,
+        "label": 24,
+        "predicted_identity": "Cameron Diaz",
+        "reference_index": 410,
+        "lbph_distance": 61.552757231958964,
+        "decision_score": 64.46079474600919,
+        "winning_distances": [
+          61.552757231958964,
+          65.7169326299793,
+          66.11269437608928
+        ]
+      },
+      {
+        "detection_id": 38,
+        "bbox_xyxy": [
+          919,
+          542,
+          971,
+          594
+        ],
+        "neighbors": 29,
+        "label": 14,
+        "predicted_identity": "Anne Hathaway",
+        "reference_index": 290,
+        "lbph_distance": 57.25133217707739,
+        "decision_score": 61.13075212158119,
+        "winning_distances": [
+          57.25133217707739,
+          62.67001319161855,
+          63.47091099604763
+        ]
+      },
+      {
+        "detection_id": 39,
+        "bbox_xyxy": [
+          1247,
+          544,
+          1298,
+          595
+        ],
+        "neighbors": 37,
+        "label": 157,
+        "predicted_identity": "Natalie Portman",
+        "reference_index": 2484,
+        "lbph_distance": 57.06904893061896,
+        "decision_score": 58.94531144498432,
+        "winning_distances": [
+          57.06904893061896,
+          59.55552939934799,
+          60.211356004986
+        ]
+      },
+      {
+        "detection_id": 40,
+        "bbox_xyxy": [
+          1557,
+          542,
+          1608,
+          593
+        ],
+        "neighbors": 26,
+        "label": 130,
+        "predicted_identity": "Lee Byung-hun",
+        "reference_index": 2092,
+        "lbph_distance": 44.56459976052383,
+        "decision_score": 54.82556973992138,
+        "winning_distances": [
+          44.56459976052383,
+          58.651852856341364,
+          61.26025660289892
+        ]
+      },
+      {
+        "detection_id": 41,
+        "bbox_xyxy": [
+          1045,
+          608,
+          1096,
+          659
+        ],
+        "neighbors": 18,
+        "label": 192,
+        "predicted_identity": "Salman Khan",
+        "reference_index": 2964,
+        "lbph_distance": 59.15962137031658,
+        "decision_score": 60.39264222373706,
+        "winning_distances": [
+          59.15962137031658,
+          59.268586367381815,
+          62.74971893351282
+        ]
+      },
+      {
+        "detection_id": 42,
+        "bbox_xyxy": [
+          2166,
+          612,
+          2216,
+          662
+        ],
+        "neighbors": 25,
+        "label": 111,
+        "predicted_identity": "Kim Go-eun",
+        "reference_index": 1824,
+        "lbph_distance": 54.806388676868934,
+        "decision_score": 60.99473959981492,
+        "winning_distances": [
+          54.806388676868934,
+          63.194336112481515,
+          64.98349401009432
+        ]
+      },
+      {
+        "detection_id": 43,
+        "bbox_xyxy": [
+          1396,
+          538,
+          1446,
+          588
+        ],
+        "neighbors": 8,
+        "label": 47,
+        "predicted_identity": "Denzel Washington",
+        "reference_index": 746,
+        "lbph_distance": 62.225124369679214,
+        "decision_score": 62.87728047631348,
+        "winning_distances": [
+          62.225124369679214,
+          62.46325073443477,
+          63.943466324826446
+        ]
+      },
+      {
+        "detection_id": 44,
+        "bbox_xyxy": [
+          1977,
+          620,
+          2026,
+          669
+        ],
+        "neighbors": 23,
+        "label": 34,
+        "predicted_identity": "Chris Pratt",
+        "reference_index": 618,
+        "lbph_distance": 58.22539964178425,
+        "decision_score": 59.42125333441421,
+        "winning_distances": [
+          58.22539964178425,
+          58.80398071514571,
+          61.234379646312654
+        ]
+      },
+      {
+        "detection_id": 45,
+        "bbox_xyxy": [
+          1724,
+          541,
+          1771,
+          588
+        ],
+        "neighbors": 24,
+        "label": 22,
+        "predicted_identity": "Bhanurekha Ganesan",
+        "reference_index": 395,
+        "lbph_distance": 51.858986826539144,
+        "decision_score": 52.31769698563814,
+        "winning_distances": [
+          51.858986826539144,
+          52.43638216337493,
+          52.65772196700034
+        ]
+      },
+      {
+        "detection_id": 46,
+        "bbox_xyxy": [
+          2064,
+          547,
+          2111,
+          594
+        ],
+        "neighbors": 10,
+        "label": 236,
+        "predicted_identity": "Yoo Joon Sang",
+        "reference_index": 3518,
+        "lbph_distance": 66.46820340305761,
+        "decision_score": 67.8003276952291,
+        "winning_distances": [
+          66.46820340305761,
+          66.98568286667543,
+          69.94709681595424
+        ]
+      },
+      {
+        "detection_id": 47,
+        "bbox_xyxy": [
+          1898,
+          558,
+          1943,
+          603
+        ],
+        "neighbors": 27,
+        "label": 22,
+        "predicted_identity": "Bhanurekha Ganesan",
+        "reference_index": 395,
+        "lbph_distance": 45.946713820124224,
+        "decision_score": 47.068956985679925,
+        "winning_distances": [
+          45.946713820124224,
+          47.23763544168816,
+          48.02252169522738
+        ]
+      },
+      {
+        "detection_id": 48,
+        "bbox_xyxy": [
+          1085,
+          551,
+          1130,
+          596
+        ],
+        "neighbors": 24,
+        "label": 91,
+        "predicted_identity": "Jessica Chastain",
+        "reference_index": 1522,
+        "lbph_distance": 51.099840611120044,
+        "decision_score": 56.53891680770324,
+        "winning_distances": [
+          51.099840611120044,
+          58.24997668586278,
+          60.2669331261269
+        ]
+      }
+    ]
+  },
+  {
+    "image": "val_11_classroom_05.png",
+    "width": 2688,
+    "height": 1512,
+    "sha256": "e3b7efeb0bbcffe4f9c8ac2b8580911f32126d4daf0eb118776f727afb28e566",
+    "error": "",
+    "detections": [
+      {
+        "detection_id": 1,
+        "bbox_xyxy": [
+          372,
+          759,
+          573,
+          960
+        ],
+        "neighbors": 59,
+        "label": 130,
+        "predicted_identity": "Lee Byung-hun",
+        "reference_index": 2092,
+        "lbph_distance": 60.89439100428159,
+        "decision_score": 61.241481698968585,
+        "winning_distances": [
+          60.89439100428159,
+          61.3476150992257,
+          61.482438993398446
+        ]
+      },
+      {
+        "detection_id": 2,
+        "bbox_xyxy": [
+          1918,
+          744,
+          2102,
+          928
+        ],
+        "neighbors": 41,
+        "label": 69,
+        "predicted_identity": "Harrison Ford",
+        "reference_index": 1153,
+        "lbph_distance": 61.14385195489784,
+        "decision_score": 62.288651689158996,
+        "winning_distances": [
+          61.14385195489784,
+          61.95424073243405,
+          63.767862380145104
+        ]
+      },
+      {
+        "detection_id": 3,
+        "bbox_xyxy": [
+          1162,
+          785,
+          1331,
+          954
+        ],
+        "neighbors": 40,
+        "label": 218,
+        "predicted_identity": "Tamannaah Bhatia",
+        "reference_index": 3345,
+        "lbph_distance": 50.18829452227821,
+        "decision_score": 50.78293490253899,
+        "winning_distances": [
+          50.18829452227821,
+          50.605239279622865,
+          51.5552709057159
+        ]
+      },
+      {
+        "detection_id": 4,
+        "bbox_xyxy": [
+          1696,
+          1115,
+          1842,
+          1261
+        ],
+        "neighbors": 11,
+        "label": 233,
+        "predicted_identity": "William Shatner",
+        "reference_index": 3502,
+        "lbph_distance": 71.13764248189179,
+        "decision_score": 72.779604125843,
+        "winning_distances": [
+          71.13764248189179,
+          72.95537654855194,
+          74.2457933470853
+        ]
+      },
+      {
+        "detection_id": 5,
+        "bbox_xyxy": [
+          2283,
+          577,
+          2413,
+          707
+        ],
+        "neighbors": 37,
+        "label": 39,
+        "predicted_identity": "Chun Ho Jin",
+        "reference_index": 653,
+        "lbph_distance": 62.603807365235255,
+        "decision_score": 65.19533361624974,
+        "winning_distances": [
+          62.603807365235255,
+          65.47897614736662,
+          67.50321733614734
+        ]
+      },
+      {
+        "detection_id": 6,
+        "bbox_xyxy": [
+          1518,
+          590,
+          1645,
+          717
+        ],
+        "neighbors": 83,
+        "label": 100,
+        "predicted_identity": "Julia Roberts",
+        "reference_index": 1623,
+        "lbph_distance": 51.18200729253273,
+        "decision_score": 52.52322626572694,
+        "winning_distances": [
+          51.18200729253273,
+          51.6955047484354,
+          54.69216675621267
+        ]
+      },
+      {
+        "detection_id": 7,
+        "bbox_xyxy": [
+          251,
+          494,
+          358,
+          601
+        ],
+        "neighbors": 73,
+        "label": 203,
+        "predicted_identity": "Shah Rukh Khan",
+        "reference_index": 3139,
+        "lbph_distance": 58.498489693830855,
+        "decision_score": 60.883714621842195,
+        "winning_distances": [
+          58.498489693830855,
+          59.4310666668854,
+          64.72158750481034
+        ]
+      },
+      {
+        "detection_id": 8,
+        "bbox_xyxy": [
+          1095,
+          477,
+          1202,
+          584
+        ],
+        "neighbors": 62,
+        "label": 14,
+        "predicted_identity": "Anne Hathaway",
+        "reference_index": 291,
+        "lbph_distance": 56.25587534330016,
+        "decision_score": 58.01270472350208,
+        "winning_distances": [
+          56.25587534330016,
+          57.986560270067976,
+          59.795678557138096
+        ]
+      },
+      {
+        "detection_id": 9,
+        "bbox_xyxy": [
+          1815,
+          471,
+          1916,
+          572
+        ],
+        "neighbors": 45,
+        "label": 218,
+        "predicted_identity": "Tamannaah Bhatia",
+        "reference_index": 3342,
+        "lbph_distance": 56.30930849251638,
+        "decision_score": 57.71934283180237,
+        "winning_distances": [
+          56.30930849251638,
+          58.06331164718759,
+          58.78540835570314
+        ]
+      },
+      {
+        "detection_id": 10,
+        "bbox_xyxy": [
+          1397,
+          520,
+          1491,
+          614
+        ],
+        "neighbors": 83,
+        "label": 184,
+        "predicted_identity": "Robert De Niro",
+        "reference_index": 2904,
+        "lbph_distance": 55.79110262163388,
+        "decision_score": 56.470959802387945,
+        "winning_distances": [
+          55.79110262163388,
+          56.50049752218284,
+          57.12127926334711
+        ]
+      },
+      {
+        "detection_id": 11,
+        "bbox_xyxy": [
+          948,
+          439,
+          1031,
+          522
+        ],
+        "neighbors": 50,
+        "label": 119,
+        "predicted_identity": "Kim Soo Hyun",
+        "reference_index": 1934,
+        "lbph_distance": 58.39344419023338,
+        "decision_score": 60.2705934404971,
+        "winning_distances": [
+          58.39344419023338,
+          60.84575482788576,
+          61.572581303372175
+        ]
+      },
+      {
+        "detection_id": 12,
+        "bbox_xyxy": [
+          2075,
+          441,
+          2158,
+          524
+        ],
+        "neighbors": 44,
+        "label": 120,
+        "predicted_identity": "Kim Tae-ri",
+        "reference_index": 1961,
+        "lbph_distance": 50.960200483573445,
+        "decision_score": 59.86355104106366,
+        "winning_distances": [
+          50.960200483573445,
+          64.00255770117623,
+          64.6278949384413
+        ]
+      },
+      {
+        "detection_id": 13,
+        "bbox_xyxy": [
+          1641,
+          441,
+          1722,
+          522
+        ],
+        "neighbors": 13,
+        "label": 69,
+        "predicted_identity": "Harrison Ford",
+        "reference_index": 1166,
+        "lbph_distance": 63.18857608449459,
+        "decision_score": 64.14485792598668,
+        "winning_distances": [
+          63.18857608449459,
+          63.72557475223053,
+          65.52042294123494
+        ]
+      },
+      {
+        "detection_id": 14,
+        "bbox_xyxy": [
+          1334,
+          450,
+          1413,
+          529
+        ],
+        "neighbors": 92,
+        "label": 8,
+        "predicted_identity": "Andrew Garfield",
+        "reference_index": 142,
+        "lbph_distance": 55.50682112683599,
+        "decision_score": 55.679050911352654,
+        "winning_distances": [
+          55.50682112683599,
+          55.62260623827311,
+          55.907725368948874
+        ]
+      },
+      {
+        "detection_id": 15,
+        "bbox_xyxy": [
+          1470,
+          577,
+          1548,
+          655
+        ],
+        "neighbors": 8,
+        "label": 75,
+        "predicted_identity": "Ian McKellen",
+        "reference_index": 1242,
+        "lbph_distance": 73.27388396110948,
+        "decision_score": 73.3272644627202,
+        "winning_distances": [
+          73.27388396110948,
+          73.31306853391357,
+          73.39484089313754
+        ]
+      },
+      {
+        "detection_id": 16,
+        "bbox_xyxy": [
+          1301,
+          705,
+          1370,
+          774
+        ],
+        "neighbors": 9,
+        "label": 75,
+        "predicted_identity": "Ian McKellen",
+        "reference_index": 1253,
+        "lbph_distance": 70.41591259345358,
+        "decision_score": 71.4155439652368,
+        "winning_distances": [
+          70.41591259345358,
+          71.87932937265839,
+          71.9513899295984
+        ]
+      },
+      {
+        "detection_id": 17,
+        "bbox_xyxy": [
+          610,
+          463,
+          677,
+          530
+        ],
+        "neighbors": 45,
+        "label": 73,
+        "predicted_identity": "Hugh Jackman",
+        "reference_index": 1214,
+        "lbph_distance": 59.25937935898027,
+        "decision_score": 60.534643156698074,
+        "winning_distances": [
+          59.25937935898027,
+          59.911154276772685,
+          62.43339583434127
+        ]
+      }
+    ]
+  },
+  {
+    "image": "val_12_classroom_06.png",
+    "width": 2688,
+    "height": 1512,
+    "sha256": "e2dfc23152ac5100043a127eceb9dc2f685f51ebb1028da26ad1f7f8cf929399",
+    "error": "",
+    "detections": [
+      {
+        "detection_id": 1,
+        "bbox_xyxy": [
+          1248,
+          879,
+          1424,
+          1055
+        ],
+        "neighbors": 50,
+        "label": 92,
+        "predicted_identity": "Jet Li",
+        "reference_index": 1542,
+        "lbph_distance": 61.11227003573835,
+        "decision_score": 64.38046159819368,
+        "winning_distances": [
+          61.11227003573835,
+          65.02860294191593,
+          67.00051181692675
+        ]
+      },
+      {
+        "detection_id": 2,
+        "bbox_xyxy": [
+          591,
+          900,
+          753,
+          1062
+        ],
+        "neighbors": 27,
+        "label": 54,
+        "predicted_identity": "Emma Watson",
+        "reference_index": 852,
+        "lbph_distance": 53.984979423550094,
+        "decision_score": 55.15803019532058,
+        "winning_distances": [
+          53.984979423550094,
+          54.64736458576558,
+          56.841746576646045
+        ]
+      },
+      {
+        "detection_id": 3,
+        "bbox_xyxy": [
+          1845,
+          287,
+          1993,
+          435
+        ],
+        "neighbors": 9,
+        "label": 184,
+        "predicted_identity": "Robert De Niro",
+        "reference_index": 2898,
+        "lbph_distance": 68.44460565094221,
+        "decision_score": 69.20453320857791,
+        "winning_distances": [
+          68.44460565094221,
+          68.86779070508564,
+          70.3012032697059
+        ]
+      },
+      {
+        "detection_id": 4,
+        "bbox_xyxy": [
+          1659,
+          656,
+          1806,
+          803
+        ],
+        "neighbors": 26,
+        "label": 24,
+        "predicted_identity": "Cameron Diaz",
+        "reference_index": 430,
+        "lbph_distance": 69.55798559752944,
+        "decision_score": 70.51901451145825,
+        "winning_distances": [
+          69.55798559752944,
+          70.02794663331758,
+          71.97111130352772
+        ]
+      },
+      {
+        "detection_id": 5,
+        "bbox_xyxy": [
+          885,
+          652,
+          1029,
+          796
+        ],
+        "neighbors": 8,
+        "label": 165,
+        "predicted_identity": "Park Hyung Sik",
+        "reference_index": 2659,
+        "lbph_distance": 65.65455925194465,
+        "decision_score": 67.88864042462721,
+        "winning_distances": [
+          65.65455925194465,
+          68.9973394922331,
+          69.0140225297039
+        ]
+      },
+      {
+        "detection_id": 6,
+        "bbox_xyxy": [
+          1935,
+          945,
+          2076,
+          1086
+        ],
+        "neighbors": 73,
+        "label": 203,
+        "predicted_identity": "Shah Rukh Khan",
+        "reference_index": 3148,
+        "lbph_distance": 52.06950624232418,
+        "decision_score": 53.940128429263645,
+        "winning_distances": [
+          52.06950624232418,
+          54.726477510442294,
+          55.02440153502448
+        ]
+      },
+      {
+        "detection_id": 7,
+        "bbox_xyxy": [
+          342,
+          676,
+          481,
+          815
+        ],
+        "neighbors": 77,
+        "label": 89,
+        "predicted_identity": "Jensen Ackles",
+        "reference_index": 1486,
+        "lbph_distance": 52.62138900739602,
+        "decision_score": 53.95514833849844,
+        "winning_distances": [
+          52.62138900739602,
+          53.88478511834392,
+          55.35927088975538
+        ]
+      },
+      {
+        "detection_id": 8,
+        "bbox_xyxy": [
+          1486,
+          516,
+          1605,
+          635
+        ],
+        "neighbors": 6,
+        "label": 168,
+        "predicted_identity": "Park Shin Yang",
+        "reference_index": 2695,
+        "lbph_distance": 65.26851437783837,
+        "decision_score": 69.13632262763113,
+        "winning_distances": [
+          65.26851437783837,
+          69.83989196106131,
+          72.30056154399372
+        ]
+      },
+      {
+        "detection_id": 9,
+        "bbox_xyxy": [
+          2244,
+          673,
+          2352,
+          781
+        ],
+        "neighbors": 36,
+        "label": 229,
+        "predicted_identity": "Viola Davis",
+        "reference_index": 3445,
+        "lbph_distance": 48.21774553187689,
+        "decision_score": 49.46010129997929,
+        "winning_distances": [
+          48.21774553187689,
+          49.65657362680234,
+          50.505984741258615
+        ]
+      },
+      {
+        "detection_id": 10,
+        "bbox_xyxy": [
+          1931,
+          541,
+          2035,
+          645
+        ],
+        "neighbors": 104,
+        "label": 27,
+        "predicted_identity": "Charlize Theron",
+        "reference_index": 508,
+        "lbph_distance": 46.4872266152808,
+        "decision_score": 59.43911595225586,
+        "winning_distances": [
+          46.4872266152808,
+          65.01160572458454,
+          66.81851551690224
+        ]
+      },
+      {
+        "detection_id": 11,
+        "bbox_xyxy": [
+          653,
+          544,
+          755,
+          646
+        ],
+        "neighbors": 65,
+        "label": 209,
+        "predicted_identity": "Song Joong Ki",
+        "reference_index": 3229,
+        "lbph_distance": 53.56678617908278,
+        "decision_score": 55.20480119597758,
+        "winning_distances": [
+          53.56678617908278,
+          53.78452797688911,
+          58.26308943196084
+        ]
+      },
+      {
+        "detection_id": 12,
+        "bbox_xyxy": [
+          1131,
+          533,
+          1227,
+          629
+        ],
+        "neighbors": 68,
+        "label": 69,
+        "predicted_identity": "Harrison Ford",
+        "reference_index": 1156,
+        "lbph_distance": 54.834092402700875,
+        "decision_score": 56.87101937380649,
+        "winning_distances": [
+          54.834092402700875,
+          55.05912999132252,
+          60.719835727396074
+        ]
+      },
+      {
+        "detection_id": 13,
+        "bbox_xyxy": [
+          2126,
+          448,
+          2217,
+          539
+        ],
+        "neighbors": 31,
+        "label": 138,
+        "predicted_identity": "Lee Min Ho",
+        "reference_index": 2231,
+        "lbph_distance": 59.22529985953378,
+        "decision_score": 60.06606488733501,
+        "winning_distances": [
+          59.22529985953378,
+          59.23446248379644,
+          61.738432318674796
+        ]
+      },
+      {
+        "detection_id": 14,
+        "bbox_xyxy": [
+          926,
+          449,
+          1013,
+          536
+        ],
+        "neighbors": 67,
+        "label": 73,
+        "predicted_identity": "Hugh Jackman",
+        "reference_index": 1214,
+        "lbph_distance": 56.75747147283322,
+        "decision_score": 59.172429756973564,
+        "winning_distances": [
+          56.75747147283322,
+          59.20365765473734,
+          61.55616014335012
+        ]
+      },
+      {
+        "detection_id": 15,
+        "bbox_xyxy": [
+          1727,
+          450,
+          1811,
+          534
+        ],
+        "neighbors": 111,
+        "label": 218,
+        "predicted_identity": "Tamannaah Bhatia",
+        "reference_index": 3343,
+        "lbph_distance": 45.53287242798486,
+        "decision_score": 47.535174403881314,
+        "winning_distances": [
+          45.53287242798486,
+          47.72581886968054,
+          49.34683191397854
+        ]
+      },
+      {
+        "detection_id": 16,
+        "bbox_xyxy": [
+          1325,
+          445,
+          1407,
+          527
+        ],
+        "neighbors": 87,
+        "label": 171,
+        "predicted_identity": "Paul Wesley",
+        "reference_index": 2761,
+        "lbph_distance": 46.65278340348471,
+        "decision_score": 48.34496662025186,
+        "winning_distances": [
+          46.65278340348471,
+          49.14864276839134,
+          49.23347368887954
+        ]
+      },
+      {
+        "detection_id": 17,
+        "bbox_xyxy": [
+          1425,
+          1182,
+          1486,
+          1243
+        ],
+        "neighbors": 9,
+        "label": 184,
+        "predicted_identity": "Robert De Niro",
+        "reference_index": 2904,
+        "lbph_distance": 66.74855591098677,
+        "decision_score": 68.19308146703762,
+        "winning_distances": [
+          66.74855591098677,
+          68.08503263856852,
+          69.74565585155756
+        ]
+      },
+      {
+        "detection_id": 18,
+        "bbox_xyxy": [
+          1261,
+          1150,
+          1316,
+          1205
+        ],
+        "neighbors": 9,
+        "label": 73,
+        "predicted_identity": "Hugh Jackman",
+        "reference_index": 1209,
+        "lbph_distance": 73.86747152178,
+        "decision_score": 74.86554665311697,
+        "winning_distances": [
+          73.86747152178,
+          74.87561222915723,
+          75.85355620841366
+        ]
+      }
+    ]
+  }
+]

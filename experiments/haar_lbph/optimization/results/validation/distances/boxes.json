@@ -1,0 +1,3410 @@
+[
+  {
+    "image": "val_01_classroom_09.png",
+    "width": 2688,
+    "height": 1512,
+    "sha256": "77ebc772cbc95fdeaeb33e95b951893e18e40c3e03f645ae01be4497721ab127",
+    "error": "",
+    "detections": [
+      {
+        "detection_id": 1,
+        "bbox_xyxy": [
+          281,
+          988,
+          380,
+          1087
+        ],
+        "neighbors": 30
+      },
+      {
+        "detection_id": 2,
+        "bbox_xyxy": [
+          603,
+          978,
+          688,
+          1063
+        ],
+        "neighbors": 11
+      },
+      {
+        "detection_id": 3,
+        "bbox_xyxy": [
+          2017,
+          979,
+          2099,
+          1061
+        ],
+        "neighbors": 152
+      },
+      {
+        "detection_id": 4,
+        "bbox_xyxy": [
+          894,
+          969,
+          976,
+          1051
+        ],
+        "neighbors": 64
+      },
+      {
+        "detection_id": 5,
+        "bbox_xyxy": [
+          1452,
+          964,
+          1531,
+          1043
+        ],
+        "neighbors": 50
+      },
+      {
+        "detection_id": 6,
+        "bbox_xyxy": [
+          1725,
+          971,
+          1803,
+          1049
+        ],
+        "neighbors": 20
+      },
+      {
+        "detection_id": 7,
+        "bbox_xyxy": [
+          1171,
+          971,
+          1248,
+          1048
+        ],
+        "neighbors": 80
+      },
+      {
+        "detection_id": 8,
+        "bbox_xyxy": [
+          2420,
+          848,
+          2490,
+          918
+        ],
+        "neighbors": 71
+      },
+      {
+        "detection_id": 9,
+        "bbox_xyxy": [
+          1666,
+          829,
+          1736,
+          899
+        ],
+        "neighbors": 13
+      },
+      {
+        "detection_id": 10,
+        "bbox_xyxy": [
+          485,
+          842,
+          554,
+          911
+        ],
+        "neighbors": 100
+      },
+      {
+        "detection_id": 11,
+        "bbox_xyxy": [
+          233,
+          846,
+          300,
+          913
+        ],
+        "neighbors": 57
+      },
+      {
+        "detection_id": 12,
+        "bbox_xyxy": [
+          2174,
+          847,
+          2239,
+          912
+        ],
+        "neighbors": 119
+      },
+      {
+        "detection_id": 13,
+        "bbox_xyxy": [
+          1201,
+          828,
+          1266,
+          893
+        ],
+        "neighbors": 32
+      },
+      {
+        "detection_id": 14,
+        "bbox_xyxy": [
+          741,
+          837,
+          803,
+          899
+        ],
+        "neighbors": 73
+      },
+      {
+        "detection_id": 15,
+        "bbox_xyxy": [
+          977,
+          832,
+          1039,
+          894
+        ],
+        "neighbors": 60
+      },
+      {
+        "detection_id": 16,
+        "bbox_xyxy": [
+          1428,
+          830,
+          1489,
+          891
+        ],
+        "neighbors": 127
+      },
+      {
+        "detection_id": 17,
+        "bbox_xyxy": [
+          2197,
+          731,
+          2257,
+          791
+        ],
+        "neighbors": 99
+      },
+      {
+        "detection_id": 18,
+        "bbox_xyxy": [
+          1995,
+          730,
+          2053,
+          788
+        ],
+        "neighbors": 81
+      },
+      {
+        "detection_id": 19,
+        "bbox_xyxy": [
+          1408,
+          719,
+          1464,
+          775
+        ],
+        "neighbors": 87
+      },
+      {
+        "detection_id": 20,
+        "bbox_xyxy": [
+          1789,
+          723,
+          1845,
+          779
+        ],
+        "neighbors": 44
+      },
+      {
+        "detection_id": 21,
+        "bbox_xyxy": [
+          1911,
+          841,
+          1967,
+          897
+        ],
+        "neighbors": 28
+      },
+      {
+        "detection_id": 22,
+        "bbox_xyxy": [
+          1037,
+          721,
+          1093,
+          777
+        ],
+        "neighbors": 26
+      },
+      {
+        "detection_id": 23,
+        "bbox_xyxy": [
+          438,
+          733,
+          493,
+          788
+        ],
+        "neighbors": 39
+      },
+      {
+        "detection_id": 24,
+        "bbox_xyxy": [
+          645,
+          723,
+          700,
+          778
+        ],
+        "neighbors": 6
+      },
+      {
+        "detection_id": 25,
+        "bbox_xyxy": [
+          1603,
+          732,
+          1656,
+          785
+        ],
+        "neighbors": 40
+      },
+      {
+        "detection_id": 26,
+        "bbox_xyxy": [
+          855,
+          727,
+          908,
+          780
+        ],
+        "neighbors": 31
+      },
+      {
+        "detection_id": 27,
+        "bbox_xyxy": [
+          396,
+          646,
+          448,
+          698
+        ],
+        "neighbors": 35
+      },
+      {
+        "detection_id": 28,
+        "bbox_xyxy": [
+          1230,
+          725,
+          1280,
+          775
+        ],
+        "neighbors": 36
+      },
+      {
+        "detection_id": 29,
+        "bbox_xyxy": [
+          2271,
+          646,
+          2320,
+          695
+        ],
+        "neighbors": 31
+      },
+      {
+        "detection_id": 30,
+        "bbox_xyxy": [
+          573,
+          648,
+          621,
+          696
+        ],
+        "neighbors": 39
+      },
+      {
+        "detection_id": 31,
+        "bbox_xyxy": [
+          2084,
+          648,
+          2132,
+          696
+        ],
+        "neighbors": 22
+      },
+      {
+        "detection_id": 32,
+        "bbox_xyxy": [
+          1829,
+          589,
+          1876,
+          636
+        ],
+        "neighbors": 22
+      },
+      {
+        "detection_id": 33,
+        "bbox_xyxy": [
+          750,
+          657,
+          797,
+          704
+        ],
+        "neighbors": 13
+      },
+      {
+        "detection_id": 34,
+        "bbox_xyxy": [
+          671,
+          588,
+          717,
+          634
+        ],
+        "neighbors": 30
+      },
+      {
+        "detection_id": 35,
+        "bbox_xyxy": [
+          1246,
+          653,
+          1291,
+          698
+        ],
+        "neighbors": 38
+      },
+      {
+        "detection_id": 36,
+        "bbox_xyxy": [
+          1085,
+          650,
+          1130,
+          695
+        ],
+        "neighbors": 27
+      },
+      {
+        "detection_id": 37,
+        "bbox_xyxy": [
+          921,
+          650,
+          966,
+          695
+        ],
+        "neighbors": 26
+      },
+      {
+        "detection_id": 38,
+        "bbox_xyxy": [
+          1563,
+          654,
+          1608,
+          699
+        ],
+        "neighbors": 17
+      },
+      {
+        "detection_id": 39,
+        "bbox_xyxy": [
+          1400,
+          652,
+          1444,
+          696
+        ],
+        "neighbors": 33
+      },
+      {
+        "detection_id": 40,
+        "bbox_xyxy": [
+          1905,
+          651,
+          1948,
+          694
+        ],
+        "neighbors": 35
+      },
+      {
+        "detection_id": 41,
+        "bbox_xyxy": [
+          1397,
+          593,
+          1439,
+          635
+        ],
+        "neighbors": 20
+      },
+      {
+        "detection_id": 42,
+        "bbox_xyxy": [
+          1733,
+          656,
+          1773,
+          696
+        ],
+        "neighbors": 21
+      },
+      {
+        "detection_id": 43,
+        "bbox_xyxy": [
+          1684,
+          589,
+          1724,
+          629
+        ],
+        "neighbors": 8
+      },
+      {
+        "detection_id": 44,
+        "bbox_xyxy": [
+          1990,
+          597,
+          2029,
+          636
+        ],
+        "neighbors": 30
+      },
+      {
+        "detection_id": 45,
+        "bbox_xyxy": [
+          1537,
+          596,
+          1575,
+          634
+        ],
+        "neighbors": 26
+      },
+      {
+        "detection_id": 46,
+        "bbox_xyxy": [
+          824,
+          597,
+          860,
+          633
+        ],
+        "neighbors": 25
+      },
+      {
+        "detection_id": 47,
+        "bbox_xyxy": [
+          1122,
+          598,
+          1157,
+          633
+        ],
+        "neighbors": 24
+      },
+      {
+        "detection_id": 48,
+        "bbox_xyxy": [
+          743,
+          545,
+          777,
+          579
+        ],
+        "neighbors": 10
+      },
+      {
+        "detection_id": 49,
+        "bbox_xyxy": [
+          1394,
+          547,
+          1427,
+          580
+        ],
+        "neighbors": 15
+      },
+      {
+        "detection_id": 50,
+        "bbox_xyxy": [
+          1141,
+          551,
+          1173,
+          583
+        ],
+        "neighbors": 30
+      },
+      {
+        "detection_id": 51,
+        "bbox_xyxy": [
+          1632,
+          554,
+          1664,
+          586
+        ],
+        "neighbors": 19
+      },
+      {
+        "detection_id": 52,
+        "bbox_xyxy": [
+          1513,
+          556,
+          1544,
+          587
+        ],
+        "neighbors": 27
+      },
+      {
+        "detection_id": 53,
+        "bbox_xyxy": [
+          1381,
+          511,
+          1412,
+          542
+        ],
+        "neighbors": 12
+      },
+      {
+        "detection_id": 54,
+        "bbox_xyxy": [
+          1270,
+          554,
+          1299,
+          583
+        ],
+        "neighbors": 18
+      },
+      {
+        "detection_id": 55,
+        "bbox_xyxy": [
+          1270,
+          509,
+          1299,
+          538
+        ],
+        "neighbors": 16
+      }
+    ]
+  },
+  {
+    "image": "val_02_classroom_12.png",
+    "width": 2688,
+    "height": 1512,
+    "sha256": "fb88ca5525d68fede81b030df558379bf6f0b0c80a7b949e3d16dc996155f805",
+    "error": "",
+    "detections": [
+      {
+        "detection_id": 1,
+        "bbox_xyxy": [
+          1745,
+          944,
+          1831,
+          1030
+        ],
+        "neighbors": 104
+      },
+      {
+        "detection_id": 2,
+        "bbox_xyxy": [
+          567,
+          957,
+          653,
+          1043
+        ],
+        "neighbors": 37
+      },
+      {
+        "detection_id": 3,
+        "bbox_xyxy": [
+          1160,
+          917,
+          1245,
+          1002
+        ],
+        "neighbors": 13
+      },
+      {
+        "detection_id": 4,
+        "bbox_xyxy": [
+          684,
+          781,
+          767,
+          864
+        ],
+        "neighbors": 33
+      },
+      {
+        "detection_id": 5,
+        "bbox_xyxy": [
+          280,
+          929,
+          362,
+          1011
+        ],
+        "neighbors": 55
+      },
+      {
+        "detection_id": 6,
+        "bbox_xyxy": [
+          2346,
+          965,
+          2427,
+          1046
+        ],
+        "neighbors": 49
+      },
+      {
+        "detection_id": 7,
+        "bbox_xyxy": [
+          1455,
+          951,
+          1536,
+          1032
+        ],
+        "neighbors": 43
+      },
+      {
+        "detection_id": 8,
+        "bbox_xyxy": [
+          882,
+          942,
+          962,
+          1022
+        ],
+        "neighbors": 44
+      },
+      {
+        "detection_id": 9,
+        "bbox_xyxy": [
+          1931,
+          800,
+          2003,
+          872
+        ],
+        "neighbors": 18
+      },
+      {
+        "detection_id": 10,
+        "bbox_xyxy": [
+          994,
+          681,
+          1065,
+          752
+        ],
+        "neighbors": 38
+      },
+      {
+        "detection_id": 11,
+        "bbox_xyxy": [
+          949,
+          789,
+          1019,
+          859
+        ],
+        "neighbors": 98
+      },
+      {
+        "detection_id": 12,
+        "bbox_xyxy": [
+          435,
+          814,
+          504,
+          883
+        ],
+        "neighbors": 53
+      },
+      {
+        "detection_id": 13,
+        "bbox_xyxy": [
+          1686,
+          791,
+          1755,
+          860
+        ],
+        "neighbors": 34
+      },
+      {
+        "detection_id": 14,
+        "bbox_xyxy": [
+          2056,
+          977,
+          2125,
+          1046
+        ],
+        "neighbors": 26
+      },
+      {
+        "detection_id": 15,
+        "bbox_xyxy": [
+          1630,
+          681,
+          1697,
+          748
+        ],
+        "neighbors": 81
+      },
+      {
+        "detection_id": 16,
+        "bbox_xyxy": [
+          2290,
+          683,
+          2356,
+          749
+        ],
+        "neighbors": 56
+      },
+      {
+        "detection_id": 17,
+        "bbox_xyxy": [
+          172,
+          793,
+          238,
+          859
+        ],
+        "neighbors": 26
+      },
+      {
+        "detection_id": 18,
+        "bbox_xyxy": [
+          504,
+          1278,
+          570,
+          1344
+        ],
+        "neighbors": 11
+      },
+      {
+        "detection_id": 19,
+        "bbox_xyxy": [
+          569,
+          679,
+          634,
+          744
+        ],
+        "neighbors": 110
+      },
+      {
+        "detection_id": 20,
+        "bbox_xyxy": [
+          2190,
+          799,
+          2255,
+          864
+        ],
+        "neighbors": 81
+      },
+      {
+        "detection_id": 21,
+        "bbox_xyxy": [
+          1189,
+          779,
+          1254,
+          844
+        ],
+        "neighbors": 42
+      },
+      {
+        "detection_id": 22,
+        "bbox_xyxy": [
+          2461,
+          818,
+          2526,
+          883
+        ],
+        "neighbors": 17
+      },
+      {
+        "detection_id": 23,
+        "bbox_xyxy": [
+          1764,
+          599,
+          1829,
+          664
+        ],
+        "neighbors": 15
+      },
+      {
+        "detection_id": 24,
+        "bbox_xyxy": [
+          1430,
+          807,
+          1494,
+          871
+        ],
+        "neighbors": 24
+      },
+      {
+        "detection_id": 25,
+        "bbox_xyxy": [
+          2065,
+          683,
+          2128,
+          746
+        ],
+        "neighbors": 85
+      },
+      {
+        "detection_id": 26,
+        "bbox_xyxy": [
+          778,
+          674,
+          841,
+          737
+        ],
+        "neighbors": 34
+      },
+      {
+        "detection_id": 27,
+        "bbox_xyxy": [
+          1420,
+          678,
+          1482,
+          740
+        ],
+        "neighbors": 54
+      },
+      {
+        "detection_id": 28,
+        "bbox_xyxy": [
+          355,
+          688,
+          416,
+          749
+        ],
+        "neighbors": 61
+      },
+      {
+        "detection_id": 29,
+        "bbox_xyxy": [
+          1210,
+          685,
+          1271,
+          746
+        ],
+        "neighbors": 49
+      },
+      {
+        "detection_id": 30,
+        "bbox_xyxy": [
+          1596,
+          607,
+          1655,
+          666
+        ],
+        "neighbors": 71
+      },
+      {
+        "detection_id": 31,
+        "bbox_xyxy": [
+          1844,
+          679,
+          1902,
+          737
+        ],
+        "neighbors": 10
+      },
+      {
+        "detection_id": 32,
+        "bbox_xyxy": [
+          665,
+          609,
+          721,
+          665
+        ],
+        "neighbors": 92
+      },
+      {
+        "detection_id": 33,
+        "bbox_xyxy": [
+          856,
+          605,
+          911,
+          660
+        ],
+        "neighbors": 51
+      },
+      {
+        "detection_id": 34,
+        "bbox_xyxy": [
+          1394,
+          537,
+          1449,
+          592
+        ],
+        "neighbors": 28
+      },
+      {
+        "detection_id": 35,
+        "bbox_xyxy": [
+          2060,
+          545,
+          2112,
+          597
+        ],
+        "neighbors": 56
+      },
+      {
+        "detection_id": 36,
+        "bbox_xyxy": [
+          2167,
+          611,
+          2219,
+          663
+        ],
+        "neighbors": 37
+      },
+      {
+        "detection_id": 37,
+        "bbox_xyxy": [
+          917,
+          541,
+          969,
+          593
+        ],
+        "neighbors": 36
+      },
+      {
+        "detection_id": 38,
+        "bbox_xyxy": [
+          1407,
+          606,
+          1459,
+          658
+        ],
+        "neighbors": 30
+      },
+      {
+        "detection_id": 39,
+        "bbox_xyxy": [
+          1148,
+          789,
+          1200,
+          841
+        ],
+        "neighbors": 6
+      },
+      {
+        "detection_id": 40,
+        "bbox_xyxy": [
+          750,
+          549,
+          801,
+          600
+        ],
+        "neighbors": 24
+      },
+      {
+        "detection_id": 41,
+        "bbox_xyxy": [
+          1046,
+          608,
+          1097,
+          659
+        ],
+        "neighbors": 11
+      },
+      {
+        "detection_id": 42,
+        "bbox_xyxy": [
+          1978,
+          620,
+          2028,
+          670
+        ],
+        "neighbors": 23
+      },
+      {
+        "detection_id": 43,
+        "bbox_xyxy": [
+          1723,
+          541,
+          1773,
+          591
+        ],
+        "neighbors": 11
+      },
+      {
+        "detection_id": 44,
+        "bbox_xyxy": [
+          1247,
+          545,
+          1296,
+          594
+        ],
+        "neighbors": 46
+      },
+      {
+        "detection_id": 45,
+        "bbox_xyxy": [
+          582,
+          544,
+          630,
+          592
+        ],
+        "neighbors": 24
+      },
+      {
+        "detection_id": 46,
+        "bbox_xyxy": [
+          1084,
+          551,
+          1131,
+          598
+        ],
+        "neighbors": 58
+      },
+      {
+        "detection_id": 47,
+        "bbox_xyxy": [
+          1898,
+          556,
+          1945,
+          603
+        ],
+        "neighbors": 17
+      },
+      {
+        "detection_id": 48,
+        "bbox_xyxy": [
+          1463,
+          627,
+          1490,
+          654
+        ],
+        "neighbors": 6
+      }
+    ]
+  },
+  {
+    "image": "val_03_classroom_08.png",
+    "width": 2688,
+    "height": 1512,
+    "sha256": "c6825c38a4ea9d410f5eb8d7b2e2d99c4a907ee3fbc6459c7842e4a535990e2b",
+    "error": "",
+    "detections": [
+      {
+        "detection_id": 1,
+        "bbox_xyxy": [
+          497,
+          976,
+          665,
+          1144
+        ],
+        "neighbors": 11
+      },
+      {
+        "detection_id": 2,
+        "bbox_xyxy": [
+          1794,
+          893,
+          1926,
+          1025
+        ],
+        "neighbors": 72
+      },
+      {
+        "detection_id": 3,
+        "bbox_xyxy": [
+          2184,
+          897,
+          2310,
+          1023
+        ],
+        "neighbors": 27
+      },
+      {
+        "detection_id": 4,
+        "bbox_xyxy": [
+          682,
+          1227,
+          805,
+          1350
+        ],
+        "neighbors": 13
+      },
+      {
+        "detection_id": 5,
+        "bbox_xyxy": [
+          1411,
+          907,
+          1531,
+          1027
+        ],
+        "neighbors": 102
+      },
+      {
+        "detection_id": 6,
+        "bbox_xyxy": [
+          297,
+          749,
+          403,
+          855
+        ],
+        "neighbors": 37
+      },
+      {
+        "detection_id": 7,
+        "bbox_xyxy": [
+          1990,
+          718,
+          2086,
+          814
+        ],
+        "neighbors": 58
+      },
+      {
+        "detection_id": 8,
+        "bbox_xyxy": [
+          1259,
+          728,
+          1351,
+          820
+        ],
+        "neighbors": 74
+      },
+      {
+        "detection_id": 9,
+        "bbox_xyxy": [
+          604,
+          604,
+          694,
+          694
+        ],
+        "neighbors": 31
+      },
+      {
+        "detection_id": 10,
+        "bbox_xyxy": [
+          1592,
+          721,
+          1679,
+          808
+        ],
+        "neighbors": 79
+      },
+      {
+        "detection_id": 11,
+        "bbox_xyxy": [
+          825,
+          777,
+          907,
+          859
+        ],
+        "neighbors": 72
+      },
+      {
+        "detection_id": 12,
+        "bbox_xyxy": [
+          1602,
+          589,
+          1680,
+          667
+        ],
+        "neighbors": 76
+      },
+      {
+        "detection_id": 13,
+        "bbox_xyxy": [
+          2089,
+          589,
+          2164,
+          664
+        ],
+        "neighbors": 134
+      },
+      {
+        "detection_id": 14,
+        "bbox_xyxy": [
+          1100,
+          598,
+          1175,
+          673
+        ],
+        "neighbors": 66
+      },
+      {
+        "detection_id": 15,
+        "bbox_xyxy": [
+          1859,
+          492,
+          1930,
+          563
+        ],
+        "neighbors": 58
+      },
+      {
+        "detection_id": 16,
+        "bbox_xyxy": [
+          978,
+          510,
+          1048,
+          580
+        ],
+        "neighbors": 73
+      },
+      {
+        "detection_id": 17,
+        "bbox_xyxy": [
+          876,
+          609,
+          946,
+          679
+        ],
+        "neighbors": 16
+      },
+      {
+        "detection_id": 18,
+        "bbox_xyxy": [
+          419,
+          510,
+          488,
+          579
+        ],
+        "neighbors": 148
+      },
+      {
+        "detection_id": 19,
+        "bbox_xyxy": [
+          205,
+          437,
+          274,
+          506
+        ],
+        "neighbors": 99
+      },
+      {
+        "detection_id": 20,
+        "bbox_xyxy": [
+          759,
+          508,
+          828,
+          577
+        ],
+        "neighbors": 96
+      },
+      {
+        "detection_id": 21,
+        "bbox_xyxy": [
+          1206,
+          519,
+          1271,
+          584
+        ],
+        "neighbors": 68
+      },
+      {
+        "detection_id": 22,
+        "bbox_xyxy": [
+          2290,
+          520,
+          2354,
+          584
+        ],
+        "neighbors": 135
+      },
+      {
+        "detection_id": 23,
+        "bbox_xyxy": [
+          1398,
+          510,
+          1460,
+          572
+        ],
+        "neighbors": 25
+      },
+      {
+        "detection_id": 24,
+        "bbox_xyxy": [
+          2030,
+          448,
+          2090,
+          508
+        ],
+        "neighbors": 99
+      },
+      {
+        "detection_id": 25,
+        "bbox_xyxy": [
+          860,
+          592,
+          920,
+          652
+        ],
+        "neighbors": 6
+      },
+      {
+        "detection_id": 26,
+        "bbox_xyxy": [
+          600,
+          445,
+          659,
+          504
+        ],
+        "neighbors": 68
+      },
+      {
+        "detection_id": 27,
+        "bbox_xyxy": [
+          1525,
+          453,
+          1583,
+          511
+        ],
+        "neighbors": 62
+      },
+      {
+        "detection_id": 28,
+        "bbox_xyxy": [
+          1715,
+          458,
+          1772,
+          515
+        ],
+        "neighbors": 100
+      },
+      {
+        "detection_id": 29,
+        "bbox_xyxy": [
+          1072,
+          452,
+          1129,
+          509
+        ],
+        "neighbors": 41
+      },
+      {
+        "detection_id": 30,
+        "bbox_xyxy": [
+          984,
+          616,
+          1036,
+          668
+        ],
+        "neighbors": 8
+      }
+    ]
+  },
+  {
+    "image": "val_04_classroom_05.png",
+    "width": 2688,
+    "height": 1512,
+    "sha256": "cf15203a5ce61d6c8e9dbc23f5f948c2c02c4000f29c0ea5b465115a67acfcda",
+    "error": "",
+    "detections": [
+      {
+        "detection_id": 1,
+        "bbox_xyxy": [
+          367,
+          764,
+          571,
+          968
+        ],
+        "neighbors": 68
+      },
+      {
+        "detection_id": 2,
+        "bbox_xyxy": [
+          1923,
+          745,
+          2104,
+          926
+        ],
+        "neighbors": 70
+      },
+      {
+        "detection_id": 3,
+        "bbox_xyxy": [
+          1152,
+          781,
+          1331,
+          960
+        ],
+        "neighbors": 111
+      },
+      {
+        "detection_id": 4,
+        "bbox_xyxy": [
+          1693,
+          1112,
+          1846,
+          1265
+        ],
+        "neighbors": 9
+      },
+      {
+        "detection_id": 5,
+        "bbox_xyxy": [
+          2281,
+          575,
+          2417,
+          711
+        ],
+        "neighbors": 59
+      },
+      {
+        "detection_id": 6,
+        "bbox_xyxy": [
+          785,
+          589,
+          910,
+          714
+        ],
+        "neighbors": 27
+      },
+      {
+        "detection_id": 7,
+        "bbox_xyxy": [
+          1522,
+          591,
+          1640,
+          709
+        ],
+        "neighbors": 64
+      },
+      {
+        "detection_id": 8,
+        "bbox_xyxy": [
+          254,
+          494,
+          363,
+          603
+        ],
+        "neighbors": 85
+      },
+      {
+        "detection_id": 9,
+        "bbox_xyxy": [
+          1094,
+          477,
+          1201,
+          584
+        ],
+        "neighbors": 76
+      },
+      {
+        "detection_id": 10,
+        "bbox_xyxy": [
+          1812,
+          470,
+          1916,
+          574
+        ],
+        "neighbors": 99
+      },
+      {
+        "detection_id": 11,
+        "bbox_xyxy": [
+          1394,
+          517,
+          1494,
+          617
+        ],
+        "neighbors": 83
+      },
+      {
+        "detection_id": 12,
+        "bbox_xyxy": [
+          2071,
+          442,
+          2154,
+          525
+        ],
+        "neighbors": 45
+      },
+      {
+        "detection_id": 13,
+        "bbox_xyxy": [
+          950,
+          440,
+          1029,
+          519
+        ],
+        "neighbors": 88
+      },
+      {
+        "detection_id": 14,
+        "bbox_xyxy": [
+          1642,
+          440,
+          1721,
+          519
+        ],
+        "neighbors": 25
+      },
+      {
+        "detection_id": 15,
+        "bbox_xyxy": [
+          1337,
+          453,
+          1409,
+          525
+        ],
+        "neighbors": 57
+      },
+      {
+        "detection_id": 16,
+        "bbox_xyxy": [
+          607,
+          461,
+          677,
+          531
+        ],
+        "neighbors": 46
+      },
+      {
+        "detection_id": 17,
+        "bbox_xyxy": [
+          1302,
+          705,
+          1370,
+          773
+        ],
+        "neighbors": 8
+      },
+      {
+        "detection_id": 18,
+        "bbox_xyxy": [
+          2147,
+          1442,
+          2203,
+          1498
+        ],
+        "neighbors": 6
+      }
+    ]
+  },
+  {
+    "image": "val_05_classroom_06.png",
+    "width": 2688,
+    "height": 1512,
+    "sha256": "beb14b00115fd1a90161d9ac1a971a536ca142df2e52fcd22dca7d8df547ce62",
+    "error": "",
+    "detections": [
+      {
+        "detection_id": 1,
+        "bbox_xyxy": [
+          1243,
+          871,
+          1438,
+          1066
+        ],
+        "neighbors": 16
+      },
+      {
+        "detection_id": 2,
+        "bbox_xyxy": [
+          591,
+          904,
+          741,
+          1054
+        ],
+        "neighbors": 48
+      },
+      {
+        "detection_id": 3,
+        "bbox_xyxy": [
+          1936,
+          946,
+          2073,
+          1083
+        ],
+        "neighbors": 74
+      },
+      {
+        "detection_id": 4,
+        "bbox_xyxy": [
+          2228,
+          660,
+          2364,
+          796
+        ],
+        "neighbors": 112
+      },
+      {
+        "detection_id": 5,
+        "bbox_xyxy": [
+          344,
+          681,
+          478,
+          815
+        ],
+        "neighbors": 36
+      },
+      {
+        "detection_id": 6,
+        "bbox_xyxy": [
+          891,
+          660,
+          1022,
+          791
+        ],
+        "neighbors": 94
+      },
+      {
+        "detection_id": 7,
+        "bbox_xyxy": [
+          1658,
+          665,
+          1783,
+          790
+        ],
+        "neighbors": 80
+      },
+      {
+        "detection_id": 8,
+        "bbox_xyxy": [
+          654,
+          543,
+          755,
+          644
+        ],
+        "neighbors": 63
+      },
+      {
+        "detection_id": 9,
+        "bbox_xyxy": [
+          1496,
+          524,
+          1597,
+          625
+        ],
+        "neighbors": 30
+      },
+      {
+        "detection_id": 10,
+        "bbox_xyxy": [
+          1935,
+          543,
+          2033,
+          641
+        ],
+        "neighbors": 118
+      },
+      {
+        "detection_id": 11,
+        "bbox_xyxy": [
+          1128,
+          534,
+          1226,
+          632
+        ],
+        "neighbors": 50
+      },
+      {
+        "detection_id": 12,
+        "bbox_xyxy": [
+          1721,
+          444,
+          1814,
+          537
+        ],
+        "neighbors": 32
+      },
+      {
+        "detection_id": 13,
+        "bbox_xyxy": [
+          926,
+          448,
+          1015,
+          537
+        ],
+        "neighbors": 45
+      },
+      {
+        "detection_id": 14,
+        "bbox_xyxy": [
+          2133,
+          452,
+          2214,
+          533
+        ],
+        "neighbors": 19
+      },
+      {
+        "detection_id": 15,
+        "bbox_xyxy": [
+          1325,
+          446,
+          1405,
+          526
+        ],
+        "neighbors": 17
+      },
+      {
+        "detection_id": 16,
+        "bbox_xyxy": [
+          1424,
+          1182,
+          1485,
+          1243
+        ],
+        "neighbors": 10
+      },
+      {
+        "detection_id": 17,
+        "bbox_xyxy": [
+          1262,
+          1151,
+          1315,
+          1204
+        ],
+        "neighbors": 8
+      }
+    ]
+  },
+  {
+    "image": "val_06_classroom_02.png",
+    "width": 1344,
+    "height": 756,
+    "sha256": "4d5414cda5a0fce2e14060ae583be5f6057fb409faf6c76553e7810f104affa0",
+    "error": "",
+    "detections": [
+      {
+        "detection_id": 1,
+        "bbox_xyxy": [
+          186,
+          384,
+          282,
+          480
+        ],
+        "neighbors": 75
+      },
+      {
+        "detection_id": 2,
+        "bbox_xyxy": [
+          956,
+          371,
+          1052,
+          467
+        ],
+        "neighbors": 11
+      },
+      {
+        "detection_id": 3,
+        "bbox_xyxy": [
+          580,
+          391,
+          664,
+          475
+        ],
+        "neighbors": 64
+      },
+      {
+        "detection_id": 4,
+        "bbox_xyxy": [
+          846,
+          560,
+          918,
+          632
+        ],
+        "neighbors": 9
+      },
+      {
+        "detection_id": 5,
+        "bbox_xyxy": [
+          1140,
+          287,
+          1208,
+          355
+        ],
+        "neighbors": 24
+      },
+      {
+        "detection_id": 6,
+        "bbox_xyxy": [
+          392,
+          292,
+          458,
+          358
+        ],
+        "neighbors": 13
+      },
+      {
+        "detection_id": 7,
+        "bbox_xyxy": [
+          760,
+          293,
+          823,
+          356
+        ],
+        "neighbors": 97
+      },
+      {
+        "detection_id": 8,
+        "bbox_xyxy": [
+          589,
+          482,
+          647,
+          540
+        ],
+        "neighbors": 6
+      },
+      {
+        "detection_id": 9,
+        "bbox_xyxy": [
+          904,
+          232,
+          961,
+          289
+        ],
+        "neighbors": 57
+      },
+      {
+        "detection_id": 10,
+        "bbox_xyxy": [
+          550,
+          247,
+          594,
+          291
+        ],
+        "neighbors": 17
+      }
+    ]
+  },
+  {
+    "image": "val_07_classroom_03.png",
+    "width": 1344,
+    "height": 756,
+    "sha256": "f88a6ef33157f31f554f62927f6c8de5c52e0cc33f417aca4477596baf4342c7",
+    "error": "",
+    "detections": [
+      {
+        "detection_id": 1,
+        "bbox_xyxy": [
+          1108,
+          238,
+          1237,
+          367
+        ],
+        "neighbors": 12
+      },
+      {
+        "detection_id": 2,
+        "bbox_xyxy": [
+          186,
+          382,
+          282,
+          478
+        ],
+        "neighbors": 39
+      },
+      {
+        "detection_id": 3,
+        "bbox_xyxy": [
+          1138,
+          288,
+          1207,
+          357
+        ],
+        "neighbors": 34
+      },
+      {
+        "detection_id": 4,
+        "bbox_xyxy": [
+          391,
+          302,
+          458,
+          369
+        ],
+        "neighbors": 82
+      },
+      {
+        "detection_id": 5,
+        "bbox_xyxy": [
+          758,
+          294,
+          823,
+          359
+        ],
+        "neighbors": 77
+      },
+      {
+        "detection_id": 6,
+        "bbox_xyxy": [
+          543,
+          234,
+          603,
+          294
+        ],
+        "neighbors": 55
+      },
+      {
+        "detection_id": 7,
+        "bbox_xyxy": [
+          907,
+          243,
+          963,
+          299
+        ],
+        "neighbors": 72
+      },
+      {
+        "detection_id": 8,
+        "bbox_xyxy": [
+          103,
+          272,
+          149,
+          318
+        ],
+        "neighbors": 38
+      },
+      {
+        "detection_id": 9,
+        "bbox_xyxy": [
+          683,
+          235,
+          726,
+          278
+        ],
+        "neighbors": 16
+      }
+    ]
+  },
+  {
+    "image": "val_08_classroom_04.png",
+    "width": 1344,
+    "height": 756,
+    "sha256": "37962383114012b1fdf0de25f377e13f370f9ec17a99ff2769463a5111871895",
+    "error": "",
+    "detections": [
+      {
+        "detection_id": 1,
+        "bbox_xyxy": [
+          197,
+          399,
+          271,
+          473
+        ],
+        "neighbors": 16
+      },
+      {
+        "detection_id": 2,
+        "bbox_xyxy": [
+          756,
+          294,
+          824,
+          362
+        ],
+        "neighbors": 43
+      },
+      {
+        "detection_id": 3,
+        "bbox_xyxy": [
+          391,
+          302,
+          458,
+          369
+        ],
+        "neighbors": 64
+      },
+      {
+        "detection_id": 4,
+        "bbox_xyxy": [
+          1142,
+          293,
+          1206,
+          357
+        ],
+        "neighbors": 31
+      },
+      {
+        "detection_id": 5,
+        "bbox_xyxy": [
+          544,
+          236,
+          602,
+          294
+        ],
+        "neighbors": 17
+      },
+      {
+        "detection_id": 6,
+        "bbox_xyxy": [
+          907,
+          241,
+          962,
+          296
+        ],
+        "neighbors": 21
+      },
+      {
+        "detection_id": 7,
+        "bbox_xyxy": [
+          100,
+          268,
+          152,
+          320
+        ],
+        "neighbors": 44
+      },
+      {
+        "detection_id": 8,
+        "bbox_xyxy": [
+          689,
+          239,
+          723,
+          273
+        ],
+        "neighbors": 8
+      }
+    ]
+  },
+  {
+    "image": "val_09_classroom_09.png",
+    "width": 2688,
+    "height": 1512,
+    "sha256": "df25777d58ee7544d51096b0eb32790e78982b6e0923ee30aca3cc00b4f22242",
+    "error": "",
+    "detections": [
+      {
+        "detection_id": 1,
+        "bbox_xyxy": [
+          286,
+          993,
+          375,
+          1082
+        ],
+        "neighbors": 114
+      },
+      {
+        "detection_id": 2,
+        "bbox_xyxy": [
+          2018,
+          978,
+          2103,
+          1063
+        ],
+        "neighbors": 46
+      },
+      {
+        "detection_id": 3,
+        "bbox_xyxy": [
+          898,
+          969,
+          977,
+          1048
+        ],
+        "neighbors": 64
+      },
+      {
+        "detection_id": 4,
+        "bbox_xyxy": [
+          1170,
+          972,
+          1246,
+          1048
+        ],
+        "neighbors": 28
+      },
+      {
+        "detection_id": 5,
+        "bbox_xyxy": [
+          1731,
+          972,
+          1803,
+          1044
+        ],
+        "neighbors": 30
+      },
+      {
+        "detection_id": 6,
+        "bbox_xyxy": [
+          485,
+          841,
+          553,
+          909
+        ],
+        "neighbors": 118
+      },
+      {
+        "detection_id": 7,
+        "bbox_xyxy": [
+          2172,
+          846,
+          2239,
+          913
+        ],
+        "neighbors": 104
+      },
+      {
+        "detection_id": 8,
+        "bbox_xyxy": [
+          2421,
+          849,
+          2488,
+          916
+        ],
+        "neighbors": 31
+      },
+      {
+        "detection_id": 9,
+        "bbox_xyxy": [
+          1200,
+          828,
+          1266,
+          894
+        ],
+        "neighbors": 63
+      },
+      {
+        "detection_id": 10,
+        "bbox_xyxy": [
+          233,
+          848,
+          298,
+          913
+        ],
+        "neighbors": 65
+      },
+      {
+        "detection_id": 11,
+        "bbox_xyxy": [
+          1427,
+          830,
+          1489,
+          892
+        ],
+        "neighbors": 101
+      },
+      {
+        "detection_id": 12,
+        "bbox_xyxy": [
+          976,
+          833,
+          1038,
+          895
+        ],
+        "neighbors": 83
+      },
+      {
+        "detection_id": 13,
+        "bbox_xyxy": [
+          1669,
+          831,
+          1730,
+          892
+        ],
+        "neighbors": 85
+      },
+      {
+        "detection_id": 14,
+        "bbox_xyxy": [
+          1910,
+          838,
+          1971,
+          899
+        ],
+        "neighbors": 63
+      },
+      {
+        "detection_id": 15,
+        "bbox_xyxy": [
+          642,
+          721,
+          703,
+          782
+        ],
+        "neighbors": 42
+      },
+      {
+        "detection_id": 16,
+        "bbox_xyxy": [
+          437,
+          732,
+          494,
+          789
+        ],
+        "neighbors": 60
+      },
+      {
+        "detection_id": 17,
+        "bbox_xyxy": [
+          1789,
+          722,
+          1845,
+          778
+        ],
+        "neighbors": 85
+      },
+      {
+        "detection_id": 18,
+        "bbox_xyxy": [
+          1408,
+          719,
+          1464,
+          775
+        ],
+        "neighbors": 79
+      },
+      {
+        "detection_id": 19,
+        "bbox_xyxy": [
+          1996,
+          731,
+          2051,
+          786
+        ],
+        "neighbors": 51
+      },
+      {
+        "detection_id": 20,
+        "bbox_xyxy": [
+          570,
+          646,
+          625,
+          701
+        ],
+        "neighbors": 31
+      },
+      {
+        "detection_id": 21,
+        "bbox_xyxy": [
+          2200,
+          733,
+          2254,
+          787
+        ],
+        "neighbors": 45
+      },
+      {
+        "detection_id": 22,
+        "bbox_xyxy": [
+          2268,
+          644,
+          2321,
+          697
+        ],
+        "neighbors": 32
+      },
+      {
+        "detection_id": 23,
+        "bbox_xyxy": [
+          856,
+          728,
+          908,
+          780
+        ],
+        "neighbors": 53
+      },
+      {
+        "detection_id": 24,
+        "bbox_xyxy": [
+          1229,
+          724,
+          1281,
+          776
+        ],
+        "neighbors": 36
+      },
+      {
+        "detection_id": 25,
+        "bbox_xyxy": [
+          396,
+          648,
+          447,
+          699
+        ],
+        "neighbors": 43
+      },
+      {
+        "detection_id": 26,
+        "bbox_xyxy": [
+          1039,
+          723,
+          1090,
+          774
+        ],
+        "neighbors": 18
+      },
+      {
+        "detection_id": 27,
+        "bbox_xyxy": [
+          2085,
+          648,
+          2133,
+          696
+        ],
+        "neighbors": 33
+      },
+      {
+        "detection_id": 28,
+        "bbox_xyxy": [
+          1903,
+          650,
+          1950,
+          697
+        ],
+        "neighbors": 27
+      },
+      {
+        "detection_id": 29,
+        "bbox_xyxy": [
+          671,
+          588,
+          718,
+          635
+        ],
+        "neighbors": 11
+      },
+      {
+        "detection_id": 30,
+        "bbox_xyxy": [
+          920,
+          649,
+          967,
+          696
+        ],
+        "neighbors": 10
+      },
+      {
+        "detection_id": 31,
+        "bbox_xyxy": [
+          1562,
+          654,
+          1608,
+          700
+        ],
+        "neighbors": 26
+      },
+      {
+        "detection_id": 32,
+        "bbox_xyxy": [
+          752,
+          657,
+          797,
+          702
+        ],
+        "neighbors": 14
+      },
+      {
+        "detection_id": 33,
+        "bbox_xyxy": [
+          1401,
+          651,
+          1445,
+          695
+        ],
+        "neighbors": 27
+      },
+      {
+        "detection_id": 34,
+        "bbox_xyxy": [
+          1261,
+          594,
+          1305,
+          638
+        ],
+        "neighbors": 13
+      },
+      {
+        "detection_id": 35,
+        "bbox_xyxy": [
+          1832,
+          589,
+          1875,
+          632
+        ],
+        "neighbors": 40
+      },
+      {
+        "detection_id": 36,
+        "bbox_xyxy": [
+          1248,
+          653,
+          1291,
+          696
+        ],
+        "neighbors": 31
+      },
+      {
+        "detection_id": 37,
+        "bbox_xyxy": [
+          1732,
+          655,
+          1774,
+          697
+        ],
+        "neighbors": 27
+      },
+      {
+        "detection_id": 38,
+        "bbox_xyxy": [
+          1989,
+          595,
+          2030,
+          636
+        ],
+        "neighbors": 32
+      },
+      {
+        "detection_id": 39,
+        "bbox_xyxy": [
+          1399,
+          594,
+          1439,
+          634
+        ],
+        "neighbors": 38
+      },
+      {
+        "detection_id": 40,
+        "bbox_xyxy": [
+          1122,
+          597,
+          1160,
+          635
+        ],
+        "neighbors": 31
+      },
+      {
+        "detection_id": 41,
+        "bbox_xyxy": [
+          1685,
+          589,
+          1723,
+          627
+        ],
+        "neighbors": 15
+      },
+      {
+        "detection_id": 42,
+        "bbox_xyxy": [
+          823,
+          596,
+          860,
+          633
+        ],
+        "neighbors": 32
+      },
+      {
+        "detection_id": 43,
+        "bbox_xyxy": [
+          743,
+          544,
+          779,
+          580
+        ],
+        "neighbors": 24
+      },
+      {
+        "detection_id": 44,
+        "bbox_xyxy": [
+          1538,
+          597,
+          1573,
+          632
+        ],
+        "neighbors": 19
+      },
+      {
+        "detection_id": 45,
+        "bbox_xyxy": [
+          618,
+          541,
+          653,
+          576
+        ],
+        "neighbors": 12
+      },
+      {
+        "detection_id": 46,
+        "bbox_xyxy": [
+          1512,
+          554,
+          1545,
+          587
+        ],
+        "neighbors": 9
+      },
+      {
+        "detection_id": 47,
+        "bbox_xyxy": [
+          1141,
+          551,
+          1173,
+          583
+        ],
+        "neighbors": 7
+      },
+      {
+        "detection_id": 48,
+        "bbox_xyxy": [
+          1632,
+          554,
+          1662,
+          584
+        ],
+        "neighbors": 24
+      },
+      {
+        "detection_id": 49,
+        "bbox_xyxy": [
+          1382,
+          511,
+          1412,
+          541
+        ],
+        "neighbors": 12
+      },
+      {
+        "detection_id": 50,
+        "bbox_xyxy": [
+          1270,
+          554,
+          1299,
+          583
+        ],
+        "neighbors": 29
+      },
+      {
+        "detection_id": 51,
+        "bbox_xyxy": [
+          1270,
+          509,
+          1299,
+          538
+        ],
+        "neighbors": 10
+      },
+      {
+        "detection_id": 52,
+        "bbox_xyxy": [
+          1157,
+          510,
+          1185,
+          538
+        ],
+        "neighbors": 16
+      }
+    ]
+  },
+  {
+    "image": "val_10_classroom_12.png",
+    "width": 2688,
+    "height": 1512,
+    "sha256": "0b2145d657550bef97b6d9907bff75a42b63ef434883d26b94695028b674d2fc",
+    "error": "",
+    "detections": [
+      {
+        "detection_id": 1,
+        "bbox_xyxy": [
+          1154,
+          913,
+          1251,
+          1010
+        ],
+        "neighbors": 36
+      },
+      {
+        "detection_id": 2,
+        "bbox_xyxy": [
+          1744,
+          943,
+          1833,
+          1032
+        ],
+        "neighbors": 77
+      },
+      {
+        "detection_id": 3,
+        "bbox_xyxy": [
+          276,
+          927,
+          364,
+          1015
+        ],
+        "neighbors": 44
+      },
+      {
+        "detection_id": 4,
+        "bbox_xyxy": [
+          1453,
+          950,
+          1539,
+          1036
+        ],
+        "neighbors": 12
+      },
+      {
+        "detection_id": 5,
+        "bbox_xyxy": [
+          877,
+          939,
+          961,
+          1023
+        ],
+        "neighbors": 52
+      },
+      {
+        "detection_id": 6,
+        "bbox_xyxy": [
+          569,
+          958,
+          651,
+          1040
+        ],
+        "neighbors": 79
+      },
+      {
+        "detection_id": 7,
+        "bbox_xyxy": [
+          2345,
+          965,
+          2426,
+          1046
+        ],
+        "neighbors": 60
+      },
+      {
+        "detection_id": 8,
+        "bbox_xyxy": [
+          2055,
+          972,
+          2131,
+          1048
+        ],
+        "neighbors": 39
+      },
+      {
+        "detection_id": 9,
+        "bbox_xyxy": [
+          945,
+          787,
+          1020,
+          862
+        ],
+        "neighbors": 66
+      },
+      {
+        "detection_id": 10,
+        "bbox_xyxy": [
+          172,
+          789,
+          244,
+          861
+        ],
+        "neighbors": 97
+      },
+      {
+        "detection_id": 11,
+        "bbox_xyxy": [
+          1686,
+          789,
+          1757,
+          860
+        ],
+        "neighbors": 70
+      },
+      {
+        "detection_id": 12,
+        "bbox_xyxy": [
+          1186,
+          776,
+          1257,
+          847
+        ],
+        "neighbors": 25
+      },
+      {
+        "detection_id": 13,
+        "bbox_xyxy": [
+          2186,
+          797,
+          2255,
+          866
+        ],
+        "neighbors": 33
+      },
+      {
+        "detection_id": 14,
+        "bbox_xyxy": [
+          1932,
+          803,
+          2000,
+          871
+        ],
+        "neighbors": 42
+      },
+      {
+        "detection_id": 15,
+        "bbox_xyxy": [
+          503,
+          1278,
+          570,
+          1345
+        ],
+        "neighbors": 11
+      },
+      {
+        "detection_id": 16,
+        "bbox_xyxy": [
+          896,
+          1443,
+          963,
+          1510
+        ],
+        "neighbors": 6
+      },
+      {
+        "detection_id": 17,
+        "bbox_xyxy": [
+          568,
+          679,
+          634,
+          745
+        ],
+        "neighbors": 73
+      },
+      {
+        "detection_id": 18,
+        "bbox_xyxy": [
+          1430,
+          807,
+          1495,
+          872
+        ],
+        "neighbors": 106
+      },
+      {
+        "detection_id": 19,
+        "bbox_xyxy": [
+          1001,
+          686,
+          1066,
+          751
+        ],
+        "neighbors": 20
+      },
+      {
+        "detection_id": 20,
+        "bbox_xyxy": [
+          777,
+          675,
+          841,
+          739
+        ],
+        "neighbors": 66
+      },
+      {
+        "detection_id": 21,
+        "bbox_xyxy": [
+          437,
+          819,
+          500,
+          882
+        ],
+        "neighbors": 28
+      },
+      {
+        "detection_id": 22,
+        "bbox_xyxy": [
+          2066,
+          683,
+          2128,
+          745
+        ],
+        "neighbors": 37
+      },
+      {
+        "detection_id": 23,
+        "bbox_xyxy": [
+          693,
+          789,
+          754,
+          850
+        ],
+        "neighbors": 15
+      },
+      {
+        "detection_id": 24,
+        "bbox_xyxy": [
+          1423,
+          678,
+          1484,
+          739
+        ],
+        "neighbors": 11
+      },
+      {
+        "detection_id": 25,
+        "bbox_xyxy": [
+          1209,
+          686,
+          1269,
+          746
+        ],
+        "neighbors": 109
+      },
+      {
+        "detection_id": 26,
+        "bbox_xyxy": [
+          355,
+          688,
+          415,
+          748
+        ],
+        "neighbors": 13
+      },
+      {
+        "detection_id": 27,
+        "bbox_xyxy": [
+          2464,
+          822,
+          2524,
+          882
+        ],
+        "neighbors": 11
+      },
+      {
+        "detection_id": 28,
+        "bbox_xyxy": [
+          1634,
+          683,
+          1693,
+          742
+        ],
+        "neighbors": 77
+      },
+      {
+        "detection_id": 29,
+        "bbox_xyxy": [
+          855,
+          603,
+          914,
+          662
+        ],
+        "neighbors": 72
+      },
+      {
+        "detection_id": 30,
+        "bbox_xyxy": [
+          1844,
+          678,
+          1903,
+          737
+        ],
+        "neighbors": 46
+      },
+      {
+        "detection_id": 31,
+        "bbox_xyxy": [
+          663,
+          606,
+          721,
+          664
+        ],
+        "neighbors": 91
+      },
+      {
+        "detection_id": 32,
+        "bbox_xyxy": [
+          1773,
+          601,
+          1831,
+          659
+        ],
+        "neighbors": 62
+      },
+      {
+        "detection_id": 33,
+        "bbox_xyxy": [
+          1405,
+          605,
+          1460,
+          660
+        ],
+        "neighbors": 48
+      },
+      {
+        "detection_id": 34,
+        "bbox_xyxy": [
+          1598,
+          608,
+          1653,
+          663
+        ],
+        "neighbors": 39
+      },
+      {
+        "detection_id": 35,
+        "bbox_xyxy": [
+          1225,
+          609,
+          1280,
+          664
+        ],
+        "neighbors": 34
+      },
+      {
+        "detection_id": 36,
+        "bbox_xyxy": [
+          580,
+          541,
+          634,
+          595
+        ],
+        "neighbors": 24
+      },
+      {
+        "detection_id": 37,
+        "bbox_xyxy": [
+          752,
+          548,
+          805,
+          601
+        ],
+        "neighbors": 6
+      },
+      {
+        "detection_id": 38,
+        "bbox_xyxy": [
+          919,
+          542,
+          971,
+          594
+        ],
+        "neighbors": 29
+      },
+      {
+        "detection_id": 39,
+        "bbox_xyxy": [
+          1247,
+          544,
+          1298,
+          595
+        ],
+        "neighbors": 37
+      },
+      {
+        "detection_id": 40,
+        "bbox_xyxy": [
+          1557,
+          542,
+          1608,
+          593
+        ],
+        "neighbors": 26
+      },
+      {
+        "detection_id": 41,
+        "bbox_xyxy": [
+          1045,
+          608,
+          1096,
+          659
+        ],
+        "neighbors": 18
+      },
+      {
+        "detection_id": 42,
+        "bbox_xyxy": [
+          2166,
+          612,
+          2216,
+          662
+        ],
+        "neighbors": 25
+      },
+      {
+        "detection_id": 43,
+        "bbox_xyxy": [
+          1396,
+          538,
+          1446,
+          588
+        ],
+        "neighbors": 8
+      },
+      {
+        "detection_id": 44,
+        "bbox_xyxy": [
+          1977,
+          620,
+          2026,
+          669
+        ],
+        "neighbors": 23
+      },
+      {
+        "detection_id": 45,
+        "bbox_xyxy": [
+          1724,
+          541,
+          1771,
+          588
+        ],
+        "neighbors": 24
+      },
+      {
+        "detection_id": 46,
+        "bbox_xyxy": [
+          2064,
+          547,
+          2111,
+          594
+        ],
+        "neighbors": 10
+      },
+      {
+        "detection_id": 47,
+        "bbox_xyxy": [
+          1898,
+          558,
+          1943,
+          603
+        ],
+        "neighbors": 27
+      },
+      {
+        "detection_id": 48,
+        "bbox_xyxy": [
+          1085,
+          551,
+          1130,
+          596
+        ],
+        "neighbors": 24
+      }
+    ]
+  },
+  {
+    "image": "val_11_classroom_05.png",
+    "width": 2688,
+    "height": 1512,
+    "sha256": "e3b7efeb0bbcffe4f9c8ac2b8580911f32126d4daf0eb118776f727afb28e566",
+    "error": "",
+    "detections": [
+      {
+        "detection_id": 1,
+        "bbox_xyxy": [
+          372,
+          759,
+          573,
+          960
+        ],
+        "neighbors": 59
+      },
+      {
+        "detection_id": 2,
+        "bbox_xyxy": [
+          1918,
+          744,
+          2102,
+          928
+        ],
+        "neighbors": 41
+      },
+      {
+        "detection_id": 3,
+        "bbox_xyxy": [
+          1162,
+          785,
+          1331,
+          954
+        ],
+        "neighbors": 40
+      },
+      {
+        "detection_id": 4,
+        "bbox_xyxy": [
+          1696,
+          1115,
+          1842,
+          1261
+        ],
+        "neighbors": 11
+      },
+      {
+        "detection_id": 5,
+        "bbox_xyxy": [
+          2283,
+          577,
+          2413,
+          707
+        ],
+        "neighbors": 37
+      },
+      {
+        "detection_id": 6,
+        "bbox_xyxy": [
+          1518,
+          590,
+          1645,
+          717
+        ],
+        "neighbors": 83
+      },
+      {
+        "detection_id": 7,
+        "bbox_xyxy": [
+          251,
+          494,
+          358,
+          601
+        ],
+        "neighbors": 73
+      },
+      {
+        "detection_id": 8,
+        "bbox_xyxy": [
+          1095,
+          477,
+          1202,
+          584
+        ],
+        "neighbors": 62
+      },
+      {
+        "detection_id": 9,
+        "bbox_xyxy": [
+          1815,
+          471,
+          1916,
+          572
+        ],
+        "neighbors": 45
+      },
+      {
+        "detection_id": 10,
+        "bbox_xyxy": [
+          1397,
+          520,
+          1491,
+          614
+        ],
+        "neighbors": 83
+      },
+      {
+        "detection_id": 11,
+        "bbox_xyxy": [
+          948,
+          439,
+          1031,
+          522
+        ],
+        "neighbors": 50
+      },
+      {
+        "detection_id": 12,
+        "bbox_xyxy": [
+          2075,
+          441,
+          2158,
+          524
+        ],
+        "neighbors": 44
+      },
+      {
+        "detection_id": 13,
+        "bbox_xyxy": [
+          1641,
+          441,
+          1722,
+          522
+        ],
+        "neighbors": 13
+      },
+      {
+        "detection_id": 14,
+        "bbox_xyxy": [
+          1334,
+          450,
+          1413,
+          529
+        ],
+        "neighbors": 92
+      },
+      {
+        "detection_id": 15,
+        "bbox_xyxy": [
+          1470,
+          577,
+          1548,
+          655
+        ],
+        "neighbors": 8
+      },
+      {
+        "detection_id": 16,
+        "bbox_xyxy": [
+          1301,
+          705,
+          1370,
+          774
+        ],
+        "neighbors": 9
+      },
+      {
+        "detection_id": 17,
+        "bbox_xyxy": [
+          610,
+          463,
+          677,
+          530
+        ],
+        "neighbors": 45
+      }
+    ]
+  },
+  {
+    "image": "val_12_classroom_06.png",
+    "width": 2688,
+    "height": 1512,
+    "sha256": "e2dfc23152ac5100043a127eceb9dc2f685f51ebb1028da26ad1f7f8cf929399",
+    "error": "",
+    "detections": [
+      {
+        "detection_id": 1,
+        "bbox_xyxy": [
+          1248,
+          879,
+          1424,
+          1055
+        ],
+        "neighbors": 50
+      },
+      {
+        "detection_id": 2,
+        "bbox_xyxy": [
+          591,
+          900,
+          753,
+          1062
+        ],
+        "neighbors": 27
+      },
+      {
+        "detection_id": 3,
+        "bbox_xyxy": [
+          1845,
+          287,
+          1993,
+          435
+        ],
+        "neighbors": 9
+      },
+      {
+        "detection_id": 4,
+        "bbox_xyxy": [
+          1659,
+          656,
+          1806,
+          803
+        ],
+        "neighbors": 26
+      },
+      {
+        "detection_id": 5,
+        "bbox_xyxy": [
+          885,
+          652,
+          1029,
+          796
+        ],
+        "neighbors": 8
+      },
+      {
+        "detection_id": 6,
+        "bbox_xyxy": [
+          1935,
+          945,
+          2076,
+          1086
+        ],
+        "neighbors": 73
+      },
+      {
+        "detection_id": 7,
+        "bbox_xyxy": [
+          342,
+          676,
+          481,
+          815
+        ],
+        "neighbors": 77
+      },
+      {
+        "detection_id": 8,
+        "bbox_xyxy": [
+          1486,
+          516,
+          1605,
+          635
+        ],
+        "neighbors": 6
+      },
+      {
+        "detection_id": 9,
+        "bbox_xyxy": [
+          2244,
+          673,
+          2352,
+          781
+        ],
+        "neighbors": 36
+      },
+      {
+        "detection_id": 10,
+        "bbox_xyxy": [
+          1931,
+          541,
+          2035,
+          645
+        ],
+        "neighbors": 104
+      },
+      {
+        "detection_id": 11,
+        "bbox_xyxy": [
+          653,
+          544,
+          755,
+          646
+        ],
+        "neighbors": 65
+      },
+      {
+        "detection_id": 12,
+        "bbox_xyxy": [
+          1131,
+          533,
+          1227,
+          629
+        ],
+        "neighbors": 68
+      },
+      {
+        "detection_id": 13,
+        "bbox_xyxy": [
+          2126,
+          448,
+          2217,
+          539
+        ],
+        "neighbors": 31
+      },
+      {
+        "detection_id": 14,
+        "bbox_xyxy": [
+          926,
+          449,
+          1013,
+          536
+        ],
+        "neighbors": 67
+      },
+      {
+        "detection_id": 15,
+        "bbox_xyxy": [
+          1727,
+          450,
+          1811,
+          534
+        ],
+        "neighbors": 111
+      },
+      {
+        "detection_id": 16,
+        "bbox_xyxy": [
+          1325,
+          445,
+          1407,
+          527
+        ],
+        "neighbors": 87
+      },
+      {
+        "detection_id": 17,
+        "bbox_xyxy": [
+          1425,
+          1182,
+          1486,
+          1243
+        ],
+        "neighbors": 9
+      },
+      {
+        "detection_id": 18,
+        "bbox_xyxy": [
+          1261,
+          1150,
+          1316,
+          1205
+        ],
+        "neighbors": 9
+      }
+    ]
+  }
+]

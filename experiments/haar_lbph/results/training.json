@@ -1,0 +1,38 @@
+{
+  "python": "3.14.4",
+  "opencv": "5.0.0",
+  "numpy": "2.5.4",
+  "cascade": "models/haarcascades/haarcascade_frontalface_default.xml",
+  "cascade_sha256": "0f7d4527844eb514d4a4948e822da90fbb16a34a0bbbbc6adc6498747a5aafb0",
+  "scale_factor": 1.1,
+  "min_neighbors": 5,
+  "min_size": 24,
+  "train_long_edge": 320,
+  "train_border": 0.25,
+  "train_min_fraction": 0.5,
+  "face_size": 112,
+  "lbph": {
+    "radius": 1,
+    "neighbors": 8,
+    "grid_x": 8,
+    "grid_y": 8
+  },
+  "train_images": 3662,
+  "raw_candidates": 3602,
+  "train_with_detections": 3564,
+  "train_used": 3552,
+  "status": {
+    "used": 3552,
+    "missed": 98,
+    "rejected_small": 12
+  },
+  "train_ids": 240,
+  "included": 240,
+  "excluded": [],
+  "val_ids": 240,
+  "val_outside_gallery": [],
+  "unknown_threshold": null,
+  "preprocessing_seconds": 133.89993559999857,
+  "training_seconds": 7.095149000058882,
+  "model_sha256": "eb86b3d2824c5f8c424216938a785224088ac6e36d749af233d99ba7f57c9a20"
+}

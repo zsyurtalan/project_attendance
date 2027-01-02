@@ -1,0 +1,542 @@
+{
+  "image_name": "val_10_classroom_12.png",
+  "image_size": {
+    "width": 2688,
+    "height": 1512
+  },
+  "bbox_format": "xyxy; x1, y1 inclusive; x2, y2 exclusive",
+  "person_count": 48,
+  "people": [
+    {
+      "identity_id": "Ranbir Kapoor",
+      "seat_id": "seat_01",
+      "source_image": "data/raw/MTF_face_recognition/val/Ranbir Kapoor/Ranbir Kapoor_0.jpg",
+      "bbox": {
+        "x1": 280,
+        "y1": 931,
+        "x2": 362,
+        "y2": 1009
+      }
+    },
+    {
+      "identity_id": "Jessica Chastain",
+      "seat_id": "seat_02",
+      "source_image": "data/raw/MTF_face_recognition/val/Jessica Chastain/Jessica Chastain_0.jpg",
+      "bbox": {
+        "x1": 575,
+        "y1": 958,
+        "x2": 645,
+        "y2": 1040
+      }
+    },
+    {
+      "identity_id": "James McAvoy",
+      "seat_id": "seat_03",
+      "source_image": "data/raw/MTF_face_recognition/val/James McAvoy/James McAvoy_0.jpg",
+      "bbox": {
+        "x1": 887,
+        "y1": 939,
+        "x2": 956,
+        "y2": 1024
+      }
+    },
+    {
+      "identity_id": "Daniel Radcliffe",
+      "seat_id": "seat_04",
+      "source_image": "data/raw/MTF_face_recognition/val/Daniel Radcliffe/Daniel Radcliffe_0.jpg",
+      "bbox": {
+        "x1": 1164,
+        "y1": 914,
+        "x2": 1239,
+        "y2": 1006
+      }
+    },
+    {
+      "identity_id": "Zhang Ziyi",
+      "seat_id": "seat_05",
+      "source_image": "data/raw/MTF_face_recognition/val/Zhang Ziyi/Zhang Ziyi_0.jpg",
+      "bbox": {
+        "x1": 1460,
+        "y1": 950,
+        "x2": 1532,
+        "y2": 1032
+      }
+    },
+    {
+      "identity_id": "Shahid Kapoor",
+      "seat_id": "seat_06",
+      "source_image": "data/raw/MTF_face_recognition/val/Shahid Kapoor/Shahid Kapoor_0.jpg",
+      "bbox": {
+        "x1": 1754,
+        "y1": 944,
+        "x2": 1822,
+        "y2": 1033
+      }
+    },
+    {
+      "identity_id": "Kit Harington",
+      "seat_id": "seat_07",
+      "source_image": "data/raw/MTF_face_recognition/val/Kit Harington/Kit Harington_0.jpg",
+      "bbox": {
+        "x1": 2054,
+        "y1": 976,
+        "x2": 2133,
+        "y2": 1046
+      }
+    },
+    {
+      "identity_id": "Song Joong Ki",
+      "seat_id": "seat_08",
+      "source_image": "data/raw/MTF_face_recognition/val/Song Joong Ki/Song Joong Ki_0.jpg",
+      "bbox": {
+        "x1": 2345,
+        "y1": 970,
+        "x2": 2429,
+        "y2": 1044
+      }
+    },
+    {
+      "identity_id": "Ayushmann Khurrana",
+      "seat_id": "seat_09",
+      "source_image": "data/raw/MTF_face_recognition/val/Ayushmann Khurrana/Ayushmann Khurrana_0.jpg",
+      "bbox": {
+        "x1": 172,
+        "y1": 790,
+        "x2": 241,
+        "y2": 862
+      }
+    },
+    {
+      "identity_id": "Robin Wright",
+      "seat_id": "seat_10",
+      "source_image": "data/raw/MTF_face_recognition/val/Robin Wright/Robin Wright_0.jpg",
+      "bbox": {
+        "x1": 438,
+        "y1": 819,
+        "x2": 501,
+        "y2": 877
+      }
+    },
+    {
+      "identity_id": "Clint Eastwood",
+      "seat_id": "seat_11",
+      "source_image": "data/raw/MTF_face_recognition/val/Clint Eastwood/Clint Eastwood_0.jpg",
+      "bbox": {
+        "x1": 696,
+        "y1": 783,
+        "x2": 755,
+        "y2": 861
+      }
+    },
+    {
+      "identity_id": "Terrence Howard",
+      "seat_id": "seat_12",
+      "source_image": "data/raw/MTF_face_recognition/val/Terrence Howard/Terrence Howard_0.jpg",
+      "bbox": {
+        "x1": 958,
+        "y1": 788,
+        "x2": 1010,
+        "y2": 860
+      }
+    },
+    {
+      "identity_id": "Troy Baker",
+      "seat_id": "seat_13",
+      "source_image": "data/raw/MTF_face_recognition/val/Troy Baker/Troy Baker_0.jpg",
+      "bbox": {
+        "x1": 1194,
+        "y1": 776,
+        "x2": 1251,
+        "y2": 848
+      }
+    },
+    {
+      "identity_id": "Kirsten Dunst",
+      "seat_id": "seat_14",
+      "source_image": "data/raw/MTF_face_recognition/val/Kirsten Dunst/Kirsten Dunst_0.jpg",
+      "bbox": {
+        "x1": 1435,
+        "y1": 808,
+        "x2": 1490,
+        "y2": 871
+      }
+    },
+    {
+      "identity_id": "Tommy Lee Jones",
+      "seat_id": "seat_15",
+      "source_image": "data/raw/MTF_face_recognition/val/Tommy Lee Jones/Tommy Lee Jones_0.jpg",
+      "bbox": {
+        "x1": 1689,
+        "y1": 790,
+        "x2": 1753,
+        "y2": 860
+      }
+    },
+    {
+      "identity_id": "Aamir Khan",
+      "seat_id": "seat_16",
+      "source_image": "data/raw/MTF_face_recognition/val/Aamir Khan/Aamir Khan_0.jpg",
+      "bbox": {
+        "x1": 1940,
+        "y1": 804,
+        "x2": 1995,
+        "y2": 869
+      }
+    },
+    {
+      "identity_id": "Seo Ye-ji",
+      "seat_id": "seat_17",
+      "source_image": "data/raw/MTF_face_recognition/val/Seo Ye-ji/Seo Ye-ji_0.jpg",
+      "bbox": {
+        "x1": 2192,
+        "y1": 799,
+        "x2": 2254,
+        "y2": 865
+      }
+    },
+    {
+      "identity_id": "Kriti Sanon",
+      "seat_id": "seat_18",
+      "source_image": "data/raw/MTF_face_recognition/val/Kriti Sanon/Kriti Sanon_0.jpg",
+      "bbox": {
+        "x1": 2464,
+        "y1": 819,
+        "x2": 2527,
+        "y2": 882
+      }
+    },
+    {
+      "identity_id": "Kim Yoon-jin",
+      "seat_id": "seat_19",
+      "source_image": "data/raw/MTF_face_recognition/val/Kim Yoon-jin/Kim Yoon-jin_0.jpg",
+      "bbox": {
+        "x1": 358,
+        "y1": 690,
+        "x2": 412,
+        "y2": 748
+      }
+    },
+    {
+      "identity_id": "Rishi Raj Kapoor",
+      "seat_id": "seat_20",
+      "source_image": "data/raw/MTF_face_recognition/val/Rishi Raj Kapoor/Rishi Raj Kapoor_0.jpg",
+      "bbox": {
+        "x1": 576,
+        "y1": 680,
+        "x2": 626,
+        "y2": 742
+      }
+    },
+    {
+      "identity_id": "Forest Whitaker",
+      "seat_id": "seat_21",
+      "source_image": "data/raw/MTF_face_recognition/val/Forest Whitaker/Forest Whitaker_0.jpg",
+      "bbox": {
+        "x1": 785,
+        "y1": 675,
+        "x2": 834,
+        "y2": 736
+      }
+    },
+    {
+      "identity_id": "Kim Jung-eun",
+      "seat_id": "seat_22",
+      "source_image": "data/raw/MTF_face_recognition/val/Kim Jung-eun/Kim Jung-eun_0.jpg",
+      "bbox": {
+        "x1": 1007,
+        "y1": 686,
+        "x2": 1055,
+        "y2": 747
+      }
+    },
+    {
+      "identity_id": "Jennifer Connelly",
+      "seat_id": "seat_23",
+      "source_image": "data/raw/MTF_face_recognition/val/Jennifer Connelly/Jennifer Connelly_0.jpg",
+      "bbox": {
+        "x1": 1216,
+        "y1": 685,
+        "x2": 1262,
+        "y2": 744
+      }
+    },
+    {
+      "identity_id": "Sean Connery",
+      "seat_id": "seat_24",
+      "source_image": "data/raw/MTF_face_recognition/val/Sean Connery/Sean Connery_0.jpg",
+      "bbox": {
+        "x1": 1425,
+        "y1": 678,
+        "x2": 1475,
+        "y2": 739
+      }
+    },
+    {
+      "identity_id": "Priyanka Chopra Jonas",
+      "seat_id": "seat_25",
+      "source_image": "data/raw/MTF_face_recognition/val/Priyanka Chopra Jonas/Priyanka Chopra Jonas_1.jpg",
+      "bbox": {
+        "x1": 1639,
+        "y1": 683,
+        "x2": 1691,
+        "y2": 743
+      }
+    },
+    {
+      "identity_id": "Chris Pine",
+      "seat_id": "seat_26",
+      "source_image": "data/raw/MTF_face_recognition/val/Chris Pine/Chris Pine_0.jpg",
+      "bbox": {
+        "x1": 1850,
+        "y1": 677,
+        "x2": 1897,
+        "y2": 738
+      }
+    },
+    {
+      "identity_id": "Han Ji-min",
+      "seat_id": "seat_27",
+      "source_image": "data/raw/MTF_face_recognition/val/Han Ji-min/Han Ji-min_2.jpg",
+      "bbox": {
+        "x1": 2072,
+        "y1": 684,
+        "x2": 2122,
+        "y2": 745
+      }
+    },
+    {
+      "identity_id": "Samuel L. Jackson",
+      "seat_id": "seat_28",
+      "source_image": "data/raw/MTF_face_recognition/val/Samuel L. Jackson/Samuel L. Jackson_0.jpg",
+      "bbox": {
+        "x1": 2295,
+        "y1": 684,
+        "x2": 2351,
+        "y2": 747
+      }
+    },
+    {
+      "identity_id": "Kim Yoo-jung",
+      "seat_id": "seat_29",
+      "source_image": "data/raw/MTF_face_recognition/val/Kim Yoo-jung/Kim Yoo-jung_0.jpg",
+      "bbox": {
+        "x1": 489,
+        "y1": 628,
+        "x2": 534,
+        "y2": 661
+      }
+    },
+    {
+      "identity_id": "Gong Li",
+      "seat_id": "seat_30",
+      "source_image": "data/raw/MTF_face_recognition/val/Gong Li/Gong Li_0.jpg",
+      "bbox": {
+        "x1": 672,
+        "y1": 609,
+        "x2": 714,
+        "y2": 662
+      }
+    },
+    {
+      "identity_id": "Kareena Kapoor",
+      "seat_id": "seat_31",
+      "source_image": "data/raw/MTF_face_recognition/val/Kareena Kapoor/Kareena Kapoor_1.jpg",
+      "bbox": {
+        "x1": 862,
+        "y1": 606,
+        "x2": 906,
+        "y2": 659
+      }
+    },
+    {
+      "identity_id": "Rachel McAdams",
+      "seat_id": "seat_32",
+      "source_image": "data/raw/MTF_face_recognition/val/Rachel McAdams/Rachel McAdams_0.jpg",
+      "bbox": {
+        "x1": 1050,
+        "y1": 608,
+        "x2": 1092,
+        "y2": 660
+      }
+    },
+    {
+      "identity_id": "Eddie Murphy",
+      "seat_id": "seat_33",
+      "source_image": "data/raw/MTF_face_recognition/val/Eddie Murphy/Eddie Murphy_0.jpg",
+      "bbox": {
+        "x1": 1232,
+        "y1": 611,
+        "x2": 1273,
+        "y2": 660
+      }
+    },
+    {
+      "identity_id": "Nargis Fakhri",
+      "seat_id": "seat_34",
+      "source_image": "data/raw/MTF_face_recognition/val/Nargis Fakhri/Nargis Fakhri_0.jpg",
+      "bbox": {
+        "x1": 1414,
+        "y1": 606,
+        "x2": 1452,
+        "y2": 659
+      }
+    },
+    {
+      "identity_id": "Park Shin-hye",
+      "seat_id": "seat_35",
+      "source_image": "data/raw/MTF_face_recognition/val/Park Shin-hye/Park Shin-hye_1.jpg",
+      "bbox": {
+        "x1": 1604,
+        "y1": 610,
+        "x2": 1647,
+        "y2": 662
+      }
+    },
+    {
+      "identity_id": "Shabana Azmi",
+      "seat_id": "seat_36",
+      "source_image": "data/raw/MTF_face_recognition/val/Shabana Azmi/Shabana Azmi_0.jpg",
+      "bbox": {
+        "x1": 1783,
+        "y1": 603,
+        "x2": 1821,
+        "y2": 657
+      }
+    },
+    {
+      "identity_id": "Michael Caine",
+      "seat_id": "seat_37",
+      "source_image": "data/raw/MTF_face_recognition/val/Michael Caine/Michael Caine_0.jpg",
+      "bbox": {
+        "x1": 1982,
+        "y1": 621,
+        "x2": 2024,
+        "y2": 669
+      }
+    },
+    {
+      "identity_id": "Han Hyo-joo",
+      "seat_id": "seat_38",
+      "source_image": "data/raw/MTF_face_recognition/val/Han Hyo-joo/Han Hyo-joo_1.jpg",
+      "bbox": {
+        "x1": 2171,
+        "y1": 613,
+        "x2": 2215,
+        "y2": 661
+      }
+    },
+    {
+      "identity_id": "Cameron Diaz",
+      "seat_id": "seat_39",
+      "source_image": "data/raw/MTF_face_recognition/val/Cameron Diaz/Cameron Diaz_0.jpg",
+      "bbox": {
+        "x1": 586,
+        "y1": 545,
+        "x2": 625,
+        "y2": 591
+      }
+    },
+    {
+      "identity_id": "Regina King",
+      "seat_id": "seat_40",
+      "source_image": "data/raw/MTF_face_recognition/val/Regina King/Regina King_0.jpg",
+      "bbox": {
+        "x1": 757,
+        "y1": 552,
+        "x2": 795,
+        "y2": 596
+      }
+    },
+    {
+      "identity_id": "Gong Yoo",
+      "seat_id": "seat_41",
+      "source_image": "data/raw/MTF_face_recognition/val/Gong Yoo/Gong Yoo_1.jpg",
+      "bbox": {
+        "x1": 927,
+        "y1": 543,
+        "x2": 963,
+        "y2": 591
+      }
+    },
+    {
+      "identity_id": "Lee Mi Sook",
+      "seat_id": "seat_42",
+      "source_image": "data/raw/MTF_face_recognition/val/Lee Mi Sook/Lee Mi Sook_0.jpg",
+      "bbox": {
+        "x1": 1091,
+        "y1": 552,
+        "x2": 1125,
+        "y2": 596
+      }
+    },
+    {
+      "identity_id": "Sushant Singh Rajput",
+      "seat_id": "seat_43",
+      "source_image": "data/raw/MTF_face_recognition/val/Sushant Singh Rajput/Sushant Singh Rajput_0.jpg",
+      "bbox": {
+        "x1": 1254,
+        "y1": 547,
+        "x2": 1290,
+        "y2": 591
+      }
+    },
+    {
+      "identity_id": "Shaquille O_Neal",
+      "seat_id": "seat_44",
+      "source_image": "data/raw/MTF_face_recognition/val/Shaquille O_Neal/Shaquille O_Neal_0.jpg",
+      "bbox": {
+        "x1": 1402,
+        "y1": 539,
+        "x2": 1439,
+        "y2": 588
+      }
+    },
+    {
+      "identity_id": "Lee Byung-hun",
+      "seat_id": "seat_45",
+      "source_image": "data/raw/MTF_face_recognition/val/Lee Byung-hun/Lee Byung-hun_2.jpg",
+      "bbox": {
+        "x1": 1563,
+        "y1": 545,
+        "x2": 1601,
+        "y2": 591
+      }
+    },
+    {
+      "identity_id": "Anupam Kher",
+      "seat_id": "seat_46",
+      "source_image": "data/raw/MTF_face_recognition/val/Anupam Kher/Anupam Kher_0.jpg",
+      "bbox": {
+        "x1": 1729,
+        "y1": 541,
+        "x2": 1766,
+        "y2": 588
+      }
+    },
+    {
+      "identity_id": "Bhanurekha Ganesan",
+      "seat_id": "seat_47",
+      "source_image": "data/raw/MTF_face_recognition/val/Bhanurekha Ganesan/Bhanurekha Ganesan_0.jpg",
+      "bbox": {
+        "x1": 1901,
+        "y1": 558,
+        "x2": 1941,
+        "y2": 602
+      }
+    },
+    {
+      "identity_id": "Daniel Sharman",
+      "seat_id": "seat_48",
+      "source_image": "data/raw/MTF_face_recognition/val/Daniel Sharman/Daniel Sharman_0.jpg",
+      "bbox": {
+        "x1": 2068,
+        "y1": 548,
+        "x2": 2107,
+        "y2": 593
+      }
+    }
+  ],
+  "mask": "templates/classroom_12_faces_approved.json",
+  "mask_sha256": "9ab00e40612a733651810c53f6ebd6fb02b06d533c03d769f0d18e0ba8c80435",
+  "template_sha256": "4681032c13c6965e65919bbfb7c90aa6c83ba226f7fadb3f3dafac03a82328bf"
+}

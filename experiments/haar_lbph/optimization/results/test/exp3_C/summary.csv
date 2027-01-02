@@ -1,0 +1,2 @@
+﻿gt_faces,detections,tp,fp,fn,precision,recall,f1,correct_identity,wrong_identity,unknown,recognition_accuracy_matched,end_to_end_accuracy
+630,640,606,34,24,0.946875,0.9619047619047619,0.9543307086614173,86,520,0,0.1419141914191419,0.1365079365079365

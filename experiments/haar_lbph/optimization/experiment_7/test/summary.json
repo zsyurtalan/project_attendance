@@ -1,0 +1,19 @@
+{
+  "experiment": 7,
+  "stage": "test",
+  "overall": {
+    "gt_faces": 630,
+    "detections": 640,
+    "tp": 606,
+    "fp": 34,
+    "fn": 24,
+    "precision": 0.946875,
+    "recall": 0.9619047619047619,
+    "f1": 0.9543307086614173,
+    "correct_identity": 117,
+    "wrong_identity": 489,
+    "unknown": 0,
+    "recognition_accuracy_matched": 0.19306930693069307,
+    "end_to_end_accuracy": 0.18571428571428572
+  }
+}

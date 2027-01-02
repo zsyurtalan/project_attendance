@@ -1,0 +1,101 @@
+{
+  "selected": {
+    "0": [
+      "base"
+    ],
+    "1": [
+      "low80"
+    ],
+    "3": [
+      "C"
+    ],
+    "4": [
+      "mean3"
+    ]
+  },
+  "seed": 20270102,
+  "configs": {
+    "base": [
+      112,
+      112,
+      1,
+      8
+    ],
+    "low40": [
+      40,
+      112,
+      1,
+      8
+    ],
+    "low60": [
+      60,
+      112,
+      1,
+      8
+    ],
+    "low80": [
+      80,
+      112,
+      1,
+      8
+    ],
+    "A": [
+      112,
+      112,
+      2,
+      8
+    ],
+    "B": [
+      112,
+      112,
+      2,
+      6
+    ],
+    "C": [
+      112,
+      112,
+      3,
+      6
+    ],
+    "D": [
+      112,
+      80,
+      1,
+      6
+    ],
+    "E": [
+      112,
+      80,
+      2,
+      4
+    ]
+  },
+  "criterion": "max validation correct_identity; ties in listed order",
+  "order": {
+    "0": [
+      "base"
+    ],
+    "1": [
+      "low40",
+      "low60",
+      "low80",
+      "multi"
+    ],
+    "3": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "4": [
+      "vote3",
+      "weighted5",
+      "mean3",
+      "balanced"
+    ]
+  },
+  "validation_sha256": "11fb02eaa019d2d2be8d4f72c660091d233db6d89256fb6733fab84058a58868",
+  "train_sha256": "b8516af38ef3ab6197e72651adef04b51452fb73ce905bcc7bd4dc7e8507d2b8",
+  "labels_sha256": "895330287774a10f137e599857809e50c44b1323279fc9a0d19dcf769aa993c9"
+}

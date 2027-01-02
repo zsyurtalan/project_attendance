@@ -1,0 +1,22 @@
+{
+  "experiment": 7,
+  "train_resize": [
+    112,
+    80,
+    112
+  ],
+  "query_size": 112,
+  "radius": 3,
+  "neighbors": 8,
+  "grid": [
+    6,
+    6
+  ],
+  "decision": "mean3",
+  "unknown_threshold": null,
+  "iou_threshold": 0.4,
+  "prior_choices_sha256": "99c8dea109f84d771403034361547a8d714ddd985130e7b7d9e6b9014578758e",
+  "train_sha256": "b8516af38ef3ab6197e72651adef04b51452fb73ce905bcc7bd4dc7e8507d2b8",
+  "opencv": "5.0.0",
+  "numpy": "2.5.4"
+}

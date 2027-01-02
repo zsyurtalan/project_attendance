@@ -1,0 +1,179 @@
+{
+  "image_name": "val_05_classroom_06.png",
+  "image_size": {
+    "width": 2688,
+    "height": 1512
+  },
+  "bbox_format": "xyxy; x1, y1 inclusive; x2, y2 exclusive",
+  "person_count": 15,
+  "people": [
+    {
+      "identity_id": "Michael Jordan",
+      "seat_id": "seat_01",
+      "source_image": "data/raw/MTF_face_recognition/val/Michael Jordan/Michael Jordan_0.jpg",
+      "bbox": {
+        "x1": 600,
+        "y1": 898,
+        "x2": 734,
+        "y2": 1073
+      }
+    },
+    {
+      "identity_id": "Ranveer Singh Bhavnani",
+      "seat_id": "seat_02",
+      "source_image": "data/raw/MTF_face_recognition/val/Ranveer Singh Bhavnani/Ranveer Singh Bhavnani_0.jpg",
+      "bbox": {
+        "x1": 1270,
+        "y1": 881,
+        "x2": 1403,
+        "y2": 1052
+      }
+    },
+    {
+      "identity_id": "Jo Jae Hyun",
+      "seat_id": "seat_03",
+      "source_image": "data/raw/MTF_face_recognition/val/Jo Jae Hyun/Jo Jae Hyun_0.jpg",
+      "bbox": {
+        "x1": 1940,
+        "y1": 951,
+        "x2": 2070,
+        "y2": 1075
+      }
+    },
+    {
+      "identity_id": "Denzel Washington",
+      "seat_id": "seat_04",
+      "source_image": "data/raw/MTF_face_recognition/val/Denzel Washington/Denzel Washington_0.jpg",
+      "bbox": {
+        "x1": 357,
+        "y1": 678,
+        "x2": 466,
+        "y2": 814
+      }
+    },
+    {
+      "identity_id": "Emma Watson",
+      "seat_id": "seat_05",
+      "source_image": "data/raw/MTF_face_recognition/val/Emma Watson/Emma Watson_2.jpg",
+      "bbox": {
+        "x1": 900,
+        "y1": 662,
+        "x2": 1010,
+        "y2": 791
+      }
+    },
+    {
+      "identity_id": "Yoon Yeo-jeong",
+      "seat_id": "seat_06",
+      "source_image": "data/raw/MTF_face_recognition/val/Yoon Yeo-jeong/Yoon Yeo-jeong_0.jpg",
+      "bbox": {
+        "x1": 1677,
+        "y1": 664,
+        "x2": 1770,
+        "y2": 790
+      }
+    },
+    {
+      "identity_id": "Han Seok Kyu",
+      "seat_id": "seat_07",
+      "source_image": "data/raw/MTF_face_recognition/val/Han Seok Kyu/Han Seok Kyu_0.jpg",
+      "bbox": {
+        "x1": 2246,
+        "y1": 661,
+        "x2": 2346,
+        "y2": 797
+      }
+    },
+    {
+      "identity_id": "Angelina Jolie",
+      "seat_id": "seat_08",
+      "source_image": "data/raw/MTF_face_recognition/val/Angelina Jolie/Angelina Jolie_1.jpg",
+      "bbox": {
+        "x1": 662,
+        "y1": 541,
+        "x2": 748,
+        "y2": 647
+      }
+    },
+    {
+      "identity_id": "Jennifer Hudson",
+      "seat_id": "seat_09",
+      "source_image": "data/raw/MTF_face_recognition/val/Jennifer Hudson/Jennifer Hudson_0.jpg",
+      "bbox": {
+        "x1": 1140,
+        "y1": 532,
+        "x2": 1215,
+        "y2": 632
+      }
+    },
+    {
+      "identity_id": "Saif Ali Khan",
+      "seat_id": "seat_10",
+      "source_image": "data/raw/MTF_face_recognition/val/Saif Ali Khan/Saif Ali Khan_0.jpg",
+      "bbox": {
+        "x1": 1508,
+        "y1": 521,
+        "x2": 1587,
+        "y2": 627
+      }
+    },
+    {
+      "identity_id": "Joseph Morgan",
+      "seat_id": "seat_11",
+      "source_image": "data/raw/MTF_face_recognition/val/Joseph Morgan/Joseph Morgan_0.jpg",
+      "bbox": {
+        "x1": 1946,
+        "y1": 542,
+        "x2": 2022,
+        "y2": 644
+      }
+    },
+    {
+      "identity_id": "Anil Kapoor",
+      "seat_id": "seat_12",
+      "source_image": "data/raw/MTF_face_recognition/val/Anil Kapoor/Anil Kapoor_0.jpg",
+      "bbox": {
+        "x1": 940,
+        "y1": 447,
+        "x2": 1001,
+        "y2": 538
+      }
+    },
+    {
+      "identity_id": "Sandra Bullock",
+      "seat_id": "seat_13",
+      "source_image": "data/raw/MTF_face_recognition/val/Sandra Bullock/Sandra Bullock_1.jpg",
+      "bbox": {
+        "x1": 1333,
+        "y1": 443,
+        "x2": 1400,
+        "y2": 528
+      }
+    },
+    {
+      "identity_id": "Michael B. Jordan",
+      "seat_id": "seat_14",
+      "source_image": "data/raw/MTF_face_recognition/val/Michael B. Jordan/Michael B. Jordan_0.jpg",
+      "bbox": {
+        "x1": 1737,
+        "y1": 449,
+        "x2": 1801,
+        "y2": 534
+      }
+    },
+    {
+      "identity_id": "So Ji-sub",
+      "seat_id": "seat_15",
+      "source_image": "data/raw/MTF_face_recognition/val/So Ji-sub/So Ji-sub_1.jpg",
+      "bbox": {
+        "x1": 2135,
+        "y1": 444,
+        "x2": 2212,
+        "y2": 539
+      }
+    }
+  ],
+  "mask": "templates/classroom_06_faces_approved.json",
+  "mask_sha256": "43498a4cf92ee4dbf475c26c180e52c1fbf39fe8cd8894c00fb7fd95abdf8722",
+  "template_sha256": "aa80152c59df2c75042cc941b5d508e0d80103bdb3bc03d5dd6967d2a36c9a6e"
+}

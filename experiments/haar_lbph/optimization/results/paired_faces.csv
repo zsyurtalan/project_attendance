@@ -1,0 +1,1891 @@
+﻿experiment,method,image,seat_id,actual,original,prediction,change
+1,low80,classroom_09_composite_02.png,seat_01,Hema Malini,Lee Mi Sook,Kim Hyun-Joong,same
+1,low80,classroom_09_composite_02.png,seat_02,Christopher Lloyd,Salman Khan,Billy Dee Williams,same
+1,low80,classroom_09_composite_02.png,seat_03,Taraji Henson,Vaani KapoorSara Ali Khan,Bhanurekha Ganesan,same
+1,low80,classroom_09_composite_02.png,seat_04,Liu Xiaoqing,Tamannaah Bhatia,Julia Roberts,same
+1,low80,classroom_09_composite_02.png,seat_05,Salman Khan,Gong Yoo,Park Hyung Sik,same
+1,low80,classroom_09_composite_02.png,seat_06,Park Bo-gum,Angela Bassett,Angela Bassett,same
+1,low80,classroom_09_composite_02.png,seat_07,Rachel McAdams,Anushka Sharma,Angelina Jolie,same
+1,low80,classroom_09_composite_02.png,seat_08,Jung Hae-in,Jung Hae-in,Jung Hae-in,same
+1,low80,classroom_09_composite_02.png,seat_09,Song Ok-sook,Liu Wen,Liu Wen,same
+1,low80,classroom_09_composite_02.png,seat_10,Lee Young-ae,Ileana D_Cruz,Lee Joon Gi,same
+1,low80,classroom_09_composite_02.png,seat_11,Katrina Kaif,Angelina Jolie,James McAvoy,same
+1,low80,classroom_09_composite_02.png,seat_12,Yoo Joon Sang,Yoo Joon Sang,Yoo Joon Sang,same
+1,low80,classroom_09_composite_02.png,seat_13,Sunny Leone,Ko So-young,Ko So-young,same
+1,low80,classroom_09_composite_02.png,seat_14,Angelababy,Halle Berry,Scarlett Johansson,same
+1,low80,classroom_09_composite_02.png,seat_15,Forest Whitaker,Viola Davis,Forest Whitaker,gain
+1,low80,classroom_09_composite_02.png,seat_16,Choi Ji-woo,Choi Ji-woo,Choi Ji-woo,same
+1,low80,classroom_09_composite_02.png,seat_17,Morgan Freeman,Morgan Freeman,Morgan Freeman,same
+1,low80,classroom_09_composite_02.png,seat_18,Yoon Yeo-jeong,Gwyneth Paltrow,Jun Ji-hyun,same
+1,low80,classroom_09_composite_02.png,seat_19,Harrison Ford,Jackie Chan,James McAvoy,same
+1,low80,classroom_09_composite_02.png,seat_20,Kim Hee-sun,Scarlett Johansson,Nargis Fakhri,same
+1,low80,classroom_09_composite_02.png,seat_21,Ranbir Kapoor,Ayushmann Khurrana,Jennifer Hudson,same
+1,low80,classroom_09_composite_02.png,seat_22,Daniel Radcliffe,Daniel Radcliffe,Ian Somerhalder,loss
+1,low80,classroom_09_composite_02.png,seat_23,Jennifer Connelly,Emily Blunt,Jessica Chastain,same
+1,low80,classroom_09_composite_02.png,seat_24,Martin Sheen,Priyanka Chopra Jonas,Han Seok Kyu,same
+1,low80,classroom_09_composite_02.png,seat_25,Kirsten Dunst,Amy Adams,Kirsten Dunst,gain
+1,low80,classroom_09_composite_02.png,seat_26,Kerry Washington,Katrina Kaif,Jessica Chastain,same
+1,low80,classroom_09_composite_02.png,seat_27,Kim Go-eun,Kim Go-eun,Kim Go-eun,same
+1,low80,classroom_09_composite_02.png,seat_28,Ayushmann Khurrana,Shahid Kapoor,Shahid Kapoor,same
+1,low80,classroom_09_composite_02.png,seat_29,Lee Min Ho,Scarlett Johansson,Scarlett Johansson,same
+1,low80,classroom_09_composite_02.png,seat_30,Clint Eastwood,Shahid Kapoor,Shahid Kapoor,same
+1,low80,classroom_09_composite_02.png,seat_31,Nicole Kidman,Gwyneth Paltrow,Gwyneth Paltrow,same
+1,low80,classroom_09_composite_02.png,seat_32,Aamir Khan,Akshay Kumar,Akshay Kumar,same
+1,low80,classroom_09_composite_02.png,seat_33,Han Hyo-joo,Gwyneth Paltrow,Han Hyo-joo,gain
+1,low80,classroom_09_composite_02.png,seat_34,Tang Wei,Kim Go-eun,Kim Go-eun,same
+1,low80,classroom_09_composite_02.png,seat_35,Jung Yu-mi,Liu Wen,Jennifer Lawrence,same
+1,low80,classroom_09_composite_02.png,seat_36,Kang Ha-neul,Daniel Radcliffe,Kim Soo Hyun,same
+1,low80,classroom_09_composite_02.png,seat_37,Chris Rock,Jennifer Hudson,Jennifer Hudson,same
+1,low80,classroom_09_composite_02.png,seat_38,Denzel Washington,Akshay Kumar,Akshay Kumar,same
+1,low80,classroom_09_composite_02.png,seat_39,Keke Palmer,Shraddha Kapoor,Shraddha Kapoor,same
+1,low80,classroom_09_composite_02.png,seat_40,Andrew Garfield,Emma Watson,Anushka Sharma,same
+1,low80,classroom_09_composite_02.png,seat_41,Neha Sharma,Priyanka Chopra Jonas,Natalie Portman,same
+1,low80,classroom_09_composite_02.png,seat_42,Rakul Preet Singh,,,same
+1,low80,classroom_09_composite_02.png,seat_43,Lee Da-hae,Kim Go-eun,Kim Go-eun,same
+1,low80,classroom_09_composite_02.png,seat_44,Irrfan Khan,Jackie Chan,Shahid Kapoor,same
+1,low80,classroom_09_composite_02.png,seat_45,Samuel L. Jackson,,,same
+1,low80,classroom_09_composite_02.png,seat_46,Disha Patani,Shahid Kapoor,Shahid Kapoor,same
+1,low80,classroom_09_composite_02.png,seat_47,Sean Connery,John Abraham,Ayushmann Khurrana,same
+1,low80,classroom_09_composite_02.png,seat_48,Akshay Kumar,Priyanka Chopra Jonas,Shahid Kapoor,same
+1,low80,classroom_09_composite_02.png,seat_49,Yami Gautam,Kim Go-eun,Kim Go-eun,same
+1,low80,classroom_09_composite_02.png,seat_50,Saif Ali Khan,Priyanka Chopra Jonas,Yoo Joon Sang,same
+1,low80,classroom_09_composite_02.png,seat_51,Angela Lansbury,Charlize Theron,Natalie Portman,same
+1,low80,classroom_09_composite_02.png,seat_52,Gong Hyo-jin,,,same
+1,low80,classroom_09_composite_02.png,seat_53,Donald Sutherland,Angela Bassett,Choi Soo Jong,same
+1,low80,classroom_09_composite_02.png,seat_54,Ko So-young,Katrina Kaif,Tamannaah Bhatia,same
+1,low80,classroom_09_composite_02.png,seat_55,Kim Hye-ja,,,same
+1,low80,classroom_09_composite_02.png,seat_56,Lee Seung-gi,Sandra Bullock,Lee Min Ho,same
+1,low80,classroom_09_composite_02.png,seat_57,Im Ye-jin,Emma Watson,Emma Watson,same
+1,low80,classroom_09_composite_02.png,seat_58,Ranveer Singh Bhavnani,,,same
+1,low80,classroom_09_composite_02.png,seat_59,Pooja Hegde,,,same
+1,low80,classroom_10_composite_01.png,seat_01,Hema Malini,Ko So-young,Taraji Henson,same
+1,low80,classroom_10_composite_01.png,seat_02,Salman Khan,Shah Rukh Khan,Dustin Hoffman,same
+1,low80,classroom_10_composite_01.png,seat_03,Liu Xiaoqing,Kareena Kapoor,Tamannaah Bhatia,same
+1,low80,classroom_10_composite_01.png,seat_04,Katrina Kaif,Jessica Chastain,Scarlett Johansson,same
+1,low80,classroom_10_composite_01.png,seat_05,Park Bo-gum,Park Bo-gum,Lee Seung-gi,loss
+1,low80,classroom_10_composite_01.png,seat_06,Christopher Lloyd,Robert Downey Jr,Daniel Radcliffe,same
+1,low80,classroom_10_composite_01.png,seat_07,Kim Hee-sun,Liu Wen,Park Bo-young,same
+1,low80,classroom_10_composite_01.png,seat_08,Jung Hae-in,Jung Hae-in,Jung Hae-in,same
+1,low80,classroom_10_composite_01.png,seat_09,Taraji Henson,Taraji Henson,Taraji Henson,same
+1,low80,classroom_10_composite_01.png,seat_10,Angelababy,Scarlett Johansson,Anne Hathaway,same
+1,low80,classroom_10_composite_01.png,seat_11,Rachel McAdams,Vidya Balan,Vidya Balan,same
+1,low80,classroom_10_composite_01.png,seat_12,Ranbir Kapoor,Daniel Radcliffe,Kim Soo Hyun,same
+1,low80,classroom_10_composite_01.png,seat_13,Lee Young-ae,Angela Bassett,Lee Joon Gi,same
+1,low80,classroom_10_composite_01.png,seat_14,Jung Yu-mi,Angela Bassett,Angela Bassett,same
+1,low80,classroom_10_composite_01.png,seat_15,Forest Whitaker,Forest Whitaker,Forest Whitaker,same
+1,low80,classroom_10_composite_01.png,seat_16,Song Ok-sook,Han Hyo-joo,Choi Ji-woo,same
+1,low80,classroom_10_composite_01.png,seat_17,Harrison Ford,Chris Evans,Harrison Ford,gain
+1,low80,classroom_10_composite_01.png,seat_18,Jennifer Connelly,Taraji Henson,Bae Suzy,same
+1,low80,classroom_10_composite_01.png,seat_19,Morgan Freeman,Jackie Chan,Jackie Chan,same
+1,low80,classroom_10_composite_01.png,seat_20,Yoon Yeo-jeong,Liu Wen,Tamannaah Bhatia,same
+1,low80,classroom_10_composite_01.png,seat_21,Daniel Radcliffe,Daniel Radcliffe,Jennifer Hudson,loss
+1,low80,classroom_10_composite_01.png,seat_22,Yoo Joon Sang,Yoo Joon Sang,Yoo Joon Sang,same
+1,low80,classroom_10_composite_01.png,seat_23,Sunny Leone,Priyanka Chopra Jonas,Cameron Diaz,same
+1,low80,classroom_10_composite_01.png,seat_24,Martin Sheen,Ian Somerhalder,Han Seok Kyu,same
+1,low80,classroom_10_composite_01.png,seat_25,Kirsten Dunst,Gwyneth Paltrow,Jennifer Lawrence,same
+1,low80,classroom_10_composite_01.png,seat_26,Kerry Washington,Katrina Kaif,Jennifer Lawrence,same
+1,low80,classroom_10_composite_01.png,seat_27,Keke Palmer,Jo Bo-ah,Jo Bo-ah,same
+1,low80,classroom_10_composite_01.png,seat_28,Chris Rock,,,same
+1,low80,classroom_10_composite_01.png,seat_29,Ayushmann Khurrana,Shahid Kapoor,Shahid Kapoor,same
+1,low80,classroom_10_composite_01.png,seat_30,Lee Min Ho,Kang Ha-neul,So Ji-sub,same
+1,low80,classroom_10_composite_01.png,seat_31,Han Hyo-joo,Gwyneth Paltrow,Gwyneth Paltrow,same
+1,low80,classroom_10_composite_01.png,seat_32,Kang Ha-neul,Jennifer Lawrence,Ji Chang Wook,same
+1,low80,classroom_10_composite_01.png,seat_33,Yami Gautam,Yami Gautam,Julia Roberts,loss
+1,low80,classroom_10_composite_01.png,seat_34,Nicole Kidman,Jessica Chastain,Sandra Bullock,same
+1,low80,classroom_10_composite_01.png,seat_35,Kim Go-eun,Han Hyo-joo,Kim Go-eun,gain
+1,low80,classroom_10_composite_01.png,seat_36,Clint Eastwood,Shahid Kapoor,Shahid Kapoor,same
+1,low80,classroom_10_composite_01.png,seat_37,Denzel Washington,Kangana Ranaut,Akshay Kumar,same
+1,low80,classroom_10_composite_01.png,seat_38,Aamir Khan,Priyanka Chopra Jonas,Akshay Kumar,same
+1,low80,classroom_10_composite_01.png,seat_39,Choi Ji-woo,Kim Yoon-jin,Kim Yoon-jin,same
+1,low80,classroom_10_composite_01.png,seat_40,Irrfan Khan,Charlize Theron,Irrfan Khan,gain
+1,low80,classroom_10_composite_01.png,seat_41,Tang Wei,Sandra Bullock,Sandra Bullock,same
+1,low80,classroom_10_composite_01.png,seat_42,Neha Sharma,Katrina Kaif,Katrina Kaif,same
+1,low80,classroom_10_composite_01.png,seat_43,Lee Da-hae,Kim Go-eun,Kim Go-eun,same
+1,low80,classroom_10_composite_01.png,seat_44,Andrew Garfield,Halle Berry,Taapsee Pannu,same
+1,low80,classroom_10_composite_01.png,seat_45,Rakul Preet Singh,Anne Hathaway,Kim Hyun-Joong,same
+1,low80,classroom_10_composite_01.png,seat_46,Sean Connery,,,same
+1,low80,classroom_10_composite_01.png,seat_47,Akshay Kumar,Kang Ha-neul,Kang Ha-neul,same
+1,low80,classroom_10_composite_01.png,seat_48,Disha Patani,Angela Bassett,Angela Bassett,same
+1,low80,classroom_11_composite_01.png,seat_01,Rachel McAdams,Jessica Chastain,Jessica Chastain,same
+1,low80,classroom_11_composite_01.png,seat_02,Salman Khan,Ian Somerhalder,Rajkummar Rao,same
+1,low80,classroom_11_composite_01.png,seat_03,Hema Malini,Ko So-young,Ko So-young,same
+1,low80,classroom_11_composite_01.png,seat_04,Nicole Kidman,Nicole Kidman,Nicole Kidman,same
+1,low80,classroom_11_composite_01.png,seat_05,Daniel Sharman,Vidya Balan,Oprah Winfrey,same
+1,low80,classroom_11_composite_01.png,seat_06,Morgan Freeman,Viola Davis,Denzel Washington,same
+1,low80,classroom_11_composite_01.png,seat_07,Jung Yu-mi,Kim Go-eun,Bae Suzy,same
+1,low80,classroom_11_composite_01.png,seat_08,Christopher Lloyd,Deepika Padukone,Deepika Padukone,same
+1,low80,classroom_11_composite_01.png,seat_09,Kerry Washington,Jensen Ackles,Ileana D_Cruz,same
+1,low80,classroom_11_composite_01.png,seat_10,Kim Hee-sun,Liu Wen,Cameron Diaz,same
+1,low80,classroom_11_composite_01.png,seat_11,Katrina Kaif,Vidya Balan,Vidya Balan,same
+1,low80,classroom_11_composite_01.png,seat_12,Lee Seung-gi,,,same
+1,low80,classroom_11_composite_01.png,seat_13,Kirsten Dunst,Bae Suzy,Kim Hee-sun,same
+1,low80,classroom_11_composite_01.png,seat_14,Gong Hyo-jin,Kim Go-eun,Kim Go-eun,same
+1,low80,classroom_11_composite_01.png,seat_15,Daniel Radcliffe,Park Bo-gum,Ian Somerhalder,same
+1,low80,classroom_11_composite_01.png,seat_16,Tang Wei,Gong Hyo-jin,Gong Hyo-jin,same
+1,low80,classroom_11_composite_01.png,seat_17,Yoo Joon Sang,Jackie Chan,James McAvoy,same
+1,low80,classroom_11_composite_01.png,seat_18,Lee Young-ae,Julia Roberts,Yami Gautam,same
+1,low80,classroom_11_composite_01.png,seat_19,Akshay Kumar,Akshay Kumar,Akshay Kumar,same
+1,low80,classroom_11_composite_01.png,seat_20,Choi Ji-woo,Gwyneth Paltrow,Park Hyung Sik,same
+1,low80,classroom_11_composite_01.png,seat_21,Amitabh Bachchan,Jensen Ackles,Jensen Ackles,same
+1,low80,classroom_11_composite_01.png,seat_22,Jackie Chan,Shahid Kapoor,Viola Davis,same
+1,low80,classroom_11_composite_01.png,seat_23,Jennifer Connelly,Bae Suzy,Jennifer Connelly,gain
+1,low80,classroom_11_composite_01.png,seat_24,Park Bo-gum,Kang Ha-neul,Kang Ha-neul,same
+1,low80,classroom_11_composite_01.png,seat_25,Kim Go-eun,Jo Bo-ah,Gwyneth Paltrow,same
+1,low80,classroom_11_composite_01.png,seat_26,Chris Rock,Taraji Henson,Vidya Balan,same
+1,low80,classroom_11_composite_01.png,seat_27,Lee Da-hae,Vidya Balan,Han Hyo-joo,same
+1,low80,classroom_11_composite_01.png,seat_28,Andrew Garfield,Akshay Kumar,Akshay Kumar,same
+1,low80,classroom_11_composite_01.png,seat_29,Aamir Khan,Akshay Kumar,Akshay Kumar,same
+1,low80,classroom_11_composite_01.png,seat_30,Clint Eastwood,Shahid Kapoor,Shahid Kapoor,same
+1,low80,classroom_11_composite_01.png,seat_31,Rakul Preet Singh,Rakul Preet Singh,Lee Da-hae,loss
+1,low80,classroom_11_composite_01.png,seat_32,Martin Sheen,Ian Somerhalder,Ian Somerhalder,same
+1,low80,classroom_11_composite_01.png,seat_33,Denzel Washington,Liu Wen,Liu Wen,same
+1,low80,classroom_11_composite_01.png,seat_34,Disha Patani,Angela Bassett,Natalie Portman,same
+1,low80,classroom_11_composite_01.png,seat_35,Angelababy,Angelababy,Angelababy,same
+1,low80,classroom_11_composite_01.png,seat_36,Harrison Ford,Emma Watson,Ryan Reynolds,same
+1,low80,classroom_11_composite_01.png,seat_37,Forest Whitaker,Jennifer Hudson,Forest Whitaker,gain
+1,low80,classroom_11_composite_01.png,seat_38,Ayushmann Khurrana,Shahid Kapoor,Shahid Kapoor,same
+1,low80,classroom_11_composite_01.png,seat_39,Taraji Henson,Angelina Jolie,Tamannaah Bhatia,same
+1,low80,classroom_11_composite_01.png,seat_40,Donald Sutherland,Jensen Ackles,Jensen Ackles,same
+1,low80,classroom_11_composite_01.png,seat_41,Kim Hye-ja,Park Min-young,Vidya Balan,same
+1,low80,classroom_11_composite_01.png,seat_42,Angela Lansbury,Gwyneth Paltrow,Priyanka Chopra Jonas,same
+1,low80,classroom_11_composite_01.png,seat_43,Neha Sharma,Priyanka Chopra Jonas,Priyanka Chopra Jonas,same
+1,low80,classroom_11_composite_01.png,seat_44,Sean Connery,Sushant Singh Rajput,Shahid Kapoor,same
+1,low80,classroom_11_composite_01.png,seat_45,Liu Xiaoqing,Lee Da-hae,Lee Da-hae,same
+1,low80,classroom_11_composite_01.png,seat_46,Yami Gautam,,,same
+1,low80,classroom_11_composite_01.png,seat_47,Robert Downey Jr,,,same
+1,low80,classroom_11_composite_01.png,seat_48,Irrfan Khan,Ian Somerhalder,Ian Somerhalder,same
+1,low80,classroom_11_composite_01.png,seat_49,Song Ok-sook,Katrina Kaif,Kim Go-eun,same
+1,low80,classroom_11_composite_01.png,seat_50,Saif Ali Khan,Robert Redford,Shahid Kapoor,same
+1,low80,classroom_11_composite_01.png,seat_51,Han Hyo-joo,Emma Watson,Daniel Gillies,same
+1,low80,classroom_11_composite_01.png,seat_52,Sameera Reddy,Jennifer Hudson,Halle Berry,same
+1,low80,classroom_11_composite_01.png,seat_53,Lee Min Ho,Angela Bassett,Angela Bassett,same
+1,low80,classroom_11_composite_01.png,seat_54,Ranbir Kapoor,Sandra Bullock,Shahid Kapoor,same
+1,low80,classroom_11_composite_01.png,seat_55,Park Bo-young,Ko So-young,Ko So-young,same
+1,low80,classroom_11_composite_01.png,seat_56,Ranveer Singh Bhavnani,Yami Gautam,Cameron Diaz,same
+1,low80,classroom_11_composite_01.png,seat_57,Sunny Leone,Esha Gupta,Esha Gupta,same
+1,low80,classroom_11_composite_01.png,seat_58,Keke Palmer,Keke Palmer,Jennifer Lawrence,loss
+1,low80,classroom_11_composite_01.png,seat_59,Jung Hae-in,Park Seo Joon,Mark Sheppard,same
+1,low80,classroom_11_composite_01.png,seat_60,Kang Ha-neul,Gwyneth Paltrow,Kim Go-eun,same
+1,low80,classroom_11_composite_01.png,seat_61,Yoon Yeo-jeong,Lee Da-hae,Lee Da-hae,same
+1,low80,composite_001_near_08p_template_01.png,seat_01,Chris Tucker,Shah Rukh Khan,Shah Rukh Khan,same
+1,low80,composite_001_near_08p_template_01.png,seat_02,Zhang Ziyi,Yoo Joon Sang,Julia Roberts,same
+1,low80,composite_001_near_08p_template_01.png,seat_03,Taapsee Pannu,Kareena Kapoor,Taapsee Pannu,gain
+1,low80,composite_001_near_08p_template_01.png,seat_04,Daniel Gillies,Akshay Kumar,Akshay Kumar,same
+1,low80,composite_001_near_08p_template_01.png,seat_05,Anupam Kher,Shahid Kapoor,Shahid Kapoor,same
+1,low80,composite_001_near_08p_template_01.png,seat_06,Charlize Theron,Sandra Bullock,Sandra Bullock,same
+1,low80,composite_001_near_08p_template_01.png,seat_07,Dustin Hoffman,Daniel Radcliffe,Daniel Radcliffe,same
+1,low80,composite_001_near_08p_template_01.png,seat_08,Queen Latifah,Yami Gautam,Yami Gautam,same
+1,low80,composite_002_near_08p_template_01.png,seat_01,Kirk Douglas,Shah Rukh Khan,Kirk Douglas,gain
+1,low80,composite_002_near_08p_template_01.png,seat_02,Emma Watson,Anushka Sharma,Cameron Diaz,same
+1,low80,composite_002_near_08p_template_01.png,seat_03,Fan Bingbing,Scarlett Johansson,Fan Bingbing,gain
+1,low80,composite_002_near_08p_template_01.png,seat_04,Choi Soo Jong,Yoo Joon Sang,Logan Lerman,same
+1,low80,composite_002_near_08p_template_01.png,seat_05,Chun Ho Jin,Shahid Kapoor,Shahid Kapoor,same
+1,low80,composite_002_near_08p_template_01.png,seat_06,Kim Yoon-jin,Ko So-young,Ko So-young,same
+1,low80,composite_002_near_08p_template_01.png,seat_07,Jet Li,Priyanka Chopra Jonas,Park Bo-gum,same
+1,low80,composite_002_near_08p_template_01.png,seat_08,Kim Yoo-jung,Esha Gupta,Yoo Joon Sang,same
+1,low80,composite_003_near_08p_template_02.png,seat_01,Billy Dee Williams,Billy Dee Williams,Billy Dee Williams,same
+1,low80,composite_003_near_08p_template_02.png,seat_02,Deepika Padukone,Deepika Padukone,Deepika Padukone,same
+1,low80,composite_003_near_08p_template_02.png,seat_03,Sushant Singh Rajput,Sushant Singh Rajput,Taapsee Pannu,loss
+1,low80,composite_003_near_08p_template_02.png,seat_04,Chris Tucker,Shah Rukh Khan,Taraji Henson,same
+1,low80,composite_003_near_08p_template_02.png,seat_05,Regina King,Katrina Kaif,Katrina Kaif,same
+1,low80,composite_003_near_08p_template_02.png,seat_06,Tommy Lee Jones,Gwyneth Paltrow,Harrison Ford,same
+1,low80,composite_003_near_08p_template_02.png,seat_07,Park Hyung Sik,,,same
+1,low80,composite_003_near_08p_template_02.png,seat_08,Halle Berry,Natalie Portman,Ko So-young,same
+1,low80,composite_004_near_08p_template_02.png,seat_01,Al Pacino,Akshay Kumar,Halle Berry,same
+1,low80,composite_004_near_08p_template_02.png,seat_02,Anushka Sharma,Vidya Balan,Scarlett Johansson,same
+1,low80,composite_004_near_08p_template_02.png,seat_03,Donnie Yen,Akshay Kumar,Lee Seung-gi,same
+1,low80,composite_004_near_08p_template_02.png,seat_04,Hugh Jackman,Priyanka Chopra Jonas,Priyanka Chopra Jonas,same
+1,low80,composite_004_near_08p_template_02.png,seat_05,Gwyneth Paltrow,Liu Wen,Liu Wen,same
+1,low80,composite_004_near_08p_template_02.png,seat_06,Lee Sung Min,Yoo Joon Sang,Gong Yoo,same
+1,low80,composite_004_near_08p_template_02.png,seat_07,Gong Yoo,,,same
+1,low80,composite_004_near_08p_template_02.png,seat_08,Sanaa Lathan,Angela Bassett,Angelina Jolie,same
+1,low80,composite_005_near_08p_template_03.png,seat_01,Chris Hemsworth,Ian Somerhalder,Ian Somerhalder,same
+1,low80,composite_005_near_08p_template_03.png,seat_02,Angelina Jolie,Liu Wen,Park Shin-hye,same
+1,low80,composite_005_near_08p_template_03.png,seat_03,Julia Roberts,Priyanka Chopra Jonas,Vidya Balan,same
+1,low80,composite_005_near_08p_template_03.png,seat_04,Wesley Snipes,Yoo Joon Sang,Queen Latifah,same
+1,low80,composite_005_near_08p_template_03.png,seat_05,Lee Byung-hun,Robert Redford,Robert Redford,same
+1,low80,composite_005_near_08p_template_03.png,seat_06,Stephen Amell,Priyanka Chopra Jonas,Priyanka Chopra Jonas,same
+1,low80,composite_005_near_08p_template_03.png,seat_07,Song Joong Ki,Scarlett Johansson,Scarlett Johansson,same
+1,low80,composite_005_near_08p_template_03.png,seat_08,Amy Adams,Katrina Kaif,Katrina Kaif,same
+1,low80,composite_006_near_08p_template_04.png,seat_01,Chris Pratt,Ayushmann Khurrana,Anil Kapoor,same
+1,low80,composite_006_near_08p_template_04.png,seat_02,Kim Hae-sook,Gwyneth Paltrow,Julia Roberts,same
+1,low80,composite_006_near_08p_template_04.png,seat_03,James McAvoy,Amy Adams,Amy Adams,same
+1,low80,composite_006_near_08p_template_04.png,seat_04,Michael Jordan,Shah Rukh Khan,Shah Rukh Khan,same
+1,low80,composite_006_near_08p_template_04.png,seat_05,Ian Somerhalder,Ian Somerhalder,Ian Somerhalder,same
+1,low80,composite_006_near_08p_template_04.png,seat_06,Patrick Stewart,Sandra Bullock,Sandra Bullock,same
+1,low80,composite_006_near_08p_template_04.png,seat_07,Park Shin Yang,Cameron Diaz,Jennifer Hudson,same
+1,low80,composite_006_near_08p_template_04.png,seat_08,Tika Sumpter,Scarlett Johansson,Scarlett Johansson,same
+1,low80,composite_007_near_08p_template_04_test.png,seat_01,Shah Rukh Khan,Anil Kapoor,Laurence Fishburne,same
+1,low80,composite_007_near_08p_template_04_test.png,seat_02,Cameron Diaz,Anushka Sharma,Anushka Sharma,same
+1,low80,composite_007_near_08p_template_04_test.png,seat_03,Shahid Kapoor,Julia Roberts,Julia Roberts,same
+1,low80,composite_007_near_08p_template_04_test.png,seat_04,Snoop Dogg,Jensen Ackles,Snoop Dogg,gain
+1,low80,composite_007_near_08p_template_04_test.png,seat_05,Arjun Rampal,Jennifer Hudson,Jennifer Hudson,same
+1,low80,composite_007_near_08p_template_04_test.png,seat_06,Ji Chang Wook,Kim Hyun-Joong,Ian McKellen,same
+1,low80,composite_007_near_08p_template_04_test.png,seat_07,Chris Pine,Cameron Diaz,Ben Kingsley,same
+1,low80,composite_007_near_08p_template_04_test.png,seat_08,Viola Davis,Angela Bassett,Angela Bassett,same
+1,low80,composite_008_near_15p_template_05.png,seat_01,Robert De Niro,Shah Rukh Khan,Cameron Diaz,same
+1,low80,composite_008_near_15p_template_05.png,seat_02,Ruby Dee,Oprah Winfrey,Lee Mi Sook,same
+1,low80,composite_008_near_15p_template_05.png,seat_03,Hugh Dancy,Shahid Kapoor,Shahid Kapoor,same
+1,low80,composite_008_near_15p_template_05.png,seat_04,Kim Soo Hyun,Yoo Joon Sang,Gong Yoo,same
+1,low80,composite_008_near_15p_template_05.png,seat_05,Jennifer Hudson,Park Shin-hye,Gabrielle Union,same
+1,low80,composite_008_near_15p_template_05.png,seat_06,Shaquille O_Neal,Logan Lerman,Logan Lerman,same
+1,low80,composite_008_near_15p_template_05.png,seat_07,Natalie Portman,Priyanka Chopra Jonas,Shahid Kapoor,same
+1,low80,composite_008_near_15p_template_05.png,seat_08,Jon Voight,Harrison Ford,Jon Voight,gain
+1,low80,composite_008_near_15p_template_05.png,seat_09,Scarlett Johansson,Angela Bassett,Scarlett Johansson,gain
+1,low80,composite_008_near_15p_template_05.png,seat_10,Oprah Winfrey,Liu Wen,Scarlett Johansson,same
+1,low80,composite_008_near_15p_template_05.png,seat_11,Paul Wesley,Angelina Jolie,Chris Pine,same
+1,low80,composite_008_near_15p_template_05.png,seat_12,Rajkummar Rao,Deepika Padukone,Ian Somerhalder,same
+1,low80,composite_008_near_15p_template_05.png,seat_13,Anne Hathaway,Liu Wen,Anne Hathaway,gain
+1,low80,composite_008_near_15p_template_05.png,seat_14,Joseph Morgan,Joseph Morgan,Scarlett Johansson,loss
+1,low80,composite_008_near_15p_template_05.png,seat_15,Steven R. McQueen,Akshay Kumar,Akshay Kumar,same
+1,low80,composite_009_near_15p_template_05.png,seat_01,Tom Selleck,Denzel Washington,Robert Redford,same
+1,low80,composite_009_near_15p_template_05.png,seat_02,Kareena Kapoor,Vidya Balan,Julia Roberts,same
+1,low80,composite_009_near_15p_template_05.png,seat_03,Steve Martin,Shahid Kapoor,Harrison Ford,same
+1,low80,composite_009_near_15p_template_05.png,seat_04,Jensen Ackles,Jensen Ackles,Taraji Henson,loss
+1,low80,composite_009_near_15p_template_05.png,seat_05,Vidya Balan,Vidya Balan,Vidya Balan,same
+1,low80,composite_009_near_15p_template_05.png,seat_06,Jeong Bo Seok,Jung Hae-in,Jung Hae-in,same
+1,low80,composite_009_near_15p_template_05.png,seat_07,Octavia Spencer,Octavia Spencer,Octavia Spencer,same
+1,low80,composite_009_near_15p_template_05.png,seat_08,Michael Fassbender,Akshay Kumar,Harrison Ford,same
+1,low80,composite_009_near_15p_template_05.png,seat_09,Liu Wen,Yoo Joon Sang,Yoo Joon Sang,same
+1,low80,composite_009_near_15p_template_05.png,seat_10,Shraddha Kapoor,Kim Go-eun,Julia Roberts,same
+1,low80,composite_009_near_15p_template_05.png,seat_11,Kim Woo Bin,Angelina Jolie,Chris Pine,same
+1,low80,composite_009_near_15p_template_05.png,seat_12,Ryan Reynolds,Esha Gupta,Angela Bassett,same
+1,low80,composite_009_near_15p_template_05.png,seat_13,Priyanka Chopra Jonas,Kareena Kapoor,Priyanka Chopra Jonas,gain
+1,low80,composite_009_near_15p_template_05.png,seat_14,Jamie Foxx,Jamie Foxx,Chris Rock,loss
+1,low80,composite_009_near_15p_template_05.png,seat_15,Tyler Hoechlin,Shahid Kapoor,Shahid Kapoor,same
+1,low80,composite_010_near_15p_template_06.png,seat_01,Han Ji-min,Julia Roberts,Zhang Ziyi,same
+1,low80,composite_010_near_15p_template_06.png,seat_02,Chris Evans,Shahid Kapoor,Shahid Kapoor,same
+1,low80,composite_010_near_15p_template_06.png,seat_03,Jennifer Lawrence,Jennifer Lawrence,Jennifer Lawrence,same
+1,low80,composite_010_near_15p_template_06.png,seat_04,Angela Bassett,Jennifer Hudson,Jennifer Hudson,same
+1,low80,composite_010_near_15p_template_06.png,seat_05,Hrithik Roshan,Choi Min Soo,Park Hyung Sik,same
+1,low80,composite_010_near_15p_template_06.png,seat_06,Gong Li,Anne Hathaway,Anne Hathaway,same
+1,low80,composite_010_near_15p_template_06.png,seat_07,Ileana D_Cruz,Yoo Joon Sang,Yoo Joon Sang,same
+1,low80,composite_010_near_15p_template_06.png,seat_08,William Shatner,Han Seok Kyu,Kirk Douglas,same
+1,low80,composite_010_near_15p_template_06.png,seat_09,Tamannaah Bhatia,Liu Wen,Angelina Jolie,same
+1,low80,composite_010_near_15p_template_06.png,seat_10,Logan Lerman,Shahid Kapoor,Shahid Kapoor,same
+1,low80,composite_010_near_15p_template_06.png,seat_11,Alfre Woodard,Viola Davis,Oprah Winfrey,same
+1,low80,composite_010_near_15p_template_06.png,seat_12,Regina Hall,Angela Bassett,Angela Bassett,same
+1,low80,composite_010_near_15p_template_06.png,seat_13,Ben Kingsley,Yoo Joon Sang,Yoo Joon Sang,same
+1,low80,composite_010_near_15p_template_06.png,seat_14,Nargis Fakhri,Kareena Kapoor,Julia Roberts,same
+1,low80,composite_010_near_15p_template_06.png,seat_15,Cha Eun Woo,Jensen Ackles,Lee Min Ho,same
+1,low80,composite_011_near_15p_template_06.png,seat_01,Esha Gupta,Kareena Kapoor,Angelina Jolie,same
+1,low80,composite_011_near_15p_template_06.png,seat_02,Anthony Hopkins,Shahid Kapoor,Shahid Kapoor,same
+1,low80,composite_011_near_15p_template_06.png,seat_03,Seo Ye-ji,Jennifer Lawrence,Jennifer Lawrence,same
+1,low80,composite_011_near_15p_template_06.png,seat_04,Bhanurekha Ganesan,Bhanurekha Ganesan,Bhanurekha Ganesan,same
+1,low80,composite_011_near_15p_template_06.png,seat_05,Cha In Pyo,Song Joong Ki,Shah Rukh Khan,same
+1,low80,composite_011_near_15p_template_06.png,seat_06,Emily Blunt,Emily Blunt,Cameron Diaz,loss
+1,low80,composite_011_near_15p_template_06.png,seat_07,Lee Sung-kyung,Yoo Joon Sang,Yoo Joon Sang,same
+1,low80,composite_011_near_15p_template_06.png,seat_08,Kit Harington,Yoo Joon Sang,Shahid Kapoor,same
+1,low80,composite_011_near_15p_template_06.png,seat_09,Jun Ji-hyun,Liu Wen,Liu Wen,same
+1,low80,composite_011_near_15p_template_06.png,seat_10,Michael Douglas,Hrithik Roshan,Daniel Gillies,same
+1,low80,composite_011_near_15p_template_06.png,seat_11,Gabrielle Union,Angela Bassett,Kim Yoon-jin,same
+1,low80,composite_011_near_15p_template_06.png,seat_12,Sandra Bullock,Vidya Balan,Kim Yoon-jin,same
+1,low80,composite_011_near_15p_template_06.png,seat_13,Ian McKellen,Yoo Joon Sang,Ian McKellen,gain
+1,low80,composite_011_near_15p_template_06.png,seat_14,Hwasa,Ko So-young,Yami Gautam,same
+1,low80,composite_011_near_15p_template_06.png,seat_15,Nawazuddin Siddiqui,Shahid Kapoor,Ben Kingsley,same
+1,low80,composite_012_near_15p_template_06.png,seat_01,Jessica Chastain,Kriti Sanon,Cameron Diaz,same
+1,low80,composite_012_near_15p_template_06.png,seat_02,Mark Sheppard,Al Pacino,Daniel Gillies,same
+1,low80,composite_012_near_15p_template_06.png,seat_03,Alia Bhatt,Emily Blunt,Angelina Jolie,same
+1,low80,composite_012_near_15p_template_06.png,seat_04,Lee Mi Sook,Yoo Joon Sang,Ben Kingsley,same
+1,low80,composite_012_near_15p_template_06.png,seat_05,Troy Baker,Kim Hyun-Joong,Kim Hyun-Joong,same
+1,low80,composite_012_near_15p_template_06.png,seat_06,Winona Ryder,Anne Hathaway,Cameron Diaz,same
+1,low80,composite_012_near_15p_template_06.png,seat_07,Robin Wright,Akshay Kumar,Cameron Diaz,same
+1,low80,composite_012_near_15p_template_06.png,seat_08,Will Smith,Will Smith,Will Smith,same
+1,low80,composite_012_near_15p_template_06.png,seat_09,Kangana Ranaut,Vidya Balan,Vidya Balan,same
+1,low80,composite_012_near_15p_template_06.png,seat_10,Michael Caine,Harrison Ford,Ian McKellen,same
+1,low80,composite_012_near_15p_template_06.png,seat_11,Jo Bo-ah,Song Ok-sook,Hema Malini,same
+1,low80,composite_012_near_15p_template_06.png,seat_12,Park Shin-hye,Katrina Kaif,Vidya Balan,same
+1,low80,composite_012_near_15p_template_06.png,seat_13,Kim Hyun-Joong,Kim Hyun-Joong,Kim Hyun-Joong,same
+1,low80,composite_012_near_15p_template_06.png,seat_14,Bae Suzy,Ko So-young,Kim Hyun-Joong,same
+1,low80,composite_012_near_15p_template_06.png,seat_15,Eddie Murphy,Priyanka Chopra Jonas,Will Smith,same
+1,low80,composite_013_far_59p_template_09.png,seat_01,Jennifer Connelly,Vidya Balan,Angelina Jolie,same
+1,low80,composite_013_far_59p_template_09.png,seat_02,Martin Sheen,Han Seok Kyu,Han Seok Kyu,same
+1,low80,composite_013_far_59p_template_09.png,seat_03,Rachel McAdams,Hema Malini,Kim Hee-sun,same
+1,low80,composite_013_far_59p_template_09.png,seat_04,Yoon Yeo-jeong,Jo Bo-ah,Jo Bo-ah,same
+1,low80,composite_013_far_59p_template_09.png,seat_05,Aamir Khan,Akshay Kumar,Harrison Ford,same
+1,low80,composite_013_far_59p_template_09.png,seat_06,Harrison Ford,Vishal Veeru Devgan,Harrison Ford,gain
+1,low80,composite_013_far_59p_template_09.png,seat_07,Taraji Henson,Angela Bassett,Kim Yoon-jin,same
+1,low80,composite_013_far_59p_template_09.png,seat_08,Song Ok-sook,Priyanka Chopra Jonas,Choi Soo Jong,same
+1,low80,composite_013_far_59p_template_09.png,seat_09,Katrina Kaif,Vidya Balan,Vidya Balan,same
+1,low80,composite_013_far_59p_template_09.png,seat_10,Kim Hee-sun,Ko So-young,Anne Hathaway,same
+1,low80,composite_013_far_59p_template_09.png,seat_11,Angelababy,Liu Wen,Liu Wen,same
+1,low80,composite_013_far_59p_template_09.png,seat_12,Ranbir Kapoor,Daniel Radcliffe,Daniel Radcliffe,same
+1,low80,composite_013_far_59p_template_09.png,seat_13,Lee Young-ae,Angela Bassett,Lee Joon Gi,same
+1,low80,composite_013_far_59p_template_09.png,seat_14,Kirsten Dunst,Jo Bo-ah,Jo Bo-ah,same
+1,low80,composite_013_far_59p_template_09.png,seat_15,Yoo Joon Sang,Yoo Joon Sang,Lee Seung-gi,loss
+1,low80,composite_013_far_59p_template_09.png,seat_16,Kerry Washington,Jensen Ackles,Anushka Sharma,same
+1,low80,composite_013_far_59p_template_09.png,seat_17,Morgan Freeman,Morgan Freeman,Morgan Freeman,same
+1,low80,composite_013_far_59p_template_09.png,seat_18,Liu Xiaoqing,Ko So-young,Ko So-young,same
+1,low80,composite_013_far_59p_template_09.png,seat_19,Park Bo-gum,Anushka Sharma,Anushka Sharma,same
+1,low80,composite_013_far_59p_template_09.png,seat_20,Han Hyo-joo,Liu Wen,Scarlett Johansson,same
+1,low80,composite_013_far_59p_template_09.png,seat_21,Ayushmann Khurrana,Shahid Kapoor,Shahid Kapoor,same
+1,low80,composite_013_far_59p_template_09.png,seat_22,Lee Min Ho,Liu Wen,Liu Wen,same
+1,low80,composite_013_far_59p_template_09.png,seat_23,Jung Yu-mi,Gwyneth Paltrow,Kim Go-eun,same
+1,low80,composite_013_far_59p_template_09.png,seat_24,Kang Ha-neul,Kang Ha-neul,Park Hyung Sik,loss
+1,low80,composite_013_far_59p_template_09.png,seat_25,Nicole Kidman,Sandra Bullock,Julia Roberts,same
+1,low80,composite_013_far_59p_template_09.png,seat_26,Sunny Leone,Angela Bassett,Yami Gautam,same
+1,low80,composite_013_far_59p_template_09.png,seat_27,Kim Go-eun,Kim Go-eun,Kim Go-eun,same
+1,low80,composite_013_far_59p_template_09.png,seat_28,Andrew Garfield,Akshay Kumar,Akshay Kumar,same
+1,low80,composite_013_far_59p_template_09.png,seat_29,Irrfan Khan,Jackie Chan,Daniel Radcliffe,same
+1,low80,composite_013_far_59p_template_09.png,seat_30,Daniel Radcliffe,Anushka Sharma,Ian Somerhalder,same
+1,low80,composite_013_far_59p_template_09.png,seat_31,Angela Lansbury,Gwyneth Paltrow,Natalie Portman,same
+1,low80,composite_013_far_59p_template_09.png,seat_32,Denzel Washington,Yoo Joon Sang,Angela Bassett,same
+1,low80,composite_013_far_59p_template_09.png,seat_33,Kim Tae-ri,Jo Bo-ah,Bae Suzy,same
+1,low80,composite_013_far_59p_template_09.png,seat_34,Neha Sharma,Priyanka Chopra Jonas,Priyanka Chopra Jonas,same
+1,low80,composite_013_far_59p_template_09.png,seat_35,Yami Gautam,Keke Palmer,Vidya Balan,same
+1,low80,composite_013_far_59p_template_09.png,seat_36,Akshay Kumar,Shahid Kapoor,Shahid Kapoor,same
+1,low80,composite_013_far_59p_template_09.png,seat_37,Ranveer Singh Bhavnani,Daniel Radcliffe,Daniel Radcliffe,same
+1,low80,composite_013_far_59p_template_09.png,seat_38,Robert Duvall,Jessica Chastain,Troy Baker,same
+1,low80,composite_013_far_59p_template_09.png,seat_39,Disha Patani,Jennifer Connelly,Kim Yoon-jin,same
+1,low80,composite_013_far_59p_template_09.png,seat_40,Colton Haynes,Jackie Chan,Angela Bassett,same
+1,low80,composite_013_far_59p_template_09.png,seat_41,Lee Da-hae,Kim Go-eun,Kim Go-eun,same
+1,low80,composite_013_far_59p_template_09.png,seat_42,Tang Wei,Scarlett Johansson,Scarlett Johansson,same
+1,low80,composite_013_far_59p_template_09.png,seat_43,Kim Hye-ja,Priyanka Chopra Jonas,Priyanka Chopra Jonas,same
+1,low80,composite_013_far_59p_template_09.png,seat_44,Lee Seung-gi,Kim Woo Bin,Shahid Kapoor,same
+1,low80,composite_013_far_59p_template_09.png,seat_45,Shabana Azmi,Gwyneth Paltrow,Gwyneth Paltrow,same
+1,low80,composite_013_far_59p_template_09.png,seat_46,Donald Sutherland,Liu Wen,Jensen Ackles,same
+1,low80,composite_013_far_59p_template_09.png,seat_47,Song Seung Heon,Priyanka Chopra Jonas,Shahid Kapoor,same
+1,low80,composite_013_far_59p_template_09.png,seat_48,Lee Jong Suk,Han Ji-min,Jo Jae Hyun,same
+1,low80,composite_013_far_59p_template_09.png,seat_49,Keke Palmer,Taraji Henson,Choi Ji-woo,same
+1,low80,composite_013_far_59p_template_09.png,seat_50,Robert Downey Jr,Gwyneth Paltrow,Shahid Kapoor,same
+1,low80,composite_013_far_59p_template_09.png,seat_51,Park Min-young,Bae Suzy,Bae Suzy,same
+1,low80,composite_013_far_59p_template_09.png,seat_52,Gong Hyo-jin,Gwyneth Paltrow,Gwyneth Paltrow,same
+1,low80,composite_013_far_59p_template_09.png,seat_53,Gloria Stuart,Ian Somerhalder,Ian Somerhalder,same
+1,low80,composite_013_far_59p_template_09.png,seat_54,John Abraham,Priyanka Chopra Jonas,Shahid Kapoor,same
+1,low80,composite_013_far_59p_template_09.png,seat_55,Ko So-young,Katrina Kaif,Emily Blunt,same
+1,low80,composite_013_far_59p_template_09.png,seat_56,Robert Redford,Logan Lerman,Yoo Joon Sang,same
+1,low80,composite_013_far_59p_template_09.png,seat_57,Im Ye-jin,Jo Bo-ah,Jo Bo-ah,same
+1,low80,composite_013_far_59p_template_09.png,seat_58,Govind Arun Ahuja,,,same
+1,low80,composite_013_far_59p_template_09.png,seat_59,Vaani KapoorSara Ali Khan,Taraji Henson,Kim Go-eun,same
+1,low80,composite_014_far_59p_template_09.png,seat_01,Kriti Sanon,Deepika Padukone,Anushka Sharma,same
+1,low80,composite_014_far_59p_template_09.png,seat_02,Michael Fassbender,Akshay Kumar,Akshay Kumar,same
+1,low80,composite_014_far_59p_template_09.png,seat_03,Kim So-hyun,Jo Bo-ah,Jo Bo-ah,same
+1,low80,composite_014_far_59p_template_09.png,seat_04,Vidya Balan,Kim Go-eun,Kim Hee-sun,same
+1,low80,composite_014_far_59p_template_09.png,seat_05,Ice Cube,Michael Fassbender,Ice Cube,gain
+1,low80,composite_014_far_59p_template_09.png,seat_06,Jensen Ackles,Angelina Jolie,Angelina Jolie,same
+1,low80,composite_014_far_59p_template_09.png,seat_07,Lee Ji-ah,Kim Tae-ri,Kim Tae-ri,same
+1,low80,composite_014_far_59p_template_09.png,seat_08,Kang Han-na,Ranveer Singh Bhavnani,Kang Han-na,gain
+1,low80,composite_014_far_59p_template_09.png,seat_09,Pooja Hegde,Kim Go-eun,Kim Go-eun,same
+1,low80,composite_014_far_59p_template_09.png,seat_10,Cameron Diaz,Kareena Kapoor,Cameron Diaz,gain
+1,low80,composite_014_far_59p_template_09.png,seat_11,Angelina Jolie,Angela Bassett,Angela Bassett,same
+1,low80,composite_014_far_59p_template_09.png,seat_12,Chris Evans,Daniel Radcliffe,Shahid Kapoor,same
+1,low80,composite_014_far_59p_template_09.png,seat_13,Hema Malini,Scarlett Johansson,Kim Yoon-jin,same
+1,low80,composite_014_far_59p_template_09.png,seat_14,Queen Latifah,Octavia Spencer,Queen Latifah,gain
+1,low80,composite_014_far_59p_template_09.png,seat_15,Michael B. Jordan,Nawazuddin Siddiqui,Chris Hemsworth,same
+1,low80,composite_014_far_59p_template_09.png,seat_16,Deepika Padukone,Angela Bassett,Kim Yoon-jin,same
+1,low80,composite_014_far_59p_template_09.png,seat_17,Robert De Niro,Daniel Radcliffe,Shah Rukh Khan,same
+1,low80,composite_014_far_59p_template_09.png,seat_18,Gwyneth Paltrow,Anushka Sharma,Anushka Sharma,same
+1,low80,composite_014_far_59p_template_09.png,seat_19,Jung Hae-in,Jennifer Lawrence,Ian McKellen,same
+1,low80,composite_014_far_59p_template_09.png,seat_20,Charlize Theron,Amy Adams,Amy Adams,same
+1,low80,composite_014_far_59p_template_09.png,seat_21,Park Seo Joon,Neha Sharma,Neha Sharma,same
+1,low80,composite_014_far_59p_template_09.png,seat_22,Kirk Douglas,Gwyneth Paltrow,Anushka Sharma,same
+1,low80,composite_014_far_59p_template_09.png,seat_23,Oprah Winfrey,Octavia Spencer,Oprah Winfrey,gain
+1,low80,composite_014_far_59p_template_09.png,seat_24,Stephen Amell,Shahid Kapoor,Shahid Kapoor,same
+1,low80,composite_014_far_59p_template_09.png,seat_25,Natalie Portman,Natalie Portman,Natalie Portman,same
+1,low80,composite_014_far_59p_template_09.png,seat_26,Priyanka Chopra Jonas,Angela Bassett,Tamannaah Bhatia,same
+1,low80,composite_014_far_59p_template_09.png,seat_27,Jennifer Lawrence,Gwyneth Paltrow,Gwyneth Paltrow,same
+1,low80,composite_014_far_59p_template_09.png,seat_28,Song Joong Ki,Daniel Radcliffe,Anushka Sharma,same
+1,low80,composite_014_far_59p_template_09.png,seat_29,Lee Byung-hun,Priyanka Chopra Jonas,Shahid Kapoor,same
+1,low80,composite_014_far_59p_template_09.png,seat_30,So Ji-sub,Ian Somerhalder,Angela Bassett,same
+1,low80,composite_014_far_59p_template_09.png,seat_31,Gong Li,Gwyneth Paltrow,Kim Yoon-jin,same
+1,low80,composite_014_far_59p_template_09.png,seat_32,Ian Somerhalder,Shahid Kapoor,Robert De Niro,same
+1,low80,composite_014_far_59p_template_09.png,seat_33,Jennifer Hudson,Liu Wen,Liu Wen,same
+1,low80,composite_014_far_59p_template_09.png,seat_34,Emma Watson,Gwyneth Paltrow,Julia Roberts,same
+1,low80,composite_014_far_59p_template_09.png,seat_35,Amy Adams,Jessica Chastain,Jessica Chastain,same
+1,low80,composite_014_far_59p_template_09.png,seat_36,Michael Douglas,Shahid Kapoor,Shahid Kapoor,same
+1,low80,composite_014_far_59p_template_09.png,seat_37,Hugh Jackman,Shahid Kapoor,Shahid Kapoor,same
+1,low80,composite_014_far_59p_template_09.png,seat_38,Paul Wesley,Scarlett Johansson,Shahid Kapoor,same
+1,low80,composite_014_far_59p_template_09.png,seat_39,Tamannaah Bhatia,Rakul Preet Singh,Hema Malini,same
+1,low80,composite_014_far_59p_template_09.png,seat_40,Steve Martin,Patrick Stewart,Julia Roberts,same
+1,low80,composite_014_far_59p_template_09.png,seat_41,Halle Berry,Gwyneth Paltrow,Ko So-young,same
+1,low80,composite_014_far_59p_template_09.png,seat_42,Viola Davis,Deepika Padukone,Taraji Henson,same
+1,low80,composite_014_far_59p_template_09.png,seat_43,Anushka Sharma,Liu Wen,Yami Gautam,same
+1,low80,composite_014_far_59p_template_09.png,seat_44,Joseph Morgan,Ian Somerhalder,Ian Somerhalder,same
+1,low80,composite_014_far_59p_template_09.png,seat_45,Regina Hall,Angela Bassett,Julia Roberts,same
+1,low80,composite_014_far_59p_template_09.png,seat_46,Ryan Reynolds,Jennifer Hudson,Shahid Kapoor,same
+1,low80,composite_014_far_59p_template_09.png,seat_47,Shah Rukh Khan,Shah Rukh Khan,Shah Rukh Khan,same
+1,low80,composite_014_far_59p_template_09.png,seat_48,Hrithik Roshan,Natalie Portman,Hrithik Roshan,gain
+1,low80,composite_014_far_59p_template_09.png,seat_49,Angela Bassett,Angela Bassett,Angela Bassett,same
+1,low80,composite_014_far_59p_template_09.png,seat_50,Jet Li,Gwyneth Paltrow,Lee Seung-gi,same
+1,low80,composite_014_far_59p_template_09.png,seat_51,Bae Suzy,Ko So-young,Ko So-young,same
+1,low80,composite_014_far_59p_template_09.png,seat_52,Taapsee Pannu,Rakul Preet Singh,Taapsee Pannu,gain
+1,low80,composite_014_far_59p_template_09.png,seat_53,Park Bo-young,Katrina Kaif,Vidya Balan,same
+1,low80,composite_014_far_59p_template_09.png,seat_54,Chris Hemsworth,Scarlett Johansson,Logan Lerman,same
+1,low80,composite_014_far_59p_template_09.png,seat_55,Kangana Ranaut,Vaani KapoorSara Ali Khan,Kim Go-eun,same
+1,low80,composite_014_far_59p_template_09.png,seat_56,Shahid Kapoor,Hrithik Roshan,Shahid Kapoor,gain
+1,low80,composite_014_far_59p_template_09.png,seat_57,Ileana D_Cruz,Katrina Kaif,Katrina Kaif,same
+1,low80,composite_014_far_59p_template_09.png,seat_58,Patrick Stewart,Kim Woo Bin,Shahid Kapoor,same
+1,low80,composite_014_far_59p_template_09.png,seat_59,Emily Blunt,Sandra Bullock,Jo Bo-ah,same
+1,low80,composite_015_far_59p_template_09.png,seat_01,Scarlett Johansson,Ko So-young,Julia Roberts,same
+1,low80,composite_015_far_59p_template_09.png,seat_02,Troy Baker,Jensen Ackles,Jensen Ackles,same
+1,low80,composite_015_far_59p_template_09.png,seat_03,Julia Roberts,Kareena Kapoor,Ian Somerhalder,same
+1,low80,composite_015_far_59p_template_09.png,seat_04,Natalie Portman,Scarlett Johansson,Scarlett Johansson,same
+1,low80,composite_015_far_59p_template_09.png,seat_05,Clint Eastwood,Harrison Ford,Clint Eastwood,gain
+1,low80,composite_015_far_59p_template_09.png,seat_06,Gong Yoo,Jung Hae-in,Jung Hae-in,same
+1,low80,composite_015_far_59p_template_09.png,seat_07,Octavia Spencer,Jo Bo-ah,Jo Bo-ah,same
+1,low80,composite_015_far_59p_template_09.png,seat_08,Nargis Fakhri,Priyanka Chopra Jonas,Nargis Fakhri,gain
+1,low80,composite_015_far_59p_template_09.png,seat_09,Lee Sung-kyung,Gong Yoo,Sandra Bullock,same
+1,low80,composite_015_far_59p_template_09.png,seat_10,Han Ji-min,Anne Hathaway,Anne Hathaway,same
+1,low80,composite_015_far_59p_template_09.png,seat_11,Jessica Chastain,Angela Bassett,Julia Roberts,same
+1,low80,composite_015_far_59p_template_09.png,seat_12,Chris Pratt,Yoo Joon Sang,Shahid Kapoor,same
+1,low80,composite_015_far_59p_template_09.png,seat_13,Sandra Bullock,Sandra Bullock,Sandra Bullock,same
+1,low80,composite_015_far_59p_template_09.png,seat_14,Bhanurekha Ganesan,Kim Go-eun,Bhanurekha Ganesan,gain
+1,low80,composite_015_far_59p_template_09.png,seat_15,Daniel Gillies,Daniel Radcliffe,Chris Hemsworth,same
+1,low80,composite_015_far_59p_template_09.png,seat_16,Choi Ji-woo,Choi Ji-woo,Kim Yoon-jin,loss
+1,low80,composite_015_far_59p_template_09.png,seat_17,Chun Ho Jin,So Ji-sub,Ian Somerhalder,same
+1,low80,composite_015_far_59p_template_09.png,seat_18,Alfre Woodard,Gwyneth Paltrow,Lee Joon Gi,same
+1,low80,composite_015_far_59p_template_09.png,seat_19,Jamie Foxx,Jennifer Hudson,Jennifer Hudson,same
+1,low80,composite_015_far_59p_template_09.png,seat_20,Shraddha Kapoor,Priyanka Chopra Jonas,Priyanka Chopra Jonas,same
+1,low80,composite_015_far_59p_template_09.png,seat_21,Kim Soo Hyun,Scarlett Johansson,Kim Soo Hyun,gain
+1,low80,composite_015_far_59p_template_09.png,seat_22,Rajkummar Rao,Rakul Preet Singh,Shahid Kapoor,same
+1,low80,composite_015_far_59p_template_09.png,seat_23,Sanaa Lathan,Vidya Balan,Vidya Balan,same
+1,low80,composite_015_far_59p_template_09.png,seat_24,Ian McKellen,Ian McKellen,Ian McKellen,same
+1,low80,composite_015_far_59p_template_09.png,seat_25,Anne Hathaway,Nargis Fakhri,Scarlett Johansson,same
+1,low80,composite_015_far_59p_template_09.png,seat_26,Kareena Kapoor,Yami Gautam,Bae Suzy,same
+1,low80,composite_015_far_59p_template_09.png,seat_27,Robin Wright,Kim Hee-sun,Kim Go-eun,same
+1,low80,composite_015_far_59p_template_09.png,seat_28,Tom Selleck,Priyanka Chopra Jonas,Shahid Kapoor,same
+1,low80,composite_015_far_59p_template_09.png,seat_29,Kim Woo Bin,Scarlett Johansson,Angela Bassett,same
+1,low80,composite_015_far_59p_template_09.png,seat_30,Samuel L. Jackson,Nicole Kidman,Angela Bassett,same
+1,low80,composite_015_far_59p_template_09.png,seat_31,Park Shin-hye,Liu Wen,Park Shin-hye,gain
+1,low80,composite_015_far_59p_template_09.png,seat_32,Mark Sheppard,,,same
+1,low80,composite_015_far_59p_template_09.png,seat_33,Kim Hae-sook,Jo Bo-ah,Choi Ji-woo,same
+1,low80,composite_015_far_59p_template_09.png,seat_34,Alia Bhatt,Natalie Portman,Anne Hathaway,same
+1,low80,composite_015_far_59p_template_09.png,seat_35,Lee Mi Sook,Rakul Preet Singh,Jun Ji-hyun,same
+1,low80,composite_015_far_59p_template_09.png,seat_36,William Shatner,,,same
+1,low80,composite_015_far_59p_template_09.png,seat_37,Will Smith,Gabrielle Union,Gong Yoo,same
+1,low80,composite_015_far_59p_template_09.png,seat_38,Chris Pine,Shahid Kapoor,Lee Seung-gi,same
+1,low80,composite_015_far_59p_template_09.png,seat_39,Gabrielle Union,Halle Berry,Halle Berry,same
+1,low80,composite_015_far_59p_template_09.png,seat_40,Park Shin Yang,Shahid Kapoor,Shahid Kapoor,same
+1,low80,composite_015_far_59p_template_09.png,seat_41,Liu Wen,Lee Da-hae,Jo Bo-ah,same
+1,low80,composite_015_far_59p_template_09.png,seat_42,Jo Bo-ah,Kim Go-eun,Kim Go-eun,same
+1,low80,composite_015_far_59p_template_09.png,seat_43,Deepika Padukone,Rakul Preet Singh,Rakul Preet Singh,same
+1,low80,composite_015_far_59p_template_09.png,seat_44,Ji Chang Wook,Natalie Portman,Shahid Kapoor,same
+1,low80,composite_015_far_59p_template_09.png,seat_45,Zhang Ziyi,Kim Hee-sun,Julia Roberts,same
+1,low80,composite_015_far_59p_template_09.png,seat_46,Cha In Pyo,Yoo Joon Sang,Salman Khan,same
+1,low80,composite_015_far_59p_template_09.png,seat_47,James McAvoy,Deepika Padukone,Deepika Padukone,same
+1,low80,composite_015_far_59p_template_09.png,seat_48,Chris Tucker,Gabrielle Union,Shah Rukh Khan,same
+1,low80,composite_015_far_59p_template_09.png,seat_49,Jun Ji-hyun,Han Hyo-joo,Park Min-young,same
+1,low80,composite_015_far_59p_template_09.png,seat_50,Tyler Hoechlin,,,same
+1,low80,composite_015_far_59p_template_09.png,seat_51,Angelina Jolie,Gwyneth Paltrow,Ko So-young,same
+1,low80,composite_015_far_59p_template_09.png,seat_52,Gwyneth Paltrow,Cameron Diaz,Halle Berry,same
+1,low80,composite_015_far_59p_template_09.png,seat_53,Esha Gupta,Jennifer Lawrence,Anushka Sharma,same
+1,low80,composite_015_far_59p_template_09.png,seat_54,Salman Khan,Logan Lerman,Taraji Henson,same
+1,low80,composite_015_far_59p_template_09.png,seat_55,Jennifer Lawrence,Angelina Jolie,Angelina Jolie,same
+1,low80,composite_015_far_59p_template_09.png,seat_56,Chris Rock,Angela Bassett,Angela Bassett,same
+1,low80,composite_015_far_59p_template_09.png,seat_57,Cameron Diaz,Sandra Bullock,Sandra Bullock,same
+1,low80,composite_015_far_59p_template_09.png,seat_58,Kit Harington,Ian Somerhalder,Ian Somerhalder,same
+1,low80,composite_015_far_59p_template_09.png,seat_59,Emma Watson,Vidya Balan,Vidya Balan,same
+1,low80,composite_016_near_29p_template_08.png,seat_01,Jennifer Lawrence,Jessica Chastain,Lee Jong Suk,same
+1,low80,composite_016_near_29p_template_08.png,seat_02,Kang Ha-neul,Lee Jong Suk,Gong Yoo,same
+1,low80,composite_016_near_29p_template_08.png,seat_03,Jennifer Connelly,Im Ye-jin,Kim Hee-sun,same
+1,low80,composite_016_near_29p_template_08.png,seat_04,Angelina Jolie,Scarlett Johansson,Scarlett Johansson,same
+1,low80,composite_016_near_29p_template_08.png,seat_05,Shahid Kapoor,Shahid Kapoor,Shahid Kapoor,same
+1,low80,composite_016_near_29p_template_08.png,seat_06,Deepika Padukone,Amy Adams,Amy Adams,same
+1,low80,composite_016_near_29p_template_08.png,seat_07,Robert De Niro,So Ji-sub,Robert De Niro,gain
+1,low80,composite_016_near_29p_template_08.png,seat_08,Amy Adams,Esha Gupta,Taapsee Pannu,same
+1,low80,composite_016_near_29p_template_08.png,seat_09,Stephen Amell,Shahid Kapoor,Troy Baker,same
+1,low80,composite_016_near_29p_template_08.png,seat_10,Al Pacino,Yoo Joon Sang,Yoo Joon Sang,same
+1,low80,composite_016_near_29p_template_08.png,seat_11,Julia Roberts,Gwyneth Paltrow,Scarlett Johansson,same
+1,low80,composite_016_near_29p_template_08.png,seat_12,Jamie Foxx,Jamie Foxx,Jamie Foxx,same
+1,low80,composite_016_near_29p_template_08.png,seat_13,Kim Soo Hyun,Daniel Radcliffe,Mark Sheppard,same
+1,low80,composite_016_near_29p_template_08.png,seat_14,Emma Watson,Ko So-young,Julia Roberts,same
+1,low80,composite_016_near_29p_template_08.png,seat_15,Hugh Jackman,Jensen Ackles,Jensen Ackles,same
+1,low80,composite_016_near_29p_template_08.png,seat_16,Charlize Theron,Esha Gupta,Esha Gupta,same
+1,low80,composite_016_near_29p_template_08.png,seat_17,Oprah Winfrey,Taraji Henson,Taraji Henson,same
+1,low80,composite_016_near_29p_template_08.png,seat_18,Gwyneth Paltrow,Cameron Diaz,Cameron Diaz,same
+1,low80,composite_016_near_29p_template_08.png,seat_19,Hrithik Roshan,Hrithik Roshan,Hrithik Roshan,same
+1,low80,composite_016_near_29p_template_08.png,seat_20,Shah Rukh Khan,Viola Davis,Viola Davis,same
+1,low80,composite_016_near_29p_template_08.png,seat_21,Tamannaah Bhatia,Anushka Sharma,Julia Roberts,same
+1,low80,composite_016_near_29p_template_08.png,seat_22,Song Joong Ki,Yoo Joon Sang,Yoo Joon Sang,same
+1,low80,composite_016_near_29p_template_08.png,seat_23,Kim Hee-sun,Kim Woo Bin,Fan Bingbing,same
+1,low80,composite_016_near_29p_template_08.png,seat_24,Jung Hae-in,Yami Gautam,Park Hyung Sik,same
+1,low80,composite_016_near_29p_template_08.png,seat_25,Halle Berry,Vidya Balan,Halle Berry,gain
+1,low80,composite_016_near_29p_template_08.png,seat_26,Joseph Morgan,Kang Ha-neul,Kang Ha-neul,same
+1,low80,composite_016_near_29p_template_08.png,seat_27,Jennifer Hudson,Angela Bassett,Gabrielle Union,same
+1,low80,composite_016_near_29p_template_08.png,seat_28,Priyanka Chopra Jonas,Regina Hall,Vidya Balan,same
+1,low80,composite_016_near_29p_template_08.png,seat_29,Emily Blunt,Ko So-young,Ko So-young,same
+1,low80,composite_017_near_29p_template_08.png,seat_01,Angela Lansbury,Kim Soo Hyun,Chris Hemsworth,same
+1,low80,composite_017_near_29p_template_08.png,seat_02,Michael Fassbender,Michael Fassbender,Chris Hemsworth,loss
+1,low80,composite_017_near_29p_template_08.png,seat_03,Scarlett Johansson,Deepika Padukone,Deepika Padukone,same
+1,low80,composite_017_near_29p_template_08.png,seat_04,Nargis Fakhri,Priyanka Chopra Jonas,Priyanka Chopra Jonas,same
+1,low80,composite_017_near_29p_template_08.png,seat_05,Chris Hemsworth,Aamir Khan,Aamir Khan,same
+1,low80,composite_017_near_29p_template_08.png,seat_06,Gong Hyo-jin,Gong Hyo-jin,Ji Chang Wook,loss
+1,low80,composite_017_near_29p_template_08.png,seat_07,Ji Chang Wook,Shahid Kapoor,Shahid Kapoor,same
+1,low80,composite_017_near_29p_template_08.png,seat_08,Natalie Portman,Gong Yoo,Anne Hathaway,same
+1,low80,composite_017_near_29p_template_08.png,seat_09,Chris Pratt,Shah Rukh Khan,Lee Jong Suk,same
+1,low80,composite_017_near_29p_template_08.png,seat_10,Kim Woo Bin,Yoo Joon Sang,Yoo Joon Sang,same
+1,low80,composite_017_near_29p_template_08.png,seat_11,Taapsee Pannu,Jennifer Lawrence,Scarlett Johansson,same
+1,low80,composite_017_near_29p_template_08.png,seat_12,Salman Khan,Deepika Padukone,Zhang Ziyi,same
+1,low80,composite_017_near_29p_template_08.png,seat_13,Michael Douglas,Jensen Ackles,Jensen Ackles,same
+1,low80,composite_017_near_29p_template_08.png,seat_14,Anne Hathaway,Jennifer Lawrence,Oprah Winfrey,same
+1,low80,composite_017_near_29p_template_08.png,seat_15,Saif Ali Khan,Halle Berry,Denzel Washington,same
+1,low80,composite_017_near_29p_template_08.png,seat_16,Kirsten Dunst,Esha Gupta,Amy Adams,same
+1,low80,composite_017_near_29p_template_08.png,seat_17,Kerry Washington,Taraji Henson,Taraji Henson,same
+1,low80,composite_017_near_29p_template_08.png,seat_18,Katrina Kaif,Vidya Balan,Vidya Balan,same
+1,low80,composite_017_near_29p_template_08.png,seat_19,Chris Pine,Shahid Kapoor,Shahid Kapoor,same
+1,low80,composite_017_near_29p_template_08.png,seat_20,Harrison Ford,Harrison Ford,Harrison Ford,same
+1,low80,composite_017_near_29p_template_08.png,seat_21,Song Ok-sook,Lee Jong Suk,Lee Jong Suk,same
+1,low80,composite_017_near_29p_template_08.png,seat_22,Chun Ho Jin,Sushant Singh Rajput,Song Joong Ki,same
+1,low80,composite_017_near_29p_template_08.png,seat_23,Viola Davis,Viola Davis,Viola Davis,same
+1,low80,composite_017_near_29p_template_08.png,seat_24,Andrew Garfield,Kim Woo Bin,Ian Somerhalder,same
+1,low80,composite_017_near_29p_template_08.png,seat_25,Queen Latifah,Gwyneth Paltrow,Gwyneth Paltrow,same
+1,low80,composite_017_near_29p_template_08.png,seat_26,Park Hyung Sik,Yoo Joon Sang,Kim Hyun-Joong,same
+1,low80,composite_017_near_29p_template_08.png,seat_27,Taraji Henson,Kit Harington,Ileana D_Cruz,same
+1,low80,composite_017_near_29p_template_08.png,seat_28,Han Hyo-joo,Park Min-young,Jo Bo-ah,same
+1,low80,composite_017_near_29p_template_08.png,seat_29,Han Ji-min,Kim Go-eun,Bae Suzy,same
+1,low80,composite_018_far_48p_template_12.png,seat_01,Hugh Jackman,Hugh Jackman,Hugh Jackman,same
+1,low80,composite_018_far_48p_template_12.png,seat_02,Jennifer Lawrence,Esha Gupta,Cameron Diaz,same
+1,low80,composite_018_far_48p_template_12.png,seat_03,Angelina Jolie,Ko So-young,Cameron Diaz,same
+1,low80,composite_018_far_48p_template_12.png,seat_04,Joseph Morgan,Shahid Kapoor,Chris Pine,same
+1,low80,composite_018_far_48p_template_12.png,seat_05,Christopher Plummer,Vishal Veeru Devgan,Jackie Chan,same
+1,low80,composite_018_far_48p_template_12.png,seat_06,Scarlett Johansson,Lee Jong Suk,Scarlett Johansson,gain
+1,low80,composite_018_far_48p_template_12.png,seat_07,Amy Adams,Daniel Radcliffe,Amy Adams,gain
+1,low80,composite_018_far_48p_template_12.png,seat_08,Han Ji-min,Lee Byung-hun,Lee Seung-gi,same
+1,low80,composite_018_far_48p_template_12.png,seat_09,Jackie Chan,Lee Dong Wook,Logan Lerman,same
+1,low80,composite_018_far_48p_template_12.png,seat_10,Katrina Kaif,Kerry Washington,Colton Haynes,same
+1,low80,composite_018_far_48p_template_12.png,seat_11,Vishal Veeru Devgan,Halle Berry,Shah Rukh Khan,same
+1,low80,composite_018_far_48p_template_12.png,seat_12,Tamannaah Bhatia,Liu Wen,Kim Hee-sun,same
+1,low80,composite_018_far_48p_template_12.png,seat_13,Stephen Amell,Shahid Kapoor,Shahid Kapoor,same
+1,low80,composite_018_far_48p_template_12.png,seat_14,Emma Watson,Scarlett Johansson,Scarlett Johansson,same
+1,low80,composite_018_far_48p_template_12.png,seat_15,Chris Hemsworth,Chris Hemsworth,Chris Hemsworth,same
+1,low80,composite_018_far_48p_template_12.png,seat_16,Charlize Theron,Deepika Padukone,Shah Rukh Khan,same
+1,low80,composite_018_far_48p_template_12.png,seat_17,Gwyneth Paltrow,Gwyneth Paltrow,Gwyneth Paltrow,same
+1,low80,composite_018_far_48p_template_12.png,seat_18,Shah Rukh Khan,,,same
+1,low80,composite_018_far_48p_template_12.png,seat_19,Park Shin Yang,Cha In Pyo,Park Shin Yang,gain
+1,low80,composite_018_far_48p_template_12.png,seat_20,Bae Suzy,Im Ye-jin,Cameron Diaz,same
+1,low80,composite_018_far_48p_template_12.png,seat_21,Ian Somerhalder,Shahid Kapoor,Ian Somerhalder,gain
+1,low80,composite_018_far_48p_template_12.png,seat_22,Kim Soo Hyun,Kim Soo Hyun,Kim Soo Hyun,same
+1,low80,composite_018_far_48p_template_12.png,seat_23,Jessica Chastain,Ko So-young,Kim Hee-sun,same
+1,low80,composite_018_far_48p_template_12.png,seat_24,Salman Khan,Daniel Radcliffe,Taapsee Pannu,same
+1,low80,composite_018_far_48p_template_12.png,seat_25,Chris Pratt,Kit Harington,Kit Harington,same
+1,low80,composite_018_far_48p_template_12.png,seat_26,Jennifer Hudson,Ko So-young,Angelababy,same
+1,low80,composite_018_far_48p_template_12.png,seat_27,Lee Byung-hun,Park Bo-gum,Lee Byung-hun,gain
+1,low80,composite_018_far_48p_template_12.png,seat_28,Peter Dinklage,,,same
+1,low80,composite_018_far_48p_template_12.png,seat_29,Harrison Ford,,,same
+1,low80,composite_018_far_48p_template_12.png,seat_30,Halle Berry,Priyanka Chopra Jonas,Halle Berry,gain
+1,low80,composite_018_far_48p_template_12.png,seat_31,James McAvoy,Ian Somerhalder,Shahid Kapoor,same
+1,low80,composite_018_far_48p_template_12.png,seat_32,Sushant Singh Rajput,,,same
+1,low80,composite_018_far_48p_template_12.png,seat_33,Paul Wesley,Paul Wesley,Shahid Kapoor,loss
+1,low80,composite_018_far_48p_template_12.png,seat_34,Natalie Portman,Natalie Portman,Cameron Diaz,loss
+1,low80,composite_018_far_48p_template_12.png,seat_35,Chris Evans,Al Pacino,Al Pacino,same
+1,low80,composite_018_far_48p_template_12.png,seat_36,Lee Mi Sook,Angelina Jolie,Cameron Diaz,same
+1,low80,composite_018_far_48p_template_12.png,seat_37,Emily Blunt,Scarlett Johansson,Scarlett Johansson,same
+1,low80,composite_018_far_48p_template_12.png,seat_38,Octavia Spencer,Halle Berry,Charlize Theron,same
+1,low80,composite_018_far_48p_template_12.png,seat_39,Kim Hyun-Joong,Yoo Joon Sang,Gong Yoo,same
+1,low80,composite_018_far_48p_template_12.png,seat_40,Julia Roberts,Shahid Kapoor,Shahid Kapoor,same
+1,low80,composite_018_far_48p_template_12.png,seat_41,Chris Pine,Nawazuddin Siddiqui,Chris Pine,gain
+1,low80,composite_018_far_48p_template_12.png,seat_42,Kim Ji-won,Jo Bo-ah,Kim Go-eun,same
+1,low80,composite_018_far_48p_template_12.png,seat_43,Patrick Stewart,Patrick Stewart,Robert De Niro,loss
+1,low80,composite_018_far_48p_template_12.png,seat_44,Andrew Garfield,Shahid Kapoor,Jennifer Hudson,same
+1,low80,composite_018_far_48p_template_12.png,seat_45,Donnie Yen,Yoo Joon Sang,Gong Yoo,same
+1,low80,composite_018_far_48p_template_12.png,seat_46,Yoo Joon Sang,Yoo Joon Sang,Yoo Joon Sang,same
+1,low80,composite_018_far_48p_template_12.png,seat_47,Michael Fassbender,Shahid Kapoor,Shahid Kapoor,same
+1,low80,composite_018_far_48p_template_12.png,seat_48,Song Seung Heon,Kang Ha-neul,Salman Khan,same
+1,low80,composite_019_far_48p_template_12.png,seat_01,Hugh Dancy,Hugh Jackman,Hugh Jackman,same
+1,low80,composite_019_far_48p_template_12.png,seat_02,Oprah Winfrey,Han Ji-min,Cameron Diaz,same
+1,low80,composite_019_far_48p_template_12.png,seat_03,Kangana Ranaut,Yami Gautam,Julia Roberts,same
+1,low80,composite_019_far_48p_template_12.png,seat_04,Jensen Ackles,Daniel Radcliffe,Jensen Ackles,gain
+1,low80,composite_019_far_48p_template_12.png,seat_05,Jung Hae-in,Park Bo-gum,Park Bo-gum,same
+1,low80,composite_019_far_48p_template_12.png,seat_06,Nicole Kidman,Lee Jong Suk,Sandra Bullock,same
+1,low80,composite_019_far_48p_template_12.png,seat_07,Kirsten Dunst,Logan Lerman,Gwyneth Paltrow,same
+1,low80,composite_019_far_48p_template_12.png,seat_08,Sandra Bullock,Gong Hyo-jin,Michael B. Jordan,same
+1,low80,composite_019_far_48p_template_12.png,seat_09,Song Joong Ki,Lee Dong Wook,Lee Dong Wook,same
+1,low80,composite_019_far_48p_template_12.png,seat_10,Choi Ji-woo,Taraji Henson,Shah Rukh Khan,same
+1,low80,composite_019_far_48p_template_12.png,seat_11,Kim Woo Bin,Lee Dong Wook,Ji Chang Wook,same
+1,low80,composite_019_far_48p_template_12.png,seat_12,Bhanurekha Ganesan,Sandra Bullock,Kim Hee-sun,same
+1,low80,composite_019_far_48p_template_12.png,seat_13,Anthony Hopkins,Kang Ha-neul,Harrison Ford,same
+1,low80,composite_019_far_48p_template_12.png,seat_14,Jennifer Connelly,Scarlett Johansson,Kim Yoo-jung,same
+1,low80,composite_019_far_48p_template_12.png,seat_15,Amitabh Bachchan,,,same
+1,low80,composite_019_far_48p_template_12.png,seat_16,Rachel McAdams,Jessica Chastain,Jessica Chastain,same
+1,low80,composite_019_far_48p_template_12.png,seat_17,Han Hyo-joo,Gwyneth Paltrow,Chris Hemsworth,same
+1,low80,composite_019_far_48p_template_12.png,seat_18,Lee Sung Min,,,same
+1,low80,composite_019_far_48p_template_12.png,seat_19,Tyler Hoechlin,Angelina Jolie,Jensen Ackles,same
+1,low80,composite_019_far_48p_template_12.png,seat_20,Kareena Kapoor,Julia Roberts,Julia Roberts,same
+1,low80,composite_019_far_48p_template_12.png,seat_21,Ayushmann Khurrana,Shahid Kapoor,Shahid Kapoor,same
+1,low80,composite_019_far_48p_template_12.png,seat_22,Michael B. Jordan,Shahid Kapoor,Angela Bassett,same
+1,low80,composite_019_far_48p_template_12.png,seat_23,Shraddha Kapoor,Regina Hall,Yoo Joon Sang,same
+1,low80,composite_019_far_48p_template_12.png,seat_24,Park Bo-gum,Sandra Bullock,Shahid Kapoor,same
+1,low80,composite_019_far_48p_template_12.png,seat_25,Mark Sheppard,Jackie Chan,Jackie Chan,same
+1,low80,composite_019_far_48p_template_12.png,seat_26,Anne Hathaway,Amy Adams,Amy Adams,same
+1,low80,composite_019_far_48p_template_12.png,seat_27,Lee Min Ho,Daniel Radcliffe,Daniel Radcliffe,same
+1,low80,composite_019_far_48p_template_12.png,seat_28,Robert De Niro,Shah Rukh Khan,Robert De Niro,gain
+1,low80,composite_019_far_48p_template_12.png,seat_29,Shaquille O_Neal,,,same
+1,low80,composite_019_far_48p_template_12.png,seat_30,Park Shin-hye,Bae Suzy,Park Shin-hye,gain
+1,low80,composite_019_far_48p_template_12.png,seat_31,Lee Jong Suk,Yoo Joon Sang,Daniel Radcliffe,same
+1,low80,composite_019_far_48p_template_12.png,seat_32,Ian McKellen,Ian McKellen,Ian McKellen,same
+1,low80,composite_019_far_48p_template_12.png,seat_33,Ranveer Singh Bhavnani,Deepika Padukone,Chris Hemsworth,same
+1,low80,composite_019_far_48p_template_12.png,seat_34,Angela Bassett,Gabrielle Union,Angela Bassett,gain
+1,low80,composite_019_far_48p_template_12.png,seat_35,Jamie Foxx,Nawazuddin Siddiqui,Nawazuddin Siddiqui,same
+1,low80,composite_019_far_48p_template_12.png,seat_36,Angela Lansbury,Natalie Portman,Natalie Portman,same
+1,low80,composite_019_far_48p_template_12.png,seat_37,Ko So-young,Lee Byung-hun,Bae Suzy,same
+1,low80,composite_019_far_48p_template_12.png,seat_38,Viola Davis,Shah Rukh Khan,Taapsee Pannu,same
+1,low80,composite_019_far_48p_template_12.png,seat_39,Sean Connery,Priyanka Chopra Jonas,Shahid Kapoor,same
+1,low80,composite_019_far_48p_template_12.png,seat_40,Liu Wen,Eddie Murphy,Ian McKellen,same
+1,low80,composite_019_far_48p_template_12.png,seat_41,Logan Lerman,Emma Watson,Ian McKellen,same
+1,low80,composite_019_far_48p_template_12.png,seat_42,Sunny Leone,Emma Watson,Emma Watson,same
+1,low80,composite_019_far_48p_template_12.png,seat_43,Anupam Kher,Rishi Raj Kapoor,Chun Ho Jin,same
+1,low80,composite_019_far_48p_template_12.png,seat_44,Dustin Hoffman,Jackie Chan,Shahid Kapoor,same
+1,low80,composite_019_far_48p_template_12.png,seat_45,Park Hyung Sik,Jensen Ackles,Angela Bassett,same
+1,low80,composite_019_far_48p_template_12.png,seat_46,Will Smith,Akshay Kumar,Jennifer Hudson,same
+1,low80,composite_019_far_48p_template_12.png,seat_47,Choi Soo Jong,Jackie Chan,Jackie Chan,same
+1,low80,composite_019_far_48p_template_12.png,seat_48,Robert Downey Jr,Gong Yoo,Gong Yoo,same
+3,C,classroom_09_composite_02.png,seat_01,Hema Malini,Lee Mi Sook,Scarlett Johansson,same
+3,C,classroom_09_composite_02.png,seat_02,Christopher Lloyd,Salman Khan,Salman Khan,same
+3,C,classroom_09_composite_02.png,seat_03,Taraji Henson,Vaani KapoorSara Ali Khan,Tamannaah Bhatia,same
+3,C,classroom_09_composite_02.png,seat_04,Liu Xiaoqing,Tamannaah Bhatia,Kriti Sanon,same
+3,C,classroom_09_composite_02.png,seat_05,Salman Khan,Gong Yoo,Park Hyung Sik,same
+3,C,classroom_09_composite_02.png,seat_06,Park Bo-gum,Angela Bassett,Angela Bassett,same
+3,C,classroom_09_composite_02.png,seat_07,Rachel McAdams,Anushka Sharma,Tamannaah Bhatia,same
+3,C,classroom_09_composite_02.png,seat_08,Jung Hae-in,Jung Hae-in,Jung Hae-in,same
+3,C,classroom_09_composite_02.png,seat_09,Song Ok-sook,Liu Wen,Kim Go-eun,same
+3,C,classroom_09_composite_02.png,seat_10,Lee Young-ae,Ileana D_Cruz,Lee Joon Gi,same
+3,C,classroom_09_composite_02.png,seat_11,Katrina Kaif,Angelina Jolie,Angelina Jolie,same
+3,C,classroom_09_composite_02.png,seat_12,Yoo Joon Sang,Yoo Joon Sang,Yoo Joon Sang,same
+3,C,classroom_09_composite_02.png,seat_13,Sunny Leone,Ko So-young,Kim Go-eun,same
+3,C,classroom_09_composite_02.png,seat_14,Angelababy,Halle Berry,Angelababy,gain
+3,C,classroom_09_composite_02.png,seat_15,Forest Whitaker,Viola Davis,Forest Whitaker,gain
+3,C,classroom_09_composite_02.png,seat_16,Choi Ji-woo,Choi Ji-woo,Choi Ji-woo,same
+3,C,classroom_09_composite_02.png,seat_17,Morgan Freeman,Morgan Freeman,Morgan Freeman,same
+3,C,classroom_09_composite_02.png,seat_18,Yoon Yeo-jeong,Gwyneth Paltrow,Jun Ji-hyun,same
+3,C,classroom_09_composite_02.png,seat_19,Harrison Ford,Jackie Chan,Tyler Hoechlin,same
+3,C,classroom_09_composite_02.png,seat_20,Kim Hee-sun,Scarlett Johansson,Fan Bingbing,same
+3,C,classroom_09_composite_02.png,seat_21,Ranbir Kapoor,Ayushmann Khurrana,Paul Wesley,same
+3,C,classroom_09_composite_02.png,seat_22,Daniel Radcliffe,Daniel Radcliffe,Ian Somerhalder,loss
+3,C,classroom_09_composite_02.png,seat_23,Jennifer Connelly,Emily Blunt,Kim Go-eun,same
+3,C,classroom_09_composite_02.png,seat_24,Martin Sheen,Priyanka Chopra Jonas,Priyanka Chopra Jonas,same
+3,C,classroom_09_composite_02.png,seat_25,Kirsten Dunst,Amy Adams,Gong Hyo-jin,same
+3,C,classroom_09_composite_02.png,seat_26,Kerry Washington,Katrina Kaif,Kim Go-eun,same
+3,C,classroom_09_composite_02.png,seat_27,Kim Go-eun,Kim Go-eun,Kim Go-eun,same
+3,C,classroom_09_composite_02.png,seat_28,Ayushmann Khurrana,Shahid Kapoor,Shahid Kapoor,same
+3,C,classroom_09_composite_02.png,seat_29,Lee Min Ho,Scarlett Johansson,Liu Wen,same
+3,C,classroom_09_composite_02.png,seat_30,Clint Eastwood,Shahid Kapoor,Priyanka Chopra Jonas,same
+3,C,classroom_09_composite_02.png,seat_31,Nicole Kidman,Gwyneth Paltrow,Kim Go-eun,same
+3,C,classroom_09_composite_02.png,seat_32,Aamir Khan,Akshay Kumar,Priyanka Chopra Jonas,same
+3,C,classroom_09_composite_02.png,seat_33,Han Hyo-joo,Gwyneth Paltrow,Priyanka Chopra Jonas,same
+3,C,classroom_09_composite_02.png,seat_34,Tang Wei,Kim Go-eun,Kim Go-eun,same
+3,C,classroom_09_composite_02.png,seat_35,Jung Yu-mi,Liu Wen,Jennifer Lawrence,same
+3,C,classroom_09_composite_02.png,seat_36,Kang Ha-neul,Daniel Radcliffe,Jung Hae-in,same
+3,C,classroom_09_composite_02.png,seat_37,Chris Rock,Jennifer Hudson,Troy Baker,same
+3,C,classroom_09_composite_02.png,seat_38,Denzel Washington,Akshay Kumar,Liu Wen,same
+3,C,classroom_09_composite_02.png,seat_39,Keke Palmer,Shraddha Kapoor,Nargis Fakhri,same
+3,C,classroom_09_composite_02.png,seat_40,Andrew Garfield,Emma Watson,Daniel Radcliffe,same
+3,C,classroom_09_composite_02.png,seat_41,Neha Sharma,Priyanka Chopra Jonas,Natalie Portman,same
+3,C,classroom_09_composite_02.png,seat_42,Rakul Preet Singh,,,same
+3,C,classroom_09_composite_02.png,seat_43,Lee Da-hae,Kim Go-eun,Kim Go-eun,same
+3,C,classroom_09_composite_02.png,seat_44,Irrfan Khan,Jackie Chan,Shahid Kapoor,same
+3,C,classroom_09_composite_02.png,seat_45,Samuel L. Jackson,,,same
+3,C,classroom_09_composite_02.png,seat_46,Disha Patani,Shahid Kapoor,Disha Patani,gain
+3,C,classroom_09_composite_02.png,seat_47,Sean Connery,John Abraham,John Abraham,same
+3,C,classroom_09_composite_02.png,seat_48,Akshay Kumar,Priyanka Chopra Jonas,Priyanka Chopra Jonas,same
+3,C,classroom_09_composite_02.png,seat_49,Yami Gautam,Kim Go-eun,Katrina Kaif,same
+3,C,classroom_09_composite_02.png,seat_50,Saif Ali Khan,Priyanka Chopra Jonas,Kareena Kapoor,same
+3,C,classroom_09_composite_02.png,seat_51,Angela Lansbury,Charlize Theron,Jessica Chastain,same
+3,C,classroom_09_composite_02.png,seat_52,Gong Hyo-jin,,,same
+3,C,classroom_09_composite_02.png,seat_53,Donald Sutherland,Angela Bassett,Angela Bassett,same
+3,C,classroom_09_composite_02.png,seat_54,Ko So-young,Katrina Kaif,Katrina Kaif,same
+3,C,classroom_09_composite_02.png,seat_55,Kim Hye-ja,,,same
+3,C,classroom_09_composite_02.png,seat_56,Lee Seung-gi,Sandra Bullock,Sandra Bullock,same
+3,C,classroom_09_composite_02.png,seat_57,Im Ye-jin,Emma Watson,Park Min-young,same
+3,C,classroom_09_composite_02.png,seat_58,Ranveer Singh Bhavnani,,,same
+3,C,classroom_09_composite_02.png,seat_59,Pooja Hegde,,,same
+3,C,classroom_10_composite_01.png,seat_01,Hema Malini,Ko So-young,Taraji Henson,same
+3,C,classroom_10_composite_01.png,seat_02,Salman Khan,Shah Rukh Khan,Park Hyung Sik,same
+3,C,classroom_10_composite_01.png,seat_03,Liu Xiaoqing,Kareena Kapoor,Tamannaah Bhatia,same
+3,C,classroom_10_composite_01.png,seat_04,Katrina Kaif,Jessica Chastain,Priyanka Chopra Jonas,same
+3,C,classroom_10_composite_01.png,seat_05,Park Bo-gum,Park Bo-gum,Park Bo-gum,same
+3,C,classroom_10_composite_01.png,seat_06,Christopher Lloyd,Robert Downey Jr,Priyanka Chopra Jonas,same
+3,C,classroom_10_composite_01.png,seat_07,Kim Hee-sun,Liu Wen,Kim Go-eun,same
+3,C,classroom_10_composite_01.png,seat_08,Jung Hae-in,Jung Hae-in,Jung Hae-in,same
+3,C,classroom_10_composite_01.png,seat_09,Taraji Henson,Taraji Henson,Taraji Henson,same
+3,C,classroom_10_composite_01.png,seat_10,Angelababy,Scarlett Johansson,Anne Hathaway,same
+3,C,classroom_10_composite_01.png,seat_11,Rachel McAdams,Vidya Balan,Jessica Chastain,same
+3,C,classroom_10_composite_01.png,seat_12,Ranbir Kapoor,Daniel Radcliffe,Kim Soo Hyun,same
+3,C,classroom_10_composite_01.png,seat_13,Lee Young-ae,Angela Bassett,Kim Go-eun,same
+3,C,classroom_10_composite_01.png,seat_14,Jung Yu-mi,Angela Bassett,Priyanka Chopra Jonas,same
+3,C,classroom_10_composite_01.png,seat_15,Forest Whitaker,Forest Whitaker,Forest Whitaker,same
+3,C,classroom_10_composite_01.png,seat_16,Song Ok-sook,Han Hyo-joo,Tamannaah Bhatia,same
+3,C,classroom_10_composite_01.png,seat_17,Harrison Ford,Chris Evans,Harrison Ford,gain
+3,C,classroom_10_composite_01.png,seat_18,Jennifer Connelly,Taraji Henson,Bae Suzy,same
+3,C,classroom_10_composite_01.png,seat_19,Morgan Freeman,Jackie Chan,Chun Ho Jin,same
+3,C,classroom_10_composite_01.png,seat_20,Yoon Yeo-jeong,Liu Wen,Song Joong Ki,same
+3,C,classroom_10_composite_01.png,seat_21,Daniel Radcliffe,Daniel Radcliffe,Daniel Radcliffe,same
+3,C,classroom_10_composite_01.png,seat_22,Yoo Joon Sang,Yoo Joon Sang,Yoo Joon Sang,same
+3,C,classroom_10_composite_01.png,seat_23,Sunny Leone,Priyanka Chopra Jonas,Cameron Diaz,same
+3,C,classroom_10_composite_01.png,seat_24,Martin Sheen,Ian Somerhalder,Priyanka Chopra Jonas,same
+3,C,classroom_10_composite_01.png,seat_25,Kirsten Dunst,Gwyneth Paltrow,Gwyneth Paltrow,same
+3,C,classroom_10_composite_01.png,seat_26,Kerry Washington,Katrina Kaif,Kim Go-eun,same
+3,C,classroom_10_composite_01.png,seat_27,Keke Palmer,Jo Bo-ah,Jo Bo-ah,same
+3,C,classroom_10_composite_01.png,seat_28,Chris Rock,,,same
+3,C,classroom_10_composite_01.png,seat_29,Ayushmann Khurrana,Shahid Kapoor,Shahid Kapoor,same
+3,C,classroom_10_composite_01.png,seat_30,Lee Min Ho,Kang Ha-neul,Kang Ha-neul,same
+3,C,classroom_10_composite_01.png,seat_31,Han Hyo-joo,Gwyneth Paltrow,Vidya Balan,same
+3,C,classroom_10_composite_01.png,seat_32,Kang Ha-neul,Jennifer Lawrence,Jung Hae-in,same
+3,C,classroom_10_composite_01.png,seat_33,Yami Gautam,Yami Gautam,Katrina Kaif,loss
+3,C,classroom_10_composite_01.png,seat_34,Nicole Kidman,Jessica Chastain,Kim Go-eun,same
+3,C,classroom_10_composite_01.png,seat_35,Kim Go-eun,Han Hyo-joo,Kim Go-eun,gain
+3,C,classroom_10_composite_01.png,seat_36,Clint Eastwood,Shahid Kapoor,Shahid Kapoor,same
+3,C,classroom_10_composite_01.png,seat_37,Denzel Washington,Kangana Ranaut,Viola Davis,same
+3,C,classroom_10_composite_01.png,seat_38,Aamir Khan,Priyanka Chopra Jonas,Iu added,same
+3,C,classroom_10_composite_01.png,seat_39,Choi Ji-woo,Kim Yoon-jin,Choi Ji-woo,gain
+3,C,classroom_10_composite_01.png,seat_40,Irrfan Khan,Charlize Theron,Priyanka Chopra Jonas,same
+3,C,classroom_10_composite_01.png,seat_41,Tang Wei,Sandra Bullock,Sandra Bullock,same
+3,C,classroom_10_composite_01.png,seat_42,Neha Sharma,Katrina Kaif,Katrina Kaif,same
+3,C,classroom_10_composite_01.png,seat_43,Lee Da-hae,Kim Go-eun,Kim Go-eun,same
+3,C,classroom_10_composite_01.png,seat_44,Andrew Garfield,Halle Berry,Vishal Veeru Devgan,same
+3,C,classroom_10_composite_01.png,seat_45,Rakul Preet Singh,Anne Hathaway,Kim Hyun-Joong,same
+3,C,classroom_10_composite_01.png,seat_46,Sean Connery,,,same
+3,C,classroom_10_composite_01.png,seat_47,Akshay Kumar,Kang Ha-neul,Sandra Bullock,same
+3,C,classroom_10_composite_01.png,seat_48,Disha Patani,Angela Bassett,Kim Go-eun,same
+3,C,classroom_11_composite_01.png,seat_01,Rachel McAdams,Jessica Chastain,Jessica Chastain,same
+3,C,classroom_11_composite_01.png,seat_02,Salman Khan,Ian Somerhalder,Priyanka Chopra Jonas,same
+3,C,classroom_11_composite_01.png,seat_03,Hema Malini,Ko So-young,Vidya Balan,same
+3,C,classroom_11_composite_01.png,seat_04,Nicole Kidman,Nicole Kidman,Nicole Kidman,same
+3,C,classroom_11_composite_01.png,seat_05,Daniel Sharman,Vidya Balan,Vidya Balan,same
+3,C,classroom_11_composite_01.png,seat_06,Morgan Freeman,Viola Davis,Viola Davis,same
+3,C,classroom_11_composite_01.png,seat_07,Jung Yu-mi,Kim Go-eun,Angelina Jolie,same
+3,C,classroom_11_composite_01.png,seat_08,Christopher Lloyd,Deepika Padukone,Shah Rukh Khan,same
+3,C,classroom_11_composite_01.png,seat_09,Kerry Washington,Jensen Ackles,Gong Hyo-jin,same
+3,C,classroom_11_composite_01.png,seat_10,Kim Hee-sun,Liu Wen,Jung Yu-mi,same
+3,C,classroom_11_composite_01.png,seat_11,Katrina Kaif,Vidya Balan,Lee Dong Wook,same
+3,C,classroom_11_composite_01.png,seat_12,Lee Seung-gi,,,same
+3,C,classroom_11_composite_01.png,seat_13,Kirsten Dunst,Bae Suzy,Han Ji-min,same
+3,C,classroom_11_composite_01.png,seat_14,Gong Hyo-jin,Kim Go-eun,Kim Go-eun,same
+3,C,classroom_11_composite_01.png,seat_15,Daniel Radcliffe,Park Bo-gum,Daniel Radcliffe,gain
+3,C,classroom_11_composite_01.png,seat_16,Tang Wei,Gong Hyo-jin,Gong Hyo-jin,same
+3,C,classroom_11_composite_01.png,seat_17,Yoo Joon Sang,Jackie Chan,Vishal Veeru Devgan,same
+3,C,classroom_11_composite_01.png,seat_18,Lee Young-ae,Julia Roberts,Ko So-young,same
+3,C,classroom_11_composite_01.png,seat_19,Akshay Kumar,Akshay Kumar,Priyanka Chopra Jonas,loss
+3,C,classroom_11_composite_01.png,seat_20,Choi Ji-woo,Gwyneth Paltrow,Gwyneth Paltrow,same
+3,C,classroom_11_composite_01.png,seat_21,Amitabh Bachchan,Jensen Ackles,Sandra Bullock,same
+3,C,classroom_11_composite_01.png,seat_22,Jackie Chan,Shahid Kapoor,Priyanka Chopra Jonas,same
+3,C,classroom_11_composite_01.png,seat_23,Jennifer Connelly,Bae Suzy,Charlize Theron,same
+3,C,classroom_11_composite_01.png,seat_24,Park Bo-gum,Kang Ha-neul,Gong Yoo,same
+3,C,classroom_11_composite_01.png,seat_25,Kim Go-eun,Jo Bo-ah,Jo Bo-ah,same
+3,C,classroom_11_composite_01.png,seat_26,Chris Rock,Taraji Henson,Bae Suzy,same
+3,C,classroom_11_composite_01.png,seat_27,Lee Da-hae,Vidya Balan,Ko So-young,same
+3,C,classroom_11_composite_01.png,seat_28,Andrew Garfield,Akshay Kumar,Jensen Ackles,same
+3,C,classroom_11_composite_01.png,seat_29,Aamir Khan,Akshay Kumar,Priyanka Chopra Jonas,same
+3,C,classroom_11_composite_01.png,seat_30,Clint Eastwood,Shahid Kapoor,Sandra Bullock,same
+3,C,classroom_11_composite_01.png,seat_31,Rakul Preet Singh,Rakul Preet Singh,Lee Da-hae,loss
+3,C,classroom_11_composite_01.png,seat_32,Martin Sheen,Ian Somerhalder,Andrew Garfield,same
+3,C,classroom_11_composite_01.png,seat_33,Denzel Washington,Liu Wen,Yami Gautam,same
+3,C,classroom_11_composite_01.png,seat_34,Disha Patani,Angela Bassett,Natalie Portman,same
+3,C,classroom_11_composite_01.png,seat_35,Angelababy,Angelababy,Liu Wen,loss
+3,C,classroom_11_composite_01.png,seat_36,Harrison Ford,Emma Watson,Ryan Reynolds,same
+3,C,classroom_11_composite_01.png,seat_37,Forest Whitaker,Jennifer Hudson,Forest Whitaker,gain
+3,C,classroom_11_composite_01.png,seat_38,Ayushmann Khurrana,Shahid Kapoor,Shahid Kapoor,same
+3,C,classroom_11_composite_01.png,seat_39,Taraji Henson,Angelina Jolie,Natalie Portman,same
+3,C,classroom_11_composite_01.png,seat_40,Donald Sutherland,Jensen Ackles,Choi Soo Jong,same
+3,C,classroom_11_composite_01.png,seat_41,Kim Hye-ja,Park Min-young,Park Min-young,same
+3,C,classroom_11_composite_01.png,seat_42,Angela Lansbury,Gwyneth Paltrow,Priyanka Chopra Jonas,same
+3,C,classroom_11_composite_01.png,seat_43,Neha Sharma,Priyanka Chopra Jonas,Katrina Kaif,same
+3,C,classroom_11_composite_01.png,seat_44,Sean Connery,Sushant Singh Rajput,Bae Suzy,same
+3,C,classroom_11_composite_01.png,seat_45,Liu Xiaoqing,Lee Da-hae,Lee Da-hae,same
+3,C,classroom_11_composite_01.png,seat_46,Yami Gautam,,,same
+3,C,classroom_11_composite_01.png,seat_47,Robert Downey Jr,,,same
+3,C,classroom_11_composite_01.png,seat_48,Irrfan Khan,Ian Somerhalder,Sandra Bullock,same
+3,C,classroom_11_composite_01.png,seat_49,Song Ok-sook,Katrina Kaif,Kim Go-eun,same
+3,C,classroom_11_composite_01.png,seat_50,Saif Ali Khan,Robert Redford,Paul Wesley,same
+3,C,classroom_11_composite_01.png,seat_51,Han Hyo-joo,Emma Watson,Liu Wen,same
+3,C,classroom_11_composite_01.png,seat_52,Sameera Reddy,Jennifer Hudson,Jo Bo-ah,same
+3,C,classroom_11_composite_01.png,seat_53,Lee Min Ho,Angela Bassett,Kim Go-eun,same
+3,C,classroom_11_composite_01.png,seat_54,Ranbir Kapoor,Sandra Bullock,Sandra Bullock,same
+3,C,classroom_11_composite_01.png,seat_55,Park Bo-young,Ko So-young,Kim Go-eun,same
+3,C,classroom_11_composite_01.png,seat_56,Ranveer Singh Bhavnani,Yami Gautam,Cameron Diaz,same
+3,C,classroom_11_composite_01.png,seat_57,Sunny Leone,Esha Gupta,Esha Gupta,same
+3,C,classroom_11_composite_01.png,seat_58,Keke Palmer,Keke Palmer,Kerry Washington,loss
+3,C,classroom_11_composite_01.png,seat_59,Jung Hae-in,Park Seo Joon,Park Hyung Sik,same
+3,C,classroom_11_composite_01.png,seat_60,Kang Ha-neul,Gwyneth Paltrow,Kim Go-eun,same
+3,C,classroom_11_composite_01.png,seat_61,Yoon Yeo-jeong,Lee Da-hae,Kim Go-eun,same
+3,C,composite_001_near_08p_template_01.png,seat_01,Chris Tucker,Shah Rukh Khan,Shahid Kapoor,same
+3,C,composite_001_near_08p_template_01.png,seat_02,Zhang Ziyi,Yoo Joon Sang,Yoo Joon Sang,same
+3,C,composite_001_near_08p_template_01.png,seat_03,Taapsee Pannu,Kareena Kapoor,Taapsee Pannu,gain
+3,C,composite_001_near_08p_template_01.png,seat_04,Daniel Gillies,Akshay Kumar,Paul Wesley,same
+3,C,composite_001_near_08p_template_01.png,seat_05,Anupam Kher,Shahid Kapoor,Shah Rukh Khan,same
+3,C,composite_001_near_08p_template_01.png,seat_06,Charlize Theron,Sandra Bullock,Sandra Bullock,same
+3,C,composite_001_near_08p_template_01.png,seat_07,Dustin Hoffman,Daniel Radcliffe,Yoo Joon Sang,same
+3,C,composite_001_near_08p_template_01.png,seat_08,Queen Latifah,Yami Gautam,Taraji Henson,same
+3,C,composite_002_near_08p_template_01.png,seat_01,Kirk Douglas,Shah Rukh Khan,Kirk Douglas,gain
+3,C,composite_002_near_08p_template_01.png,seat_02,Emma Watson,Anushka Sharma,Park Shin-hye,same
+3,C,composite_002_near_08p_template_01.png,seat_03,Fan Bingbing,Scarlett Johansson,Fan Bingbing,gain
+3,C,composite_002_near_08p_template_01.png,seat_04,Choi Soo Jong,Yoo Joon Sang,Lee Byung-hun,same
+3,C,composite_002_near_08p_template_01.png,seat_05,Chun Ho Jin,Shahid Kapoor,Deepika Padukone,same
+3,C,composite_002_near_08p_template_01.png,seat_06,Kim Yoon-jin,Ko So-young,Vidya Balan,same
+3,C,composite_002_near_08p_template_01.png,seat_07,Jet Li,Priyanka Chopra Jonas,Park Bo-gum,same
+3,C,composite_002_near_08p_template_01.png,seat_08,Kim Yoo-jung,Esha Gupta,Kim Go-eun,same
+3,C,composite_003_near_08p_template_02.png,seat_01,Billy Dee Williams,Billy Dee Williams,Billy Dee Williams,same
+3,C,composite_003_near_08p_template_02.png,seat_02,Deepika Padukone,Deepika Padukone,Deepika Padukone,same
+3,C,composite_003_near_08p_template_02.png,seat_03,Sushant Singh Rajput,Sushant Singh Rajput,Kim Soo Hyun,loss
+3,C,composite_003_near_08p_template_02.png,seat_04,Chris Tucker,Shah Rukh Khan,Taraji Henson,same
+3,C,composite_003_near_08p_template_02.png,seat_05,Regina King,Katrina Kaif,Regina King,gain
+3,C,composite_003_near_08p_template_02.png,seat_06,Tommy Lee Jones,Gwyneth Paltrow,Will Smith,same
+3,C,composite_003_near_08p_template_02.png,seat_07,Park Hyung Sik,,,same
+3,C,composite_003_near_08p_template_02.png,seat_08,Halle Berry,Natalie Portman,Kim Go-eun,same
+3,C,composite_004_near_08p_template_02.png,seat_01,Al Pacino,Akshay Kumar,Halle Berry,same
+3,C,composite_004_near_08p_template_02.png,seat_02,Anushka Sharma,Vidya Balan,Vidya Balan,same
+3,C,composite_004_near_08p_template_02.png,seat_03,Donnie Yen,Akshay Kumar,Lee Seung-gi,same
+3,C,composite_004_near_08p_template_02.png,seat_04,Hugh Jackman,Priyanka Chopra Jonas,Shahid Kapoor,same
+3,C,composite_004_near_08p_template_02.png,seat_05,Gwyneth Paltrow,Liu Wen,Vidya Balan,same
+3,C,composite_004_near_08p_template_02.png,seat_06,Lee Sung Min,Yoo Joon Sang,Yoo Joon Sang,same
+3,C,composite_004_near_08p_template_02.png,seat_07,Gong Yoo,,,same
+3,C,composite_004_near_08p_template_02.png,seat_08,Sanaa Lathan,Angela Bassett,Amy Adams,same
+3,C,composite_005_near_08p_template_03.png,seat_01,Chris Hemsworth,Ian Somerhalder,Ian Somerhalder,same
+3,C,composite_005_near_08p_template_03.png,seat_02,Angelina Jolie,Liu Wen,Angelina Jolie,gain
+3,C,composite_005_near_08p_template_03.png,seat_03,Julia Roberts,Priyanka Chopra Jonas,Yoo Joon Sang,same
+3,C,composite_005_near_08p_template_03.png,seat_04,Wesley Snipes,Yoo Joon Sang,Viola Davis,same
+3,C,composite_005_near_08p_template_03.png,seat_05,Lee Byung-hun,Robert Redford,Queen Latifah,same
+3,C,composite_005_near_08p_template_03.png,seat_06,Stephen Amell,Priyanka Chopra Jonas,Priyanka Chopra Jonas,same
+3,C,composite_005_near_08p_template_03.png,seat_07,Song Joong Ki,Scarlett Johansson,Scarlett Johansson,same
+3,C,composite_005_near_08p_template_03.png,seat_08,Amy Adams,Katrina Kaif,Katrina Kaif,same
+3,C,composite_006_near_08p_template_04.png,seat_01,Chris Pratt,Ayushmann Khurrana,Ian Somerhalder,same
+3,C,composite_006_near_08p_template_04.png,seat_02,Kim Hae-sook,Gwyneth Paltrow,Liu Wen,same
+3,C,composite_006_near_08p_template_04.png,seat_03,James McAvoy,Amy Adams,James McAvoy,gain
+3,C,composite_006_near_08p_template_04.png,seat_04,Michael Jordan,Shah Rukh Khan,Snoop Dogg,same
+3,C,composite_006_near_08p_template_04.png,seat_05,Ian Somerhalder,Ian Somerhalder,Hugh Dancy,loss
+3,C,composite_006_near_08p_template_04.png,seat_06,Patrick Stewart,Sandra Bullock,Sandra Bullock,same
+3,C,composite_006_near_08p_template_04.png,seat_07,Park Shin Yang,Cameron Diaz,Park Shin Yang,gain
+3,C,composite_006_near_08p_template_04.png,seat_08,Tika Sumpter,Scarlett Johansson,Kim Woo Bin,same
+3,C,composite_007_near_08p_template_04_test.png,seat_01,Shah Rukh Khan,Anil Kapoor,Laurence Fishburne,same
+3,C,composite_007_near_08p_template_04_test.png,seat_02,Cameron Diaz,Anushka Sharma,Anushka Sharma,same
+3,C,composite_007_near_08p_template_04_test.png,seat_03,Shahid Kapoor,Julia Roberts,Shahid Kapoor,gain
+3,C,composite_007_near_08p_template_04_test.png,seat_04,Snoop Dogg,Jensen Ackles,Emma Watson,same
+3,C,composite_007_near_08p_template_04_test.png,seat_05,Arjun Rampal,Jennifer Hudson,Angelina Jolie,same
+3,C,composite_007_near_08p_template_04_test.png,seat_06,Ji Chang Wook,Kim Hyun-Joong,Logan Lerman,same
+3,C,composite_007_near_08p_template_04_test.png,seat_07,Chris Pine,Cameron Diaz,Sushant Singh Rajput,same
+3,C,composite_007_near_08p_template_04_test.png,seat_08,Viola Davis,Angela Bassett,Angela Bassett,same
+3,C,composite_008_near_15p_template_05.png,seat_01,Robert De Niro,Shah Rukh Khan,Robert De Niro,gain
+3,C,composite_008_near_15p_template_05.png,seat_02,Ruby Dee,Oprah Winfrey,Yami Gautam,same
+3,C,composite_008_near_15p_template_05.png,seat_03,Hugh Dancy,Shahid Kapoor,Ranveer Singh Bhavnani,same
+3,C,composite_008_near_15p_template_05.png,seat_04,Kim Soo Hyun,Yoo Joon Sang,Gong Yoo,same
+3,C,composite_008_near_15p_template_05.png,seat_05,Jennifer Hudson,Park Shin-hye,Esha Gupta,same
+3,C,composite_008_near_15p_template_05.png,seat_06,Shaquille O_Neal,Logan Lerman,Logan Lerman,same
+3,C,composite_008_near_15p_template_05.png,seat_07,Natalie Portman,Priyanka Chopra Jonas,Song Joong Ki,same
+3,C,composite_008_near_15p_template_05.png,seat_08,Jon Voight,Harrison Ford,Jon Voight,gain
+3,C,composite_008_near_15p_template_05.png,seat_09,Scarlett Johansson,Angela Bassett,Yami Gautam,same
+3,C,composite_008_near_15p_template_05.png,seat_10,Oprah Winfrey,Liu Wen,Oprah Winfrey,gain
+3,C,composite_008_near_15p_template_05.png,seat_11,Paul Wesley,Angelina Jolie,Paul Wesley,gain
+3,C,composite_008_near_15p_template_05.png,seat_12,Rajkummar Rao,Deepika Padukone,Park Bo-gum,same
+3,C,composite_008_near_15p_template_05.png,seat_13,Anne Hathaway,Liu Wen,Kim Go-eun,same
+3,C,composite_008_near_15p_template_05.png,seat_14,Joseph Morgan,Joseph Morgan,Gong Yoo,loss
+3,C,composite_008_near_15p_template_05.png,seat_15,Steven R. McQueen,Akshay Kumar,Liu Wen,same
+3,C,composite_009_near_15p_template_05.png,seat_01,Tom Selleck,Denzel Washington,Tom Selleck,gain
+3,C,composite_009_near_15p_template_05.png,seat_02,Kareena Kapoor,Vidya Balan,Fan Bingbing,same
+3,C,composite_009_near_15p_template_05.png,seat_03,Steve Martin,Shahid Kapoor,Liu Wen,same
+3,C,composite_009_near_15p_template_05.png,seat_04,Jensen Ackles,Jensen Ackles,Taraji Henson,loss
+3,C,composite_009_near_15p_template_05.png,seat_05,Vidya Balan,Vidya Balan,Yami Gautam,loss
+3,C,composite_009_near_15p_template_05.png,seat_06,Jeong Bo Seok,Jung Hae-in,Kang Ha-neul,same
+3,C,composite_009_near_15p_template_05.png,seat_07,Octavia Spencer,Octavia Spencer,Octavia Spencer,same
+3,C,composite_009_near_15p_template_05.png,seat_08,Michael Fassbender,Akshay Kumar,Daniel Radcliffe,same
+3,C,composite_009_near_15p_template_05.png,seat_09,Liu Wen,Yoo Joon Sang,Kim Hyun-Joong,same
+3,C,composite_009_near_15p_template_05.png,seat_10,Shraddha Kapoor,Kim Go-eun,Kim Go-eun,same
+3,C,composite_009_near_15p_template_05.png,seat_11,Kim Woo Bin,Angelina Jolie,Ahn Hyo Seop,same
+3,C,composite_009_near_15p_template_05.png,seat_12,Ryan Reynolds,Esha Gupta,Yoo Joon Sang,same
+3,C,composite_009_near_15p_template_05.png,seat_13,Priyanka Chopra Jonas,Kareena Kapoor,Kareena Kapoor,same
+3,C,composite_009_near_15p_template_05.png,seat_14,Jamie Foxx,Jamie Foxx,Jamie Foxx,same
+3,C,composite_009_near_15p_template_05.png,seat_15,Tyler Hoechlin,Shahid Kapoor,Shahid Kapoor,same
+3,C,composite_010_near_15p_template_06.png,seat_01,Han Ji-min,Julia Roberts,Julia Roberts,same
+3,C,composite_010_near_15p_template_06.png,seat_02,Chris Evans,Shahid Kapoor,Shahid Kapoor,same
+3,C,composite_010_near_15p_template_06.png,seat_03,Jennifer Lawrence,Jennifer Lawrence,Jennifer Lawrence,same
+3,C,composite_010_near_15p_template_06.png,seat_04,Angela Bassett,Jennifer Hudson,Yoo Joon Sang,same
+3,C,composite_010_near_15p_template_06.png,seat_05,Hrithik Roshan,Choi Min Soo,Park Hyung Sik,same
+3,C,composite_010_near_15p_template_06.png,seat_06,Gong Li,Anne Hathaway,Scarlett Johansson,same
+3,C,composite_010_near_15p_template_06.png,seat_07,Ileana D_Cruz,Yoo Joon Sang,Yoo Joon Sang,same
+3,C,composite_010_near_15p_template_06.png,seat_08,William Shatner,Han Seok Kyu,Rishi Raj Kapoor,same
+3,C,composite_010_near_15p_template_06.png,seat_09,Tamannaah Bhatia,Liu Wen,Liu Wen,same
+3,C,composite_010_near_15p_template_06.png,seat_10,Logan Lerman,Shahid Kapoor,Yoo Joon Sang,same
+3,C,composite_010_near_15p_template_06.png,seat_11,Alfre Woodard,Viola Davis,Gabrielle Union,same
+3,C,composite_010_near_15p_template_06.png,seat_12,Regina Hall,Angela Bassett,Angela Bassett,same
+3,C,composite_010_near_15p_template_06.png,seat_13,Ben Kingsley,Yoo Joon Sang,Yoo Joon Sang,same
+3,C,composite_010_near_15p_template_06.png,seat_14,Nargis Fakhri,Kareena Kapoor,Kim Go-eun,same
+3,C,composite_010_near_15p_template_06.png,seat_15,Cha Eun Woo,Jensen Ackles,Lee Min Ho,same
+3,C,composite_011_near_15p_template_06.png,seat_01,Esha Gupta,Kareena Kapoor,Kareena Kapoor,same
+3,C,composite_011_near_15p_template_06.png,seat_02,Anthony Hopkins,Shahid Kapoor,Shahid Kapoor,same
+3,C,composite_011_near_15p_template_06.png,seat_03,Seo Ye-ji,Jennifer Lawrence,Kim Yoon-jin,same
+3,C,composite_011_near_15p_template_06.png,seat_04,Bhanurekha Ganesan,Bhanurekha Ganesan,Bhanurekha Ganesan,same
+3,C,composite_011_near_15p_template_06.png,seat_05,Cha In Pyo,Song Joong Ki,Angela Bassett,same
+3,C,composite_011_near_15p_template_06.png,seat_06,Emily Blunt,Emily Blunt,Emily Blunt,same
+3,C,composite_011_near_15p_template_06.png,seat_07,Lee Sung-kyung,Yoo Joon Sang,Yoo Joon Sang,same
+3,C,composite_011_near_15p_template_06.png,seat_08,Kit Harington,Yoo Joon Sang,Shahid Kapoor,same
+3,C,composite_011_near_15p_template_06.png,seat_09,Jun Ji-hyun,Liu Wen,Ko So-young,same
+3,C,composite_011_near_15p_template_06.png,seat_10,Michael Douglas,Hrithik Roshan,Joseph Morgan,same
+3,C,composite_011_near_15p_template_06.png,seat_11,Gabrielle Union,Angela Bassett,Julia Roberts,same
+3,C,composite_011_near_15p_template_06.png,seat_12,Sandra Bullock,Vidya Balan,Julia Roberts,same
+3,C,composite_011_near_15p_template_06.png,seat_13,Ian McKellen,Yoo Joon Sang,Ian McKellen,gain
+3,C,composite_011_near_15p_template_06.png,seat_14,Hwasa,Ko So-young,Ko So-young,same
+3,C,composite_011_near_15p_template_06.png,seat_15,Nawazuddin Siddiqui,Shahid Kapoor,Shahid Kapoor,same
+3,C,composite_012_near_15p_template_06.png,seat_01,Jessica Chastain,Kriti Sanon,Kim Yoo-jung,same
+3,C,composite_012_near_15p_template_06.png,seat_02,Mark Sheppard,Al Pacino,Daniel Gillies,same
+3,C,composite_012_near_15p_template_06.png,seat_03,Alia Bhatt,Emily Blunt,Emma Watson,same
+3,C,composite_012_near_15p_template_06.png,seat_04,Lee Mi Sook,Yoo Joon Sang,Yoo Joon Sang,same
+3,C,composite_012_near_15p_template_06.png,seat_05,Troy Baker,Kim Hyun-Joong,Yoo Joon Sang,same
+3,C,composite_012_near_15p_template_06.png,seat_06,Winona Ryder,Anne Hathaway,Natalie Portman,same
+3,C,composite_012_near_15p_template_06.png,seat_07,Robin Wright,Akshay Kumar,Gwyneth Paltrow,same
+3,C,composite_012_near_15p_template_06.png,seat_08,Will Smith,Will Smith,Will Smith,same
+3,C,composite_012_near_15p_template_06.png,seat_09,Kangana Ranaut,Vidya Balan,Esha Gupta,same
+3,C,composite_012_near_15p_template_06.png,seat_10,Michael Caine,Harrison Ford,Harrison Ford,same
+3,C,composite_012_near_15p_template_06.png,seat_11,Jo Bo-ah,Song Ok-sook,Julia Roberts,same
+3,C,composite_012_near_15p_template_06.png,seat_12,Park Shin-hye,Katrina Kaif,Vidya Balan,same
+3,C,composite_012_near_15p_template_06.png,seat_13,Kim Hyun-Joong,Kim Hyun-Joong,Kim Hyun-Joong,same
+3,C,composite_012_near_15p_template_06.png,seat_14,Bae Suzy,Ko So-young,Kim Go-eun,same
+3,C,composite_012_near_15p_template_06.png,seat_15,Eddie Murphy,Priyanka Chopra Jonas,Will Smith,same
+3,C,composite_013_far_59p_template_09.png,seat_01,Jennifer Connelly,Vidya Balan,Angelina Jolie,same
+3,C,composite_013_far_59p_template_09.png,seat_02,Martin Sheen,Han Seok Kyu,Han Seok Kyu,same
+3,C,composite_013_far_59p_template_09.png,seat_03,Rachel McAdams,Hema Malini,Anne Hathaway,same
+3,C,composite_013_far_59p_template_09.png,seat_04,Yoon Yeo-jeong,Jo Bo-ah,Jun Ji-hyun,same
+3,C,composite_013_far_59p_template_09.png,seat_05,Aamir Khan,Akshay Kumar,Akshay Kumar,same
+3,C,composite_013_far_59p_template_09.png,seat_06,Harrison Ford,Vishal Veeru Devgan,Vishal Veeru Devgan,same
+3,C,composite_013_far_59p_template_09.png,seat_07,Taraji Henson,Angela Bassett,Taraji Henson,gain
+3,C,composite_013_far_59p_template_09.png,seat_08,Song Ok-sook,Priyanka Chopra Jonas,Priyanka Chopra Jonas,same
+3,C,composite_013_far_59p_template_09.png,seat_09,Katrina Kaif,Vidya Balan,Ko So-young,same
+3,C,composite_013_far_59p_template_09.png,seat_10,Kim Hee-sun,Ko So-young,Vidya Balan,same
+3,C,composite_013_far_59p_template_09.png,seat_11,Angelababy,Liu Wen,Liu Wen,same
+3,C,composite_013_far_59p_template_09.png,seat_12,Ranbir Kapoor,Daniel Radcliffe,Kim Soo Hyun,same
+3,C,composite_013_far_59p_template_09.png,seat_13,Lee Young-ae,Angela Bassett,Gong Hyo-jin,same
+3,C,composite_013_far_59p_template_09.png,seat_14,Kirsten Dunst,Jo Bo-ah,Jo Bo-ah,same
+3,C,composite_013_far_59p_template_09.png,seat_15,Yoo Joon Sang,Yoo Joon Sang,Yoo Joon Sang,same
+3,C,composite_013_far_59p_template_09.png,seat_16,Kerry Washington,Jensen Ackles,Gong Hyo-jin,same
+3,C,composite_013_far_59p_template_09.png,seat_17,Morgan Freeman,Morgan Freeman,Morgan Freeman,same
+3,C,composite_013_far_59p_template_09.png,seat_18,Liu Xiaoqing,Ko So-young,Ko So-young,same
+3,C,composite_013_far_59p_template_09.png,seat_19,Park Bo-gum,Anushka Sharma,Anushka Sharma,same
+3,C,composite_013_far_59p_template_09.png,seat_20,Han Hyo-joo,Liu Wen,Liu Wen,same
+3,C,composite_013_far_59p_template_09.png,seat_21,Ayushmann Khurrana,Shahid Kapoor,Shahid Kapoor,same
+3,C,composite_013_far_59p_template_09.png,seat_22,Lee Min Ho,Liu Wen,Liu Wen,same
+3,C,composite_013_far_59p_template_09.png,seat_23,Jung Yu-mi,Gwyneth Paltrow,Kim Go-eun,same
+3,C,composite_013_far_59p_template_09.png,seat_24,Kang Ha-neul,Kang Ha-neul,Jung Hae-in,loss
+3,C,composite_013_far_59p_template_09.png,seat_25,Nicole Kidman,Sandra Bullock,Sandra Bullock,same
+3,C,composite_013_far_59p_template_09.png,seat_26,Sunny Leone,Angela Bassett,Kim Go-eun,same
+3,C,composite_013_far_59p_template_09.png,seat_27,Kim Go-eun,Kim Go-eun,Kim Go-eun,same
+3,C,composite_013_far_59p_template_09.png,seat_28,Andrew Garfield,Akshay Kumar,Kang Ha-neul,same
+3,C,composite_013_far_59p_template_09.png,seat_29,Irrfan Khan,Jackie Chan,Angela Bassett,same
+3,C,composite_013_far_59p_template_09.png,seat_30,Daniel Radcliffe,Anushka Sharma,Ian Somerhalder,same
+3,C,composite_013_far_59p_template_09.png,seat_31,Angela Lansbury,Gwyneth Paltrow,Jessica Chastain,same
+3,C,composite_013_far_59p_template_09.png,seat_32,Denzel Washington,Yoo Joon Sang,Yoo Joon Sang,same
+3,C,composite_013_far_59p_template_09.png,seat_33,Kim Tae-ri,Jo Bo-ah,Bae Suzy,same
+3,C,composite_013_far_59p_template_09.png,seat_34,Neha Sharma,Priyanka Chopra Jonas,Vidya Balan,same
+3,C,composite_013_far_59p_template_09.png,seat_35,Yami Gautam,Keke Palmer,Katrina Kaif,same
+3,C,composite_013_far_59p_template_09.png,seat_36,Akshay Kumar,Shahid Kapoor,Shahid Kapoor,same
+3,C,composite_013_far_59p_template_09.png,seat_37,Ranveer Singh Bhavnani,Daniel Radcliffe,Mark Sheppard,same
+3,C,composite_013_far_59p_template_09.png,seat_38,Robert Duvall,Jessica Chastain,Troy Baker,same
+3,C,composite_013_far_59p_template_09.png,seat_39,Disha Patani,Jennifer Connelly,Bae Suzy,same
+3,C,composite_013_far_59p_template_09.png,seat_40,Colton Haynes,Jackie Chan,Angela Bassett,same
+3,C,composite_013_far_59p_template_09.png,seat_41,Lee Da-hae,Kim Go-eun,Kim Go-eun,same
+3,C,composite_013_far_59p_template_09.png,seat_42,Tang Wei,Scarlett Johansson,Kim Go-eun,same
+3,C,composite_013_far_59p_template_09.png,seat_43,Kim Hye-ja,Priyanka Chopra Jonas,Sandra Bullock,same
+3,C,composite_013_far_59p_template_09.png,seat_44,Lee Seung-gi,Kim Woo Bin,Kim Woo Bin,same
+3,C,composite_013_far_59p_template_09.png,seat_45,Shabana Azmi,Gwyneth Paltrow,Gwyneth Paltrow,same
+3,C,composite_013_far_59p_template_09.png,seat_46,Donald Sutherland,Liu Wen,Andrew Garfield,same
+3,C,composite_013_far_59p_template_09.png,seat_47,Song Seung Heon,Priyanka Chopra Jonas,Liu Wen,same
+3,C,composite_013_far_59p_template_09.png,seat_48,Lee Jong Suk,Han Ji-min,Han Ji-min,same
+3,C,composite_013_far_59p_template_09.png,seat_49,Keke Palmer,Taraji Henson,Kerry Washington,same
+3,C,composite_013_far_59p_template_09.png,seat_50,Robert Downey Jr,Gwyneth Paltrow,Shahid Kapoor,same
+3,C,composite_013_far_59p_template_09.png,seat_51,Park Min-young,Bae Suzy,Katrina Kaif,same
+3,C,composite_013_far_59p_template_09.png,seat_52,Gong Hyo-jin,Gwyneth Paltrow,Alia Bhatt,same
+3,C,composite_013_far_59p_template_09.png,seat_53,Gloria Stuart,Ian Somerhalder,Vidya Balan,same
+3,C,composite_013_far_59p_template_09.png,seat_54,John Abraham,Priyanka Chopra Jonas,Logan Lerman,same
+3,C,composite_013_far_59p_template_09.png,seat_55,Ko So-young,Katrina Kaif,Kim Go-eun,same
+3,C,composite_013_far_59p_template_09.png,seat_56,Robert Redford,Logan Lerman,Logan Lerman,same
+3,C,composite_013_far_59p_template_09.png,seat_57,Im Ye-jin,Jo Bo-ah,Lee Da-hae,same
+3,C,composite_013_far_59p_template_09.png,seat_58,Govind Arun Ahuja,,,same
+3,C,composite_013_far_59p_template_09.png,seat_59,Vaani KapoorSara Ali Khan,Taraji Henson,Kim Go-eun,same
+3,C,composite_014_far_59p_template_09.png,seat_01,Kriti Sanon,Deepika Padukone,Liu Wen,same
+3,C,composite_014_far_59p_template_09.png,seat_02,Michael Fassbender,Akshay Kumar,Shahid Kapoor,same
+3,C,composite_014_far_59p_template_09.png,seat_03,Kim So-hyun,Jo Bo-ah,Jo Bo-ah,same
+3,C,composite_014_far_59p_template_09.png,seat_04,Vidya Balan,Kim Go-eun,Shraddha Kapoor,same
+3,C,composite_014_far_59p_template_09.png,seat_05,Ice Cube,Michael Fassbender,Ice Cube,gain
+3,C,composite_014_far_59p_template_09.png,seat_06,Jensen Ackles,Angelina Jolie,Jensen Ackles,gain
+3,C,composite_014_far_59p_template_09.png,seat_07,Lee Ji-ah,Kim Tae-ri,Logan Lerman,same
+3,C,composite_014_far_59p_template_09.png,seat_08,Kang Han-na,Ranveer Singh Bhavnani,Kang Han-na,gain
+3,C,composite_014_far_59p_template_09.png,seat_09,Pooja Hegde,Kim Go-eun,Kim Go-eun,same
+3,C,composite_014_far_59p_template_09.png,seat_10,Cameron Diaz,Kareena Kapoor,Cameron Diaz,gain
+3,C,composite_014_far_59p_template_09.png,seat_11,Angelina Jolie,Angela Bassett,Angela Bassett,same
+3,C,composite_014_far_59p_template_09.png,seat_12,Chris Evans,Daniel Radcliffe,Troy Baker,same
+3,C,composite_014_far_59p_template_09.png,seat_13,Hema Malini,Scarlett Johansson,Kim Yoon-jin,same
+3,C,composite_014_far_59p_template_09.png,seat_14,Queen Latifah,Octavia Spencer,Taraji Henson,same
+3,C,composite_014_far_59p_template_09.png,seat_15,Michael B. Jordan,Nawazuddin Siddiqui,Daniel Radcliffe,same
+3,C,composite_014_far_59p_template_09.png,seat_16,Deepika Padukone,Angela Bassett,Kim Go-eun,same
+3,C,composite_014_far_59p_template_09.png,seat_17,Robert De Niro,Daniel Radcliffe,Shah Rukh Khan,same
+3,C,composite_014_far_59p_template_09.png,seat_18,Gwyneth Paltrow,Anushka Sharma,Yami Gautam,same
+3,C,composite_014_far_59p_template_09.png,seat_19,Jung Hae-in,Jennifer Lawrence,Shahid Kapoor,same
+3,C,composite_014_far_59p_template_09.png,seat_20,Charlize Theron,Amy Adams,Bae Suzy,same
+3,C,composite_014_far_59p_template_09.png,seat_21,Park Seo Joon,Neha Sharma,Kim Tae-ri,same
+3,C,composite_014_far_59p_template_09.png,seat_22,Kirk Douglas,Gwyneth Paltrow,Julia Roberts,same
+3,C,composite_014_far_59p_template_09.png,seat_23,Oprah Winfrey,Octavia Spencer,Liu Wen,same
+3,C,composite_014_far_59p_template_09.png,seat_24,Stephen Amell,Shahid Kapoor,Yoo Joon Sang,same
+3,C,composite_014_far_59p_template_09.png,seat_25,Natalie Portman,Natalie Portman,Natalie Portman,same
+3,C,composite_014_far_59p_template_09.png,seat_26,Priyanka Chopra Jonas,Angela Bassett,Bae Suzy,same
+3,C,composite_014_far_59p_template_09.png,seat_27,Jennifer Lawrence,Gwyneth Paltrow,Kim Go-eun,same
+3,C,composite_014_far_59p_template_09.png,seat_28,Song Joong Ki,Daniel Radcliffe,Anushka Sharma,same
+3,C,composite_014_far_59p_template_09.png,seat_29,Lee Byung-hun,Priyanka Chopra Jonas,Priyanka Chopra Jonas,same
+3,C,composite_014_far_59p_template_09.png,seat_30,So Ji-sub,Ian Somerhalder,Jackie Chan,same
+3,C,composite_014_far_59p_template_09.png,seat_31,Gong Li,Gwyneth Paltrow,Kim Go-eun,same
+3,C,composite_014_far_59p_template_09.png,seat_32,Ian Somerhalder,Shahid Kapoor,Shahid Kapoor,same
+3,C,composite_014_far_59p_template_09.png,seat_33,Jennifer Hudson,Liu Wen,Liu Wen,same
+3,C,composite_014_far_59p_template_09.png,seat_34,Emma Watson,Gwyneth Paltrow,Julia Roberts,same
+3,C,composite_014_far_59p_template_09.png,seat_35,Amy Adams,Jessica Chastain,Jessica Chastain,same
+3,C,composite_014_far_59p_template_09.png,seat_36,Michael Douglas,Shahid Kapoor,Shahid Kapoor,same
+3,C,composite_014_far_59p_template_09.png,seat_37,Hugh Jackman,Shahid Kapoor,Shahid Kapoor,same
+3,C,composite_014_far_59p_template_09.png,seat_38,Paul Wesley,Scarlett Johansson,Paul Wesley,gain
+3,C,composite_014_far_59p_template_09.png,seat_39,Tamannaah Bhatia,Rakul Preet Singh,Deepika Padukone,same
+3,C,composite_014_far_59p_template_09.png,seat_40,Steve Martin,Patrick Stewart,Troy Baker,same
+3,C,composite_014_far_59p_template_09.png,seat_41,Halle Berry,Gwyneth Paltrow,Halle Berry,gain
+3,C,composite_014_far_59p_template_09.png,seat_42,Viola Davis,Deepika Padukone,Deepika Padukone,same
+3,C,composite_014_far_59p_template_09.png,seat_43,Anushka Sharma,Liu Wen,Yami Gautam,same
+3,C,composite_014_far_59p_template_09.png,seat_44,Joseph Morgan,Ian Somerhalder,Kim Woo Bin,same
+3,C,composite_014_far_59p_template_09.png,seat_45,Regina Hall,Angela Bassett,Kim Go-eun,same
+3,C,composite_014_far_59p_template_09.png,seat_46,Ryan Reynolds,Jennifer Hudson,Joseph Morgan,same
+3,C,composite_014_far_59p_template_09.png,seat_47,Shah Rukh Khan,Shah Rukh Khan,Andrew Garfield,loss
+3,C,composite_014_far_59p_template_09.png,seat_48,Hrithik Roshan,Natalie Portman,Daniel Gillies,same
+3,C,composite_014_far_59p_template_09.png,seat_49,Angela Bassett,Angela Bassett,Angela Bassett,same
+3,C,composite_014_far_59p_template_09.png,seat_50,Jet Li,Gwyneth Paltrow,Lee Seung-gi,same
+3,C,composite_014_far_59p_template_09.png,seat_51,Bae Suzy,Ko So-young,Kim Go-eun,same
+3,C,composite_014_far_59p_template_09.png,seat_52,Taapsee Pannu,Rakul Preet Singh,Alia Bhatt,same
+3,C,composite_014_far_59p_template_09.png,seat_53,Park Bo-young,Katrina Kaif,Ian Somerhalder,same
+3,C,composite_014_far_59p_template_09.png,seat_54,Chris Hemsworth,Scarlett Johansson,Song Joong Ki,same
+3,C,composite_014_far_59p_template_09.png,seat_55,Kangana Ranaut,Vaani KapoorSara Ali Khan,Kim Go-eun,same
+3,C,composite_014_far_59p_template_09.png,seat_56,Shahid Kapoor,Hrithik Roshan,Kareena Kapoor,same
+3,C,composite_014_far_59p_template_09.png,seat_57,Ileana D_Cruz,Katrina Kaif,Katrina Kaif,same
+3,C,composite_014_far_59p_template_09.png,seat_58,Patrick Stewart,Kim Woo Bin,Kim Woo Bin,same
+3,C,composite_014_far_59p_template_09.png,seat_59,Emily Blunt,Sandra Bullock,Sandra Bullock,same
+3,C,composite_015_far_59p_template_09.png,seat_01,Scarlett Johansson,Ko So-young,Park Shin-hye,same
+3,C,composite_015_far_59p_template_09.png,seat_02,Troy Baker,Jensen Ackles,Jensen Ackles,same
+3,C,composite_015_far_59p_template_09.png,seat_03,Julia Roberts,Kareena Kapoor,Jun Ji-hyun,same
+3,C,composite_015_far_59p_template_09.png,seat_04,Natalie Portman,Scarlett Johansson,Priyanka Chopra Jonas,same
+3,C,composite_015_far_59p_template_09.png,seat_05,Clint Eastwood,Harrison Ford,Chris Evans,same
+3,C,composite_015_far_59p_template_09.png,seat_06,Gong Yoo,Jung Hae-in,Park Hyung Sik,same
+3,C,composite_015_far_59p_template_09.png,seat_07,Octavia Spencer,Jo Bo-ah,Jo Bo-ah,same
+3,C,composite_015_far_59p_template_09.png,seat_08,Nargis Fakhri,Priyanka Chopra Jonas,Nargis Fakhri,gain
+3,C,composite_015_far_59p_template_09.png,seat_09,Lee Sung-kyung,Gong Yoo,Sandra Bullock,same
+3,C,composite_015_far_59p_template_09.png,seat_10,Han Ji-min,Anne Hathaway,Jun Ji-hyun,same
+3,C,composite_015_far_59p_template_09.png,seat_11,Jessica Chastain,Angela Bassett,Julia Roberts,same
+3,C,composite_015_far_59p_template_09.png,seat_12,Chris Pratt,Yoo Joon Sang,Shahid Kapoor,same
+3,C,composite_015_far_59p_template_09.png,seat_13,Sandra Bullock,Sandra Bullock,Sandra Bullock,same
+3,C,composite_015_far_59p_template_09.png,seat_14,Bhanurekha Ganesan,Kim Go-eun,Kim Go-eun,same
+3,C,composite_015_far_59p_template_09.png,seat_15,Daniel Gillies,Daniel Radcliffe,Daniel Radcliffe,same
+3,C,composite_015_far_59p_template_09.png,seat_16,Choi Ji-woo,Choi Ji-woo,Choi Ji-woo,same
+3,C,composite_015_far_59p_template_09.png,seat_17,Chun Ho Jin,So Ji-sub,So Ji-sub,same
+3,C,composite_015_far_59p_template_09.png,seat_18,Alfre Woodard,Gwyneth Paltrow,Gwyneth Paltrow,same
+3,C,composite_015_far_59p_template_09.png,seat_19,Jamie Foxx,Jennifer Hudson,Jamie Foxx,gain
+3,C,composite_015_far_59p_template_09.png,seat_20,Shraddha Kapoor,Priyanka Chopra Jonas,Sandra Bullock,same
+3,C,composite_015_far_59p_template_09.png,seat_21,Kim Soo Hyun,Scarlett Johansson,Kim Soo Hyun,gain
+3,C,composite_015_far_59p_template_09.png,seat_22,Rajkummar Rao,Rakul Preet Singh,Deepika Padukone,same
+3,C,composite_015_far_59p_template_09.png,seat_23,Sanaa Lathan,Vidya Balan,Taraji Henson,same
+3,C,composite_015_far_59p_template_09.png,seat_24,Ian McKellen,Ian McKellen,Yoo Joon Sang,loss
+3,C,composite_015_far_59p_template_09.png,seat_25,Anne Hathaway,Nargis Fakhri,Nargis Fakhri,same
+3,C,composite_015_far_59p_template_09.png,seat_26,Kareena Kapoor,Yami Gautam,Yami Gautam,same
+3,C,composite_015_far_59p_template_09.png,seat_27,Robin Wright,Kim Hee-sun,Sandra Bullock,same
+3,C,composite_015_far_59p_template_09.png,seat_28,Tom Selleck,Priyanka Chopra Jonas,Priyanka Chopra Jonas,same
+3,C,composite_015_far_59p_template_09.png,seat_29,Kim Woo Bin,Scarlett Johansson,Angela Bassett,same
+3,C,composite_015_far_59p_template_09.png,seat_30,Samuel L. Jackson,Nicole Kidman,Deepika Padukone,same
+3,C,composite_015_far_59p_template_09.png,seat_31,Park Shin-hye,Liu Wen,Jun Ji-hyun,same
+3,C,composite_015_far_59p_template_09.png,seat_32,Mark Sheppard,,,same
+3,C,composite_015_far_59p_template_09.png,seat_33,Kim Hae-sook,Jo Bo-ah,Choi Ji-woo,same
+3,C,composite_015_far_59p_template_09.png,seat_34,Alia Bhatt,Natalie Portman,Jun Ji-hyun,same
+3,C,composite_015_far_59p_template_09.png,seat_35,Lee Mi Sook,Rakul Preet Singh,Jun Ji-hyun,same
+3,C,composite_015_far_59p_template_09.png,seat_36,William Shatner,,,same
+3,C,composite_015_far_59p_template_09.png,seat_37,Will Smith,Gabrielle Union,Gabrielle Union,same
+3,C,composite_015_far_59p_template_09.png,seat_38,Chris Pine,Shahid Kapoor,Yoo Joon Sang,same
+3,C,composite_015_far_59p_template_09.png,seat_39,Gabrielle Union,Halle Berry,Anne Hathaway,same
+3,C,composite_015_far_59p_template_09.png,seat_40,Park Shin Yang,Shahid Kapoor,Troy Baker,same
+3,C,composite_015_far_59p_template_09.png,seat_41,Liu Wen,Lee Da-hae,Ko So-young,same
+3,C,composite_015_far_59p_template_09.png,seat_42,Jo Bo-ah,Kim Go-eun,Kim Go-eun,same
+3,C,composite_015_far_59p_template_09.png,seat_43,Deepika Padukone,Rakul Preet Singh,Liu Wen,same
+3,C,composite_015_far_59p_template_09.png,seat_44,Ji Chang Wook,Natalie Portman,Fan Bingbing,same
+3,C,composite_015_far_59p_template_09.png,seat_45,Zhang Ziyi,Kim Hee-sun,Gong Hyo-jin,same
+3,C,composite_015_far_59p_template_09.png,seat_46,Cha In Pyo,Yoo Joon Sang,Cha In Pyo,gain
+3,C,composite_015_far_59p_template_09.png,seat_47,James McAvoy,Deepika Padukone,Deepika Padukone,same
+3,C,composite_015_far_59p_template_09.png,seat_48,Chris Tucker,Gabrielle Union,Park Seo Joon,same
+3,C,composite_015_far_59p_template_09.png,seat_49,Jun Ji-hyun,Han Hyo-joo,Kim Go-eun,same
+3,C,composite_015_far_59p_template_09.png,seat_50,Tyler Hoechlin,,,same
+3,C,composite_015_far_59p_template_09.png,seat_51,Angelina Jolie,Gwyneth Paltrow,Sandra Bullock,same
+3,C,composite_015_far_59p_template_09.png,seat_52,Gwyneth Paltrow,Cameron Diaz,Vidya Balan,same
+3,C,composite_015_far_59p_template_09.png,seat_53,Esha Gupta,Jennifer Lawrence,Gong Hyo-jin,same
+3,C,composite_015_far_59p_template_09.png,seat_54,Salman Khan,Logan Lerman,Logan Lerman,same
+3,C,composite_015_far_59p_template_09.png,seat_55,Jennifer Lawrence,Angelina Jolie,Kim Go-eun,same
+3,C,composite_015_far_59p_template_09.png,seat_56,Chris Rock,Angela Bassett,Angela Bassett,same
+3,C,composite_015_far_59p_template_09.png,seat_57,Cameron Diaz,Sandra Bullock,Sandra Bullock,same
+3,C,composite_015_far_59p_template_09.png,seat_58,Kit Harington,Ian Somerhalder,Kim Woo Bin,same
+3,C,composite_015_far_59p_template_09.png,seat_59,Emma Watson,Vidya Balan,Han Hyo-joo,same
+3,C,composite_016_near_29p_template_08.png,seat_01,Jennifer Lawrence,Jessica Chastain,Lee Jong Suk,same
+3,C,composite_016_near_29p_template_08.png,seat_02,Kang Ha-neul,Lee Jong Suk,Lee Dong Wook,same
+3,C,composite_016_near_29p_template_08.png,seat_03,Jennifer Connelly,Im Ye-jin,Im Ye-jin,same
+3,C,composite_016_near_29p_template_08.png,seat_04,Angelina Jolie,Scarlett Johansson,Scarlett Johansson,same
+3,C,composite_016_near_29p_template_08.png,seat_05,Shahid Kapoor,Shahid Kapoor,Shahid Kapoor,same
+3,C,composite_016_near_29p_template_08.png,seat_06,Deepika Padukone,Amy Adams,Jessica Chastain,same
+3,C,composite_016_near_29p_template_08.png,seat_07,Robert De Niro,So Ji-sub,Vishal Veeru Devgan,same
+3,C,composite_016_near_29p_template_08.png,seat_08,Amy Adams,Esha Gupta,Amy Adams,gain
+3,C,composite_016_near_29p_template_08.png,seat_09,Stephen Amell,Shahid Kapoor,Troy Baker,same
+3,C,composite_016_near_29p_template_08.png,seat_10,Al Pacino,Yoo Joon Sang,Andrew Garfield,same
+3,C,composite_016_near_29p_template_08.png,seat_11,Julia Roberts,Gwyneth Paltrow,Anne Hathaway,same
+3,C,composite_016_near_29p_template_08.png,seat_12,Jamie Foxx,Jamie Foxx,Jamie Foxx,same
+3,C,composite_016_near_29p_template_08.png,seat_13,Kim Soo Hyun,Daniel Radcliffe,Kim Soo Hyun,gain
+3,C,composite_016_near_29p_template_08.png,seat_14,Emma Watson,Ko So-young,Julia Roberts,same
+3,C,composite_016_near_29p_template_08.png,seat_15,Hugh Jackman,Jensen Ackles,Vidya Balan,same
+3,C,composite_016_near_29p_template_08.png,seat_16,Charlize Theron,Esha Gupta,Esha Gupta,same
+3,C,composite_016_near_29p_template_08.png,seat_17,Oprah Winfrey,Taraji Henson,Oprah Winfrey,gain
+3,C,composite_016_near_29p_template_08.png,seat_18,Gwyneth Paltrow,Cameron Diaz,Gwyneth Paltrow,gain
+3,C,composite_016_near_29p_template_08.png,seat_19,Hrithik Roshan,Hrithik Roshan,Hrithik Roshan,same
+3,C,composite_016_near_29p_template_08.png,seat_20,Shah Rukh Khan,Viola Davis,Yoo Joon Sang,same
+3,C,composite_016_near_29p_template_08.png,seat_21,Tamannaah Bhatia,Anushka Sharma,Yami Gautam,same
+3,C,composite_016_near_29p_template_08.png,seat_22,Song Joong Ki,Yoo Joon Sang,Yoo Joon Sang,same
+3,C,composite_016_near_29p_template_08.png,seat_23,Kim Hee-sun,Kim Woo Bin,Kim Woo Bin,same
+3,C,composite_016_near_29p_template_08.png,seat_24,Jung Hae-in,Yami Gautam,Daniel Radcliffe,same
+3,C,composite_016_near_29p_template_08.png,seat_25,Halle Berry,Vidya Balan,Halle Berry,gain
+3,C,composite_016_near_29p_template_08.png,seat_26,Joseph Morgan,Kang Ha-neul,Yoo Joon Sang,same
+3,C,composite_016_near_29p_template_08.png,seat_27,Jennifer Hudson,Angela Bassett,Kim Go-eun,same
+3,C,composite_016_near_29p_template_08.png,seat_28,Priyanka Chopra Jonas,Regina Hall,Vidya Balan,same
+3,C,composite_016_near_29p_template_08.png,seat_29,Emily Blunt,Ko So-young,Kim Go-eun,same
+3,C,composite_017_near_29p_template_08.png,seat_01,Angela Lansbury,Kim Soo Hyun,Gong Yoo,same
+3,C,composite_017_near_29p_template_08.png,seat_02,Michael Fassbender,Michael Fassbender,Michael Fassbender,same
+3,C,composite_017_near_29p_template_08.png,seat_03,Scarlett Johansson,Deepika Padukone,Deepika Padukone,same
+3,C,composite_017_near_29p_template_08.png,seat_04,Nargis Fakhri,Priyanka Chopra Jonas,Logan Lerman,same
+3,C,composite_017_near_29p_template_08.png,seat_05,Chris Hemsworth,Aamir Khan,Aamir Khan,same
+3,C,composite_017_near_29p_template_08.png,seat_06,Gong Hyo-jin,Gong Hyo-jin,Deepika Padukone,loss
+3,C,composite_017_near_29p_template_08.png,seat_07,Ji Chang Wook,Shahid Kapoor,Deepika Padukone,same
+3,C,composite_017_near_29p_template_08.png,seat_08,Natalie Portman,Gong Yoo,Deepika Padukone,same
+3,C,composite_017_near_29p_template_08.png,seat_09,Chris Pratt,Shah Rukh Khan,Lee Dong Wook,same
+3,C,composite_017_near_29p_template_08.png,seat_10,Kim Woo Bin,Yoo Joon Sang,Yoo Joon Sang,same
+3,C,composite_017_near_29p_template_08.png,seat_11,Taapsee Pannu,Jennifer Lawrence,Anne Hathaway,same
+3,C,composite_017_near_29p_template_08.png,seat_12,Salman Khan,Deepika Padukone,Zhang Ziyi,same
+3,C,composite_017_near_29p_template_08.png,seat_13,Michael Douglas,Jensen Ackles,Michael Douglas,gain
+3,C,composite_017_near_29p_template_08.png,seat_14,Anne Hathaway,Jennifer Lawrence,Jessica Chastain,same
+3,C,composite_017_near_29p_template_08.png,seat_15,Saif Ali Khan,Halle Berry,Regina King,same
+3,C,composite_017_near_29p_template_08.png,seat_16,Kirsten Dunst,Esha Gupta,Katrina Kaif,same
+3,C,composite_017_near_29p_template_08.png,seat_17,Kerry Washington,Taraji Henson,Taraji Henson,same
+3,C,composite_017_near_29p_template_08.png,seat_18,Katrina Kaif,Vidya Balan,Vidya Balan,same
+3,C,composite_017_near_29p_template_08.png,seat_19,Chris Pine,Shahid Kapoor,Shahid Kapoor,same
+3,C,composite_017_near_29p_template_08.png,seat_20,Harrison Ford,Harrison Ford,Harrison Ford,same
+3,C,composite_017_near_29p_template_08.png,seat_21,Song Ok-sook,Lee Jong Suk,Liu Wen,same
+3,C,composite_017_near_29p_template_08.png,seat_22,Chun Ho Jin,Sushant Singh Rajput,Jung Hae-in,same
+3,C,composite_017_near_29p_template_08.png,seat_23,Viola Davis,Viola Davis,Viola Davis,same
+3,C,composite_017_near_29p_template_08.png,seat_24,Andrew Garfield,Kim Woo Bin,Kim Woo Bin,same
+3,C,composite_017_near_29p_template_08.png,seat_25,Queen Latifah,Gwyneth Paltrow,Taapsee Pannu,same
+3,C,composite_017_near_29p_template_08.png,seat_26,Park Hyung Sik,Yoo Joon Sang,Yoo Joon Sang,same
+3,C,composite_017_near_29p_template_08.png,seat_27,Taraji Henson,Kit Harington,Deepika Padukone,same
+3,C,composite_017_near_29p_template_08.png,seat_28,Han Hyo-joo,Park Min-young,Jo Bo-ah,same
+3,C,composite_017_near_29p_template_08.png,seat_29,Han Ji-min,Kim Go-eun,Bae Suzy,same
+3,C,composite_018_far_48p_template_12.png,seat_01,Hugh Jackman,Hugh Jackman,Hugh Jackman,same
+3,C,composite_018_far_48p_template_12.png,seat_02,Jennifer Lawrence,Esha Gupta,Taapsee Pannu,same
+3,C,composite_018_far_48p_template_12.png,seat_03,Angelina Jolie,Ko So-young,Anne Hathaway,same
+3,C,composite_018_far_48p_template_12.png,seat_04,Joseph Morgan,Shahid Kapoor,Paul Wesley,same
+3,C,composite_018_far_48p_template_12.png,seat_05,Christopher Plummer,Vishal Veeru Devgan,Vishal Veeru Devgan,same
+3,C,composite_018_far_48p_template_12.png,seat_06,Scarlett Johansson,Lee Jong Suk,Lee Jong Suk,same
+3,C,composite_018_far_48p_template_12.png,seat_07,Amy Adams,Daniel Radcliffe,Amy Adams,gain
+3,C,composite_018_far_48p_template_12.png,seat_08,Han Ji-min,Lee Byung-hun,Ko So-young,same
+3,C,composite_018_far_48p_template_12.png,seat_09,Jackie Chan,Lee Dong Wook,Lee Dong Wook,same
+3,C,composite_018_far_48p_template_12.png,seat_10,Katrina Kaif,Kerry Washington,Song Joong Ki,same
+3,C,composite_018_far_48p_template_12.png,seat_11,Vishal Veeru Devgan,Halle Berry,Deepika Padukone,same
+3,C,composite_018_far_48p_template_12.png,seat_12,Tamannaah Bhatia,Liu Wen,Kim Tae-ri,same
+3,C,composite_018_far_48p_template_12.png,seat_13,Stephen Amell,Shahid Kapoor,Yoo Joon Sang,same
+3,C,composite_018_far_48p_template_12.png,seat_14,Emma Watson,Scarlett Johansson,Bae Suzy,same
+3,C,composite_018_far_48p_template_12.png,seat_15,Chris Hemsworth,Chris Hemsworth,Nawazuddin Siddiqui,loss
+3,C,composite_018_far_48p_template_12.png,seat_16,Charlize Theron,Deepika Padukone,Katrina Kaif,same
+3,C,composite_018_far_48p_template_12.png,seat_17,Gwyneth Paltrow,Gwyneth Paltrow,Gwyneth Paltrow,same
+3,C,composite_018_far_48p_template_12.png,seat_18,Shah Rukh Khan,,,same
+3,C,composite_018_far_48p_template_12.png,seat_19,Park Shin Yang,Cha In Pyo,Hrithik Roshan,same
+3,C,composite_018_far_48p_template_12.png,seat_20,Bae Suzy,Im Ye-jin,Im Ye-jin,same
+3,C,composite_018_far_48p_template_12.png,seat_21,Ian Somerhalder,Shahid Kapoor,Shahid Kapoor,same
+3,C,composite_018_far_48p_template_12.png,seat_22,Kim Soo Hyun,Kim Soo Hyun,Kim Soo Hyun,same
+3,C,composite_018_far_48p_template_12.png,seat_23,Jessica Chastain,Ko So-young,Kim Go-eun,same
+3,C,composite_018_far_48p_template_12.png,seat_24,Salman Khan,Daniel Radcliffe,Park Hyung Sik,same
+3,C,composite_018_far_48p_template_12.png,seat_25,Chris Pratt,Kit Harington,Paul Wesley,same
+3,C,composite_018_far_48p_template_12.png,seat_26,Jennifer Hudson,Ko So-young,Liu Wen,same
+3,C,composite_018_far_48p_template_12.png,seat_27,Lee Byung-hun,Park Bo-gum,Angela Bassett,same
+3,C,composite_018_far_48p_template_12.png,seat_28,Peter Dinklage,,,same
+3,C,composite_018_far_48p_template_12.png,seat_29,Harrison Ford,,,same
+3,C,composite_018_far_48p_template_12.png,seat_30,Halle Berry,Priyanka Chopra Jonas,Halle Berry,gain
+3,C,composite_018_far_48p_template_12.png,seat_31,James McAvoy,Ian Somerhalder,Shahid Kapoor,same
+3,C,composite_018_far_48p_template_12.png,seat_32,Sushant Singh Rajput,,,same
+3,C,composite_018_far_48p_template_12.png,seat_33,Paul Wesley,Paul Wesley,Paul Wesley,same
+3,C,composite_018_far_48p_template_12.png,seat_34,Natalie Portman,Natalie Portman,Natalie Portman,same
+3,C,composite_018_far_48p_template_12.png,seat_35,Chris Evans,Al Pacino,Michael Fassbender,same
+3,C,composite_018_far_48p_template_12.png,seat_36,Lee Mi Sook,Angelina Jolie,Angelina Jolie,same
+3,C,composite_018_far_48p_template_12.png,seat_37,Emily Blunt,Scarlett Johansson,Angelina Jolie,same
+3,C,composite_018_far_48p_template_12.png,seat_38,Octavia Spencer,Halle Berry,Priyanka Chopra Jonas,same
+3,C,composite_018_far_48p_template_12.png,seat_39,Kim Hyun-Joong,Yoo Joon Sang,Yoo Joon Sang,same
+3,C,composite_018_far_48p_template_12.png,seat_40,Julia Roberts,Shahid Kapoor,Shahid Kapoor,same
+3,C,composite_018_far_48p_template_12.png,seat_41,Chris Pine,Nawazuddin Siddiqui,Paul Wesley,same
+3,C,composite_018_far_48p_template_12.png,seat_42,Kim Ji-won,Jo Bo-ah,Kim Go-eun,same
+3,C,composite_018_far_48p_template_12.png,seat_43,Patrick Stewart,Patrick Stewart,Charlize Theron,loss
+3,C,composite_018_far_48p_template_12.png,seat_44,Andrew Garfield,Shahid Kapoor,Shahid Kapoor,same
+3,C,composite_018_far_48p_template_12.png,seat_45,Donnie Yen,Yoo Joon Sang,Shahid Kapoor,same
+3,C,composite_018_far_48p_template_12.png,seat_46,Yoo Joon Sang,Yoo Joon Sang,Deepika Padukone,loss
+3,C,composite_018_far_48p_template_12.png,seat_47,Michael Fassbender,Shahid Kapoor,Shahid Kapoor,same
+3,C,composite_018_far_48p_template_12.png,seat_48,Song Seung Heon,Kang Ha-neul,Kang Ha-neul,same
+3,C,composite_019_far_48p_template_12.png,seat_01,Hugh Dancy,Hugh Jackman,Paul Wesley,same
+3,C,composite_019_far_48p_template_12.png,seat_02,Oprah Winfrey,Han Ji-min,Han Ji-min,same
+3,C,composite_019_far_48p_template_12.png,seat_03,Kangana Ranaut,Yami Gautam,Yami Gautam,same
+3,C,composite_019_far_48p_template_12.png,seat_04,Jensen Ackles,Daniel Radcliffe,Jensen Ackles,gain
+3,C,composite_019_far_48p_template_12.png,seat_05,Jung Hae-in,Park Bo-gum,Park Bo-gum,same
+3,C,composite_019_far_48p_template_12.png,seat_06,Nicole Kidman,Lee Jong Suk,Lee Min Ho,same
+3,C,composite_019_far_48p_template_12.png,seat_07,Kirsten Dunst,Logan Lerman,Gwyneth Paltrow,same
+3,C,composite_019_far_48p_template_12.png,seat_08,Sandra Bullock,Gong Hyo-jin,Jo Jae Hyun,same
+3,C,composite_019_far_48p_template_12.png,seat_09,Song Joong Ki,Lee Dong Wook,Lee Dong Wook,same
+3,C,composite_019_far_48p_template_12.png,seat_10,Choi Ji-woo,Taraji Henson,Choi Ji-woo,gain
+3,C,composite_019_far_48p_template_12.png,seat_11,Kim Woo Bin,Lee Dong Wook,Lee Dong Wook,same
+3,C,composite_019_far_48p_template_12.png,seat_12,Bhanurekha Ganesan,Sandra Bullock,Katrina Kaif,same
+3,C,composite_019_far_48p_template_12.png,seat_13,Anthony Hopkins,Kang Ha-neul,Jung Hae-in,same
+3,C,composite_019_far_48p_template_12.png,seat_14,Jennifer Connelly,Scarlett Johansson,Bae Suzy,same
+3,C,composite_019_far_48p_template_12.png,seat_15,Amitabh Bachchan,,,same
+3,C,composite_019_far_48p_template_12.png,seat_16,Rachel McAdams,Jessica Chastain,Jessica Chastain,same
+3,C,composite_019_far_48p_template_12.png,seat_17,Han Hyo-joo,Gwyneth Paltrow,Han Hyo-joo,gain
+3,C,composite_019_far_48p_template_12.png,seat_18,Lee Sung Min,,,same
+3,C,composite_019_far_48p_template_12.png,seat_19,Tyler Hoechlin,Angelina Jolie,Jensen Ackles,same
+3,C,composite_019_far_48p_template_12.png,seat_20,Kareena Kapoor,Julia Roberts,Julia Roberts,same
+3,C,composite_019_far_48p_template_12.png,seat_21,Ayushmann Khurrana,Shahid Kapoor,Shahid Kapoor,same
+3,C,composite_019_far_48p_template_12.png,seat_22,Michael B. Jordan,Shahid Kapoor,Angela Bassett,same
+3,C,composite_019_far_48p_template_12.png,seat_23,Shraddha Kapoor,Regina Hall,Deepika Padukone,same
+3,C,composite_019_far_48p_template_12.png,seat_24,Park Bo-gum,Sandra Bullock,Nawazuddin Siddiqui,same
+3,C,composite_019_far_48p_template_12.png,seat_25,Mark Sheppard,Jackie Chan,Jackie Chan,same
+3,C,composite_019_far_48p_template_12.png,seat_26,Anne Hathaway,Amy Adams,Han Hyo-joo,same
+3,C,composite_019_far_48p_template_12.png,seat_27,Lee Min Ho,Daniel Radcliffe,Shraddha Kapoor,same
+3,C,composite_019_far_48p_template_12.png,seat_28,Robert De Niro,Shah Rukh Khan,Robert De Niro,gain
+3,C,composite_019_far_48p_template_12.png,seat_29,Shaquille O_Neal,,,same
+3,C,composite_019_far_48p_template_12.png,seat_30,Park Shin-hye,Bae Suzy,Park Shin-hye,gain
+3,C,composite_019_far_48p_template_12.png,seat_31,Lee Jong Suk,Yoo Joon Sang,Park Seo Joon,same
+3,C,composite_019_far_48p_template_12.png,seat_32,Ian McKellen,Ian McKellen,Ian McKellen,same
+3,C,composite_019_far_48p_template_12.png,seat_33,Ranveer Singh Bhavnani,Deepika Padukone,Gong Yoo,same
+3,C,composite_019_far_48p_template_12.png,seat_34,Angela Bassett,Gabrielle Union,Kim Tae-ri,same
+3,C,composite_019_far_48p_template_12.png,seat_35,Jamie Foxx,Nawazuddin Siddiqui,Nawazuddin Siddiqui,same
+3,C,composite_019_far_48p_template_12.png,seat_36,Angela Lansbury,Natalie Portman,Natalie Portman,same
+3,C,composite_019_far_48p_template_12.png,seat_37,Ko So-young,Lee Byung-hun,Lee Byung-hun,same
+3,C,composite_019_far_48p_template_12.png,seat_38,Viola Davis,Shah Rukh Khan,Deepika Padukone,same
+3,C,composite_019_far_48p_template_12.png,seat_39,Sean Connery,Priyanka Chopra Jonas,Shahid Kapoor,same
+3,C,composite_019_far_48p_template_12.png,seat_40,Liu Wen,Eddie Murphy,Hema Malini,same
+3,C,composite_019_far_48p_template_12.png,seat_41,Logan Lerman,Emma Watson,Lee Dong Wook,same
+3,C,composite_019_far_48p_template_12.png,seat_42,Sunny Leone,Emma Watson,Gong Hyo-jin,same
+3,C,composite_019_far_48p_template_12.png,seat_43,Anupam Kher,Rishi Raj Kapoor,Paul Wesley,same
+3,C,composite_019_far_48p_template_12.png,seat_44,Dustin Hoffman,Jackie Chan,Jackie Chan,same
+3,C,composite_019_far_48p_template_12.png,seat_45,Park Hyung Sik,Jensen Ackles,Angela Bassett,same
+3,C,composite_019_far_48p_template_12.png,seat_46,Will Smith,Akshay Kumar,Pooja Hegde,same
+3,C,composite_019_far_48p_template_12.png,seat_47,Choi Soo Jong,Jackie Chan,Jackie Chan,same
+3,C,composite_019_far_48p_template_12.png,seat_48,Robert Downey Jr,Gong Yoo,Gong Yoo,same
+4,mean3,classroom_09_composite_02.png,seat_01,Hema Malini,Lee Mi Sook,Scarlett Johansson,same
+4,mean3,classroom_09_composite_02.png,seat_02,Christopher Lloyd,Salman Khan,Salman Khan,same
+4,mean3,classroom_09_composite_02.png,seat_03,Taraji Henson,Vaani KapoorSara Ali Khan,Angela Bassett,same
+4,mean3,classroom_09_composite_02.png,seat_04,Liu Xiaoqing,Tamannaah Bhatia,Anne Hathaway,same
+4,mean3,classroom_09_composite_02.png,seat_05,Salman Khan,Gong Yoo,Bhanurekha Ganesan,same
+4,mean3,classroom_09_composite_02.png,seat_06,Park Bo-gum,Angela Bassett,Angela Bassett,same
+4,mean3,classroom_09_composite_02.png,seat_07,Rachel McAdams,Anushka Sharma,Angelina Jolie,same
+4,mean3,classroom_09_composite_02.png,seat_08,Jung Hae-in,Jung Hae-in,Jung Hae-in,same
+4,mean3,classroom_09_composite_02.png,seat_09,Song Ok-sook,Liu Wen,Kim Go-eun,same
+4,mean3,classroom_09_composite_02.png,seat_10,Lee Young-ae,Ileana D_Cruz,Liu Wen,same
+4,mean3,classroom_09_composite_02.png,seat_11,Katrina Kaif,Angelina Jolie,Jennifer Lawrence,same
+4,mean3,classroom_09_composite_02.png,seat_12,Yoo Joon Sang,Yoo Joon Sang,Daniel Radcliffe,loss
+4,mean3,classroom_09_composite_02.png,seat_13,Sunny Leone,Ko So-young,Liu Wen,same
+4,mean3,classroom_09_composite_02.png,seat_14,Angelababy,Halle Berry,Nargis Fakhri,same
+4,mean3,classroom_09_composite_02.png,seat_15,Forest Whitaker,Viola Davis,Forest Whitaker,gain
+4,mean3,classroom_09_composite_02.png,seat_16,Choi Ji-woo,Choi Ji-woo,Choi Ji-woo,same
+4,mean3,classroom_09_composite_02.png,seat_17,Morgan Freeman,Morgan Freeman,Morgan Freeman,same
+4,mean3,classroom_09_composite_02.png,seat_18,Yoon Yeo-jeong,Gwyneth Paltrow,Gwyneth Paltrow,same
+4,mean3,classroom_09_composite_02.png,seat_19,Harrison Ford,Jackie Chan,Jackie Chan,same
+4,mean3,classroom_09_composite_02.png,seat_20,Kim Hee-sun,Scarlett Johansson,Scarlett Johansson,same
+4,mean3,classroom_09_composite_02.png,seat_21,Ranbir Kapoor,Ayushmann Khurrana,Scarlett Johansson,same
+4,mean3,classroom_09_composite_02.png,seat_22,Daniel Radcliffe,Daniel Radcliffe,Anushka Sharma,loss
+4,mean3,classroom_09_composite_02.png,seat_23,Jennifer Connelly,Emily Blunt,Katrina Kaif,same
+4,mean3,classroom_09_composite_02.png,seat_24,Martin Sheen,Priyanka Chopra Jonas,Andrew Garfield,same
+4,mean3,classroom_09_composite_02.png,seat_25,Kirsten Dunst,Amy Adams,Anne Hathaway,same
+4,mean3,classroom_09_composite_02.png,seat_26,Kerry Washington,Katrina Kaif,Katrina Kaif,same
+4,mean3,classroom_09_composite_02.png,seat_27,Kim Go-eun,Kim Go-eun,Han Hyo-joo,loss
+4,mean3,classroom_09_composite_02.png,seat_28,Ayushmann Khurrana,Shahid Kapoor,Ian Somerhalder,same
+4,mean3,classroom_09_composite_02.png,seat_29,Lee Min Ho,Scarlett Johansson,Deepika Padukone,same
+4,mean3,classroom_09_composite_02.png,seat_30,Clint Eastwood,Shahid Kapoor,Sandra Bullock,same
+4,mean3,classroom_09_composite_02.png,seat_31,Nicole Kidman,Gwyneth Paltrow,Liu Wen,same
+4,mean3,classroom_09_composite_02.png,seat_32,Aamir Khan,Akshay Kumar,Jennifer Hudson,same
+4,mean3,classroom_09_composite_02.png,seat_33,Han Hyo-joo,Gwyneth Paltrow,Octavia Spencer,same
+4,mean3,classroom_09_composite_02.png,seat_34,Tang Wei,Kim Go-eun,Liu Wen,same
+4,mean3,classroom_09_composite_02.png,seat_35,Jung Yu-mi,Liu Wen,Jennifer Lawrence,same
+4,mean3,classroom_09_composite_02.png,seat_36,Kang Ha-neul,Daniel Radcliffe,Bhanurekha Ganesan,same
+4,mean3,classroom_09_composite_02.png,seat_37,Chris Rock,Jennifer Hudson,Jackie Chan,same
+4,mean3,classroom_09_composite_02.png,seat_38,Denzel Washington,Akshay Kumar,Jennifer Hudson,same
+4,mean3,classroom_09_composite_02.png,seat_39,Keke Palmer,Shraddha Kapoor,Nargis Fakhri,same
+4,mean3,classroom_09_composite_02.png,seat_40,Andrew Garfield,Emma Watson,Halle Berry,same
+4,mean3,classroom_09_composite_02.png,seat_41,Neha Sharma,Priyanka Chopra Jonas,Gwyneth Paltrow,same
+4,mean3,classroom_09_composite_02.png,seat_42,Rakul Preet Singh,,,same
+4,mean3,classroom_09_composite_02.png,seat_43,Lee Da-hae,Kim Go-eun,Katrina Kaif,same
+4,mean3,classroom_09_composite_02.png,seat_44,Irrfan Khan,Jackie Chan,Jackie Chan,same
+4,mean3,classroom_09_composite_02.png,seat_45,Samuel L. Jackson,,,same
+4,mean3,classroom_09_composite_02.png,seat_46,Disha Patani,Shahid Kapoor,Liu Wen,same
+4,mean3,classroom_09_composite_02.png,seat_47,Sean Connery,John Abraham,Natalie Portman,same
+4,mean3,classroom_09_composite_02.png,seat_48,Akshay Kumar,Priyanka Chopra Jonas,Sandra Bullock,same
+4,mean3,classroom_09_composite_02.png,seat_49,Yami Gautam,Kim Go-eun,Katrina Kaif,same
+4,mean3,classroom_09_composite_02.png,seat_50,Saif Ali Khan,Priyanka Chopra Jonas,Jensen Ackles,same
+4,mean3,classroom_09_composite_02.png,seat_51,Angela Lansbury,Charlize Theron,Natalie Portman,same
+4,mean3,classroom_09_composite_02.png,seat_52,Gong Hyo-jin,,,same
+4,mean3,classroom_09_composite_02.png,seat_53,Donald Sutherland,Angela Bassett,Deepika Padukone,same
+4,mean3,classroom_09_composite_02.png,seat_54,Ko So-young,Katrina Kaif,Katrina Kaif,same
+4,mean3,classroom_09_composite_02.png,seat_55,Kim Hye-ja,,,same
+4,mean3,classroom_09_composite_02.png,seat_56,Lee Seung-gi,Sandra Bullock,Octavia Spencer,same
+4,mean3,classroom_09_composite_02.png,seat_57,Im Ye-jin,Emma Watson,Emma Watson,same
+4,mean3,classroom_09_composite_02.png,seat_58,Ranveer Singh Bhavnani,,,same
+4,mean3,classroom_09_composite_02.png,seat_59,Pooja Hegde,,,same
+4,mean3,classroom_10_composite_01.png,seat_01,Hema Malini,Ko So-young,Vidya Balan,same
+4,mean3,classroom_10_composite_01.png,seat_02,Salman Khan,Shah Rukh Khan,Daniel Radcliffe,same
+4,mean3,classroom_10_composite_01.png,seat_03,Liu Xiaoqing,Kareena Kapoor,Kareena Kapoor,same
+4,mean3,classroom_10_composite_01.png,seat_04,Katrina Kaif,Jessica Chastain,Scarlett Johansson,same
+4,mean3,classroom_10_composite_01.png,seat_05,Park Bo-gum,Park Bo-gum,Angela Bassett,loss
+4,mean3,classroom_10_composite_01.png,seat_06,Christopher Lloyd,Robert Downey Jr,Jensen Ackles,same
+4,mean3,classroom_10_composite_01.png,seat_07,Kim Hee-sun,Liu Wen,Vidya Balan,same
+4,mean3,classroom_10_composite_01.png,seat_08,Jung Hae-in,Jung Hae-in,Jung Hae-in,same
+4,mean3,classroom_10_composite_01.png,seat_09,Taraji Henson,Taraji Henson,Taraji Henson,same
+4,mean3,classroom_10_composite_01.png,seat_10,Angelababy,Scarlett Johansson,Anne Hathaway,same
+4,mean3,classroom_10_composite_01.png,seat_11,Rachel McAdams,Vidya Balan,Jessica Chastain,same
+4,mean3,classroom_10_composite_01.png,seat_12,Ranbir Kapoor,Daniel Radcliffe,Daniel Radcliffe,same
+4,mean3,classroom_10_composite_01.png,seat_13,Lee Young-ae,Angela Bassett,Liu Wen,same
+4,mean3,classroom_10_composite_01.png,seat_14,Jung Yu-mi,Angela Bassett,Angela Bassett,same
+4,mean3,classroom_10_composite_01.png,seat_15,Forest Whitaker,Forest Whitaker,Forest Whitaker,same
+4,mean3,classroom_10_composite_01.png,seat_16,Song Ok-sook,Han Hyo-joo,Angelina Jolie,same
+4,mean3,classroom_10_composite_01.png,seat_17,Harrison Ford,Chris Evans,Chris Evans,same
+4,mean3,classroom_10_composite_01.png,seat_18,Jennifer Connelly,Taraji Henson,Jun Ji-hyun,same
+4,mean3,classroom_10_composite_01.png,seat_19,Morgan Freeman,Jackie Chan,Jackie Chan,same
+4,mean3,classroom_10_composite_01.png,seat_20,Yoon Yeo-jeong,Liu Wen,Liu Wen,same
+4,mean3,classroom_10_composite_01.png,seat_21,Daniel Radcliffe,Daniel Radcliffe,Gwyneth Paltrow,loss
+4,mean3,classroom_10_composite_01.png,seat_22,Yoo Joon Sang,Yoo Joon Sang,Angela Bassett,loss
+4,mean3,classroom_10_composite_01.png,seat_23,Sunny Leone,Priyanka Chopra Jonas,Gwyneth Paltrow,same
+4,mean3,classroom_10_composite_01.png,seat_24,Martin Sheen,Ian Somerhalder,Ian McKellen,same
+4,mean3,classroom_10_composite_01.png,seat_25,Kirsten Dunst,Gwyneth Paltrow,Gwyneth Paltrow,same
+4,mean3,classroom_10_composite_01.png,seat_26,Kerry Washington,Katrina Kaif,Katrina Kaif,same
+4,mean3,classroom_10_composite_01.png,seat_27,Keke Palmer,Jo Bo-ah,Jo Bo-ah,same
+4,mean3,classroom_10_composite_01.png,seat_28,Chris Rock,,,same
+4,mean3,classroom_10_composite_01.png,seat_29,Ayushmann Khurrana,Shahid Kapoor,Daniel Radcliffe,same
+4,mean3,classroom_10_composite_01.png,seat_30,Lee Min Ho,Kang Ha-neul,Halle Berry,same
+4,mean3,classroom_10_composite_01.png,seat_31,Han Hyo-joo,Gwyneth Paltrow,Gwyneth Paltrow,same
+4,mean3,classroom_10_composite_01.png,seat_32,Kang Ha-neul,Jennifer Lawrence,So Ji-sub,same
+4,mean3,classroom_10_composite_01.png,seat_33,Yami Gautam,Yami Gautam,Jessica Chastain,loss
+4,mean3,classroom_10_composite_01.png,seat_34,Nicole Kidman,Jessica Chastain,Sandra Bullock,same
+4,mean3,classroom_10_composite_01.png,seat_35,Kim Go-eun,Han Hyo-joo,Han Hyo-joo,same
+4,mean3,classroom_10_composite_01.png,seat_36,Clint Eastwood,Shahid Kapoor,Gwyneth Paltrow,same
+4,mean3,classroom_10_composite_01.png,seat_37,Denzel Washington,Kangana Ranaut,Viola Davis,same
+4,mean3,classroom_10_composite_01.png,seat_38,Aamir Khan,Priyanka Chopra Jonas,Angela Bassett,same
+4,mean3,classroom_10_composite_01.png,seat_39,Choi Ji-woo,Kim Yoon-jin,Yami Gautam,same
+4,mean3,classroom_10_composite_01.png,seat_40,Irrfan Khan,Charlize Theron,Priyanka Chopra Jonas,same
+4,mean3,classroom_10_composite_01.png,seat_41,Tang Wei,Sandra Bullock,Sandra Bullock,same
+4,mean3,classroom_10_composite_01.png,seat_42,Neha Sharma,Katrina Kaif,Sandra Bullock,same
+4,mean3,classroom_10_composite_01.png,seat_43,Lee Da-hae,Kim Go-eun,Liu Wen,same
+4,mean3,classroom_10_composite_01.png,seat_44,Andrew Garfield,Halle Berry,Halle Berry,same
+4,mean3,classroom_10_composite_01.png,seat_45,Rakul Preet Singh,Anne Hathaway,Kareena Kapoor,same
+4,mean3,classroom_10_composite_01.png,seat_46,Sean Connery,,,same
+4,mean3,classroom_10_composite_01.png,seat_47,Akshay Kumar,Kang Ha-neul,Sandra Bullock,same
+4,mean3,classroom_10_composite_01.png,seat_48,Disha Patani,Angela Bassett,Liu Wen,same
+4,mean3,classroom_11_composite_01.png,seat_01,Rachel McAdams,Jessica Chastain,Jessica Chastain,same
+4,mean3,classroom_11_composite_01.png,seat_02,Salman Khan,Ian Somerhalder,Ian Somerhalder,same
+4,mean3,classroom_11_composite_01.png,seat_03,Hema Malini,Ko So-young,Vidya Balan,same
+4,mean3,classroom_11_composite_01.png,seat_04,Nicole Kidman,Nicole Kidman,Nicole Kidman,same
+4,mean3,classroom_11_composite_01.png,seat_05,Daniel Sharman,Vidya Balan,Vidya Balan,same
+4,mean3,classroom_11_composite_01.png,seat_06,Morgan Freeman,Viola Davis,Jensen Ackles,same
+4,mean3,classroom_11_composite_01.png,seat_07,Jung Yu-mi,Kim Go-eun,Kim Go-eun,same
+4,mean3,classroom_11_composite_01.png,seat_08,Christopher Lloyd,Deepika Padukone,Salman Khan,same
+4,mean3,classroom_11_composite_01.png,seat_09,Kerry Washington,Jensen Ackles,Jensen Ackles,same
+4,mean3,classroom_11_composite_01.png,seat_10,Kim Hee-sun,Liu Wen,Liu Wen,same
+4,mean3,classroom_11_composite_01.png,seat_11,Katrina Kaif,Vidya Balan,Scarlett Johansson,same
+4,mean3,classroom_11_composite_01.png,seat_12,Lee Seung-gi,,,same
+4,mean3,classroom_11_composite_01.png,seat_13,Kirsten Dunst,Bae Suzy,Kim Go-eun,same
+4,mean3,classroom_11_composite_01.png,seat_14,Gong Hyo-jin,Kim Go-eun,Jo Bo-ah,same
+4,mean3,classroom_11_composite_01.png,seat_15,Daniel Radcliffe,Park Bo-gum,Ian Somerhalder,same
+4,mean3,classroom_11_composite_01.png,seat_16,Tang Wei,Gong Hyo-jin,Song Joong Ki,same
+4,mean3,classroom_11_composite_01.png,seat_17,Yoo Joon Sang,Jackie Chan,Priyanka Chopra Jonas,same
+4,mean3,classroom_11_composite_01.png,seat_18,Lee Young-ae,Julia Roberts,Yami Gautam,same
+4,mean3,classroom_11_composite_01.png,seat_19,Akshay Kumar,Akshay Kumar,Gwyneth Paltrow,loss
+4,mean3,classroom_11_composite_01.png,seat_20,Choi Ji-woo,Gwyneth Paltrow,Gwyneth Paltrow,same
+4,mean3,classroom_11_composite_01.png,seat_21,Amitabh Bachchan,Jensen Ackles,Jensen Ackles,same
+4,mean3,classroom_11_composite_01.png,seat_22,Jackie Chan,Shahid Kapoor,Jennifer Hudson,same
+4,mean3,classroom_11_composite_01.png,seat_23,Jennifer Connelly,Bae Suzy,Jessica Chastain,same
+4,mean3,classroom_11_composite_01.png,seat_24,Park Bo-gum,Kang Ha-neul,Kang Ha-neul,same
+4,mean3,classroom_11_composite_01.png,seat_25,Kim Go-eun,Jo Bo-ah,Gwyneth Paltrow,same
+4,mean3,classroom_11_composite_01.png,seat_26,Chris Rock,Taraji Henson,Taraji Henson,same
+4,mean3,classroom_11_composite_01.png,seat_27,Lee Da-hae,Vidya Balan,Vidya Balan,same
+4,mean3,classroom_11_composite_01.png,seat_28,Andrew Garfield,Akshay Kumar,Akshay Kumar,same
+4,mean3,classroom_11_composite_01.png,seat_29,Aamir Khan,Akshay Kumar,Akshay Kumar,same
+4,mean3,classroom_11_composite_01.png,seat_30,Clint Eastwood,Shahid Kapoor,Sandra Bullock,same
+4,mean3,classroom_11_composite_01.png,seat_31,Rakul Preet Singh,Rakul Preet Singh,Bae Suzy,loss
+4,mean3,classroom_11_composite_01.png,seat_32,Martin Sheen,Ian Somerhalder,Jackie Chan,same
+4,mean3,classroom_11_composite_01.png,seat_33,Denzel Washington,Liu Wen,Liu Wen,same
+4,mean3,classroom_11_composite_01.png,seat_34,Disha Patani,Angela Bassett,Liu Wen,same
+4,mean3,classroom_11_composite_01.png,seat_35,Angelababy,Angelababy,Liu Wen,loss
+4,mean3,classroom_11_composite_01.png,seat_36,Harrison Ford,Emma Watson,Jackie Chan,same
+4,mean3,classroom_11_composite_01.png,seat_37,Forest Whitaker,Jennifer Hudson,Jennifer Hudson,same
+4,mean3,classroom_11_composite_01.png,seat_38,Ayushmann Khurrana,Shahid Kapoor,Ian Somerhalder,same
+4,mean3,classroom_11_composite_01.png,seat_39,Taraji Henson,Angelina Jolie,Angela Bassett,same
+4,mean3,classroom_11_composite_01.png,seat_40,Donald Sutherland,Jensen Ackles,Jensen Ackles,same
+4,mean3,classroom_11_composite_01.png,seat_41,Kim Hye-ja,Park Min-young,Katrina Kaif,same
+4,mean3,classroom_11_composite_01.png,seat_42,Angela Lansbury,Gwyneth Paltrow,Gwyneth Paltrow,same
+4,mean3,classroom_11_composite_01.png,seat_43,Neha Sharma,Priyanka Chopra Jonas,Sandra Bullock,same
+4,mean3,classroom_11_composite_01.png,seat_44,Sean Connery,Sushant Singh Rajput,Daniel Radcliffe,same
+4,mean3,classroom_11_composite_01.png,seat_45,Liu Xiaoqing,Lee Da-hae,Angela Bassett,same
+4,mean3,classroom_11_composite_01.png,seat_46,Yami Gautam,,,same
+4,mean3,classroom_11_composite_01.png,seat_47,Robert Downey Jr,,,same
+4,mean3,classroom_11_composite_01.png,seat_48,Irrfan Khan,Ian Somerhalder,Ian Somerhalder,same
+4,mean3,classroom_11_composite_01.png,seat_49,Song Ok-sook,Katrina Kaif,Katrina Kaif,same
+4,mean3,classroom_11_composite_01.png,seat_50,Saif Ali Khan,Robert Redford,Anil Kapoor,same
+4,mean3,classroom_11_composite_01.png,seat_51,Han Hyo-joo,Emma Watson,Gwyneth Paltrow,same
+4,mean3,classroom_11_composite_01.png,seat_52,Sameera Reddy,Jennifer Hudson,Halle Berry,same
+4,mean3,classroom_11_composite_01.png,seat_53,Lee Min Ho,Angela Bassett,Angela Bassett,same
+4,mean3,classroom_11_composite_01.png,seat_54,Ranbir Kapoor,Sandra Bullock,Gwyneth Paltrow,same
+4,mean3,classroom_11_composite_01.png,seat_55,Park Bo-young,Ko So-young,Jo Bo-ah,same
+4,mean3,classroom_11_composite_01.png,seat_56,Ranveer Singh Bhavnani,Yami Gautam,Logan Lerman,same
+4,mean3,classroom_11_composite_01.png,seat_57,Sunny Leone,Esha Gupta,Esha Gupta,same
+4,mean3,classroom_11_composite_01.png,seat_58,Keke Palmer,Keke Palmer,Sandra Bullock,loss
+4,mean3,classroom_11_composite_01.png,seat_59,Jung Hae-in,Park Seo Joon,Hrithik Roshan,same
+4,mean3,classroom_11_composite_01.png,seat_60,Kang Ha-neul,Gwyneth Paltrow,Anushka Sharma,same
+4,mean3,classroom_11_composite_01.png,seat_61,Yoon Yeo-jeong,Lee Da-hae,Jun Ji-hyun,same
+4,mean3,composite_001_near_08p_template_01.png,seat_01,Chris Tucker,Shah Rukh Khan,Shah Rukh Khan,same
+4,mean3,composite_001_near_08p_template_01.png,seat_02,Zhang Ziyi,Yoo Joon Sang,Anne Hathaway,same
+4,mean3,composite_001_near_08p_template_01.png,seat_03,Taapsee Pannu,Kareena Kapoor,Kareena Kapoor,same
+4,mean3,composite_001_near_08p_template_01.png,seat_04,Daniel Gillies,Akshay Kumar,Halle Berry,same
+4,mean3,composite_001_near_08p_template_01.png,seat_05,Anupam Kher,Shahid Kapoor,Shah Rukh Khan,same
+4,mean3,composite_001_near_08p_template_01.png,seat_06,Charlize Theron,Sandra Bullock,Deepika Padukone,same
+4,mean3,composite_001_near_08p_template_01.png,seat_07,Dustin Hoffman,Daniel Radcliffe,Daniel Radcliffe,same
+4,mean3,composite_001_near_08p_template_01.png,seat_08,Queen Latifah,Yami Gautam,Gabrielle Union,same
+4,mean3,composite_002_near_08p_template_01.png,seat_01,Kirk Douglas,Shah Rukh Khan,Kirk Douglas,gain
+4,mean3,composite_002_near_08p_template_01.png,seat_02,Emma Watson,Anushka Sharma,Anushka Sharma,same
+4,mean3,composite_002_near_08p_template_01.png,seat_03,Fan Bingbing,Scarlett Johansson,Scarlett Johansson,same
+4,mean3,composite_002_near_08p_template_01.png,seat_04,Choi Soo Jong,Yoo Joon Sang,Halle Berry,same
+4,mean3,composite_002_near_08p_template_01.png,seat_05,Chun Ho Jin,Shahid Kapoor,Shahid Kapoor,same
+4,mean3,composite_002_near_08p_template_01.png,seat_06,Kim Yoon-jin,Ko So-young,Vidya Balan,same
+4,mean3,composite_002_near_08p_template_01.png,seat_07,Jet Li,Priyanka Chopra Jonas,Lee Seung-gi,same
+4,mean3,composite_002_near_08p_template_01.png,seat_08,Kim Yoo-jung,Esha Gupta,Liu Wen,same
+4,mean3,composite_003_near_08p_template_02.png,seat_01,Billy Dee Williams,Billy Dee Williams,Taraji Henson,loss
+4,mean3,composite_003_near_08p_template_02.png,seat_02,Deepika Padukone,Deepika Padukone,Deepika Padukone,same
+4,mean3,composite_003_near_08p_template_02.png,seat_03,Sushant Singh Rajput,Sushant Singh Rajput,Taapsee Pannu,loss
+4,mean3,composite_003_near_08p_template_02.png,seat_04,Chris Tucker,Shah Rukh Khan,Jensen Ackles,same
+4,mean3,composite_003_near_08p_template_02.png,seat_05,Regina King,Katrina Kaif,Vidya Balan,same
+4,mean3,composite_003_near_08p_template_02.png,seat_06,Tommy Lee Jones,Gwyneth Paltrow,Scarlett Johansson,same
+4,mean3,composite_003_near_08p_template_02.png,seat_07,Park Hyung Sik,,,same
+4,mean3,composite_003_near_08p_template_02.png,seat_08,Halle Berry,Natalie Portman,Natalie Portman,same
+4,mean3,composite_004_near_08p_template_02.png,seat_01,Al Pacino,Akshay Kumar,Halle Berry,same
+4,mean3,composite_004_near_08p_template_02.png,seat_02,Anushka Sharma,Vidya Balan,Vidya Balan,same
+4,mean3,composite_004_near_08p_template_02.png,seat_03,Donnie Yen,Akshay Kumar,Donnie Yen,gain
+4,mean3,composite_004_near_08p_template_02.png,seat_04,Hugh Jackman,Priyanka Chopra Jonas,Shah Rukh Khan,same
+4,mean3,composite_004_near_08p_template_02.png,seat_05,Gwyneth Paltrow,Liu Wen,Liu Wen,same
+4,mean3,composite_004_near_08p_template_02.png,seat_06,Lee Sung Min,Yoo Joon Sang,Gong Yoo,same
+4,mean3,composite_004_near_08p_template_02.png,seat_07,Gong Yoo,,,same
+4,mean3,composite_004_near_08p_template_02.png,seat_08,Sanaa Lathan,Angela Bassett,Liu Wen,same
+4,mean3,composite_005_near_08p_template_03.png,seat_01,Chris Hemsworth,Ian Somerhalder,Ian Somerhalder,same
+4,mean3,composite_005_near_08p_template_03.png,seat_02,Angelina Jolie,Liu Wen,Angelina Jolie,gain
+4,mean3,composite_005_near_08p_template_03.png,seat_03,Julia Roberts,Priyanka Chopra Jonas,Vidya Balan,same
+4,mean3,composite_005_near_08p_template_03.png,seat_04,Wesley Snipes,Yoo Joon Sang,Queen Latifah,same
+4,mean3,composite_005_near_08p_template_03.png,seat_05,Lee Byung-hun,Robert Redford,Jennifer Hudson,same
+4,mean3,composite_005_near_08p_template_03.png,seat_06,Stephen Amell,Priyanka Chopra Jonas,Halle Berry,same
+4,mean3,composite_005_near_08p_template_03.png,seat_07,Song Joong Ki,Scarlett Johansson,Scarlett Johansson,same
+4,mean3,composite_005_near_08p_template_03.png,seat_08,Amy Adams,Katrina Kaif,Nicole Kidman,same
+4,mean3,composite_006_near_08p_template_04.png,seat_01,Chris Pratt,Ayushmann Khurrana,Lee Dong Wook,same
+4,mean3,composite_006_near_08p_template_04.png,seat_02,Kim Hae-sook,Gwyneth Paltrow,Liu Wen,same
+4,mean3,composite_006_near_08p_template_04.png,seat_03,James McAvoy,Amy Adams,Emma Watson,same
+4,mean3,composite_006_near_08p_template_04.png,seat_04,Michael Jordan,Shah Rukh Khan,Ian Somerhalder,same
+4,mean3,composite_006_near_08p_template_04.png,seat_05,Ian Somerhalder,Ian Somerhalder,Ian Somerhalder,same
+4,mean3,composite_006_near_08p_template_04.png,seat_06,Patrick Stewart,Sandra Bullock,Gwyneth Paltrow,same
+4,mean3,composite_006_near_08p_template_04.png,seat_07,Park Shin Yang,Cameron Diaz,Scarlett Johansson,same
+4,mean3,composite_006_near_08p_template_04.png,seat_08,Tika Sumpter,Scarlett Johansson,Scarlett Johansson,same
+4,mean3,composite_007_near_08p_template_04_test.png,seat_01,Shah Rukh Khan,Anil Kapoor,Shah Rukh Khan,gain
+4,mean3,composite_007_near_08p_template_04_test.png,seat_02,Cameron Diaz,Anushka Sharma,Anushka Sharma,same
+4,mean3,composite_007_near_08p_template_04_test.png,seat_03,Shahid Kapoor,Julia Roberts,Kareena Kapoor,same
+4,mean3,composite_007_near_08p_template_04_test.png,seat_04,Snoop Dogg,Jensen Ackles,Jensen Ackles,same
+4,mean3,composite_007_near_08p_template_04_test.png,seat_05,Arjun Rampal,Jennifer Hudson,Jennifer Hudson,same
+4,mean3,composite_007_near_08p_template_04_test.png,seat_06,Ji Chang Wook,Kim Hyun-Joong,Scarlett Johansson,same
+4,mean3,composite_007_near_08p_template_04_test.png,seat_07,Chris Pine,Cameron Diaz,Scarlett Johansson,same
+4,mean3,composite_007_near_08p_template_04_test.png,seat_08,Viola Davis,Angela Bassett,Angela Bassett,same
+4,mean3,composite_008_near_15p_template_05.png,seat_01,Robert De Niro,Shah Rukh Khan,Oprah Winfrey,same
+4,mean3,composite_008_near_15p_template_05.png,seat_02,Ruby Dee,Oprah Winfrey,Oprah Winfrey,same
+4,mean3,composite_008_near_15p_template_05.png,seat_03,Hugh Dancy,Shahid Kapoor,Jensen Ackles,same
+4,mean3,composite_008_near_15p_template_05.png,seat_04,Kim Soo Hyun,Yoo Joon Sang,Gong Yoo,same
+4,mean3,composite_008_near_15p_template_05.png,seat_05,Jennifer Hudson,Park Shin-hye,Angela Bassett,same
+4,mean3,composite_008_near_15p_template_05.png,seat_06,Shaquille O_Neal,Logan Lerman,Jensen Ackles,same
+4,mean3,composite_008_near_15p_template_05.png,seat_07,Natalie Portman,Priyanka Chopra Jonas,Vidya Balan,same
+4,mean3,composite_008_near_15p_template_05.png,seat_08,Jon Voight,Harrison Ford,Joseph Morgan,same
+4,mean3,composite_008_near_15p_template_05.png,seat_09,Scarlett Johansson,Angela Bassett,Angela Bassett,same
+4,mean3,composite_008_near_15p_template_05.png,seat_10,Oprah Winfrey,Liu Wen,Oprah Winfrey,gain
+4,mean3,composite_008_near_15p_template_05.png,seat_11,Paul Wesley,Angelina Jolie,Paul Wesley,gain
+4,mean3,composite_008_near_15p_template_05.png,seat_12,Rajkummar Rao,Deepika Padukone,Song Joong Ki,same
+4,mean3,composite_008_near_15p_template_05.png,seat_13,Anne Hathaway,Liu Wen,Anushka Sharma,same
+4,mean3,composite_008_near_15p_template_05.png,seat_14,Joseph Morgan,Joseph Morgan,Jensen Ackles,loss
+4,mean3,composite_008_near_15p_template_05.png,seat_15,Steven R. McQueen,Akshay Kumar,Shahid Kapoor,same
+4,mean3,composite_009_near_15p_template_05.png,seat_01,Tom Selleck,Denzel Washington,Denzel Washington,same
+4,mean3,composite_009_near_15p_template_05.png,seat_02,Kareena Kapoor,Vidya Balan,Vidya Balan,same
+4,mean3,composite_009_near_15p_template_05.png,seat_03,Steve Martin,Shahid Kapoor,Yoo Joon Sang,same
+4,mean3,composite_009_near_15p_template_05.png,seat_04,Jensen Ackles,Jensen Ackles,Jensen Ackles,same
+4,mean3,composite_009_near_15p_template_05.png,seat_05,Vidya Balan,Vidya Balan,Vidya Balan,same
+4,mean3,composite_009_near_15p_template_05.png,seat_06,Jeong Bo Seok,Jung Hae-in,Jung Hae-in,same
+4,mean3,composite_009_near_15p_template_05.png,seat_07,Octavia Spencer,Octavia Spencer,Octavia Spencer,same
+4,mean3,composite_009_near_15p_template_05.png,seat_08,Michael Fassbender,Akshay Kumar,Harrison Ford,same
+4,mean3,composite_009_near_15p_template_05.png,seat_09,Liu Wen,Yoo Joon Sang,Liu Wen,gain
+4,mean3,composite_009_near_15p_template_05.png,seat_10,Shraddha Kapoor,Kim Go-eun,Yami Gautam,same
+4,mean3,composite_009_near_15p_template_05.png,seat_11,Kim Woo Bin,Angelina Jolie,Song Joong Ki,same
+4,mean3,composite_009_near_15p_template_05.png,seat_12,Ryan Reynolds,Esha Gupta,Angela Bassett,same
+4,mean3,composite_009_near_15p_template_05.png,seat_13,Priyanka Chopra Jonas,Kareena Kapoor,Angela Bassett,same
+4,mean3,composite_009_near_15p_template_05.png,seat_14,Jamie Foxx,Jamie Foxx,Jamie Foxx,same
+4,mean3,composite_009_near_15p_template_05.png,seat_15,Tyler Hoechlin,Shahid Kapoor,Shahid Kapoor,same
+4,mean3,composite_010_near_15p_template_06.png,seat_01,Han Ji-min,Julia Roberts,Julia Roberts,same
+4,mean3,composite_010_near_15p_template_06.png,seat_02,Chris Evans,Shahid Kapoor,Chris Evans,gain
+4,mean3,composite_010_near_15p_template_06.png,seat_03,Jennifer Lawrence,Jennifer Lawrence,Jennifer Lawrence,same
+4,mean3,composite_010_near_15p_template_06.png,seat_04,Angela Bassett,Jennifer Hudson,Angela Bassett,gain
+4,mean3,composite_010_near_15p_template_06.png,seat_05,Hrithik Roshan,Choi Min Soo,Gong Yoo,same
+4,mean3,composite_010_near_15p_template_06.png,seat_06,Gong Li,Anne Hathaway,Scarlett Johansson,same
+4,mean3,composite_010_near_15p_template_06.png,seat_07,Ileana D_Cruz,Yoo Joon Sang,Yami Gautam,same
+4,mean3,composite_010_near_15p_template_06.png,seat_08,William Shatner,Han Seok Kyu,Jackie Chan,same
+4,mean3,composite_010_near_15p_template_06.png,seat_09,Tamannaah Bhatia,Liu Wen,Anushka Sharma,same
+4,mean3,composite_010_near_15p_template_06.png,seat_10,Logan Lerman,Shahid Kapoor,Julia Roberts,same
+4,mean3,composite_010_near_15p_template_06.png,seat_11,Alfre Woodard,Viola Davis,Alfre Woodard,gain
+4,mean3,composite_010_near_15p_template_06.png,seat_12,Regina Hall,Angela Bassett,Angela Bassett,same
+4,mean3,composite_010_near_15p_template_06.png,seat_13,Ben Kingsley,Yoo Joon Sang,Vidya Balan,same
+4,mean3,composite_010_near_15p_template_06.png,seat_14,Nargis Fakhri,Kareena Kapoor,Kareena Kapoor,same
+4,mean3,composite_010_near_15p_template_06.png,seat_15,Cha Eun Woo,Jensen Ackles,Lee Min Ho,same
+4,mean3,composite_011_near_15p_template_06.png,seat_01,Esha Gupta,Kareena Kapoor,Julia Roberts,same
+4,mean3,composite_011_near_15p_template_06.png,seat_02,Anthony Hopkins,Shahid Kapoor,Harrison Ford,same
+4,mean3,composite_011_near_15p_template_06.png,seat_03,Seo Ye-ji,Jennifer Lawrence,Jennifer Lawrence,same
+4,mean3,composite_011_near_15p_template_06.png,seat_04,Bhanurekha Ganesan,Bhanurekha Ganesan,Bhanurekha Ganesan,same
+4,mean3,composite_011_near_15p_template_06.png,seat_05,Cha In Pyo,Song Joong Ki,Song Joong Ki,same
+4,mean3,composite_011_near_15p_template_06.png,seat_06,Emily Blunt,Emily Blunt,Scarlett Johansson,loss
+4,mean3,composite_011_near_15p_template_06.png,seat_07,Lee Sung-kyung,Yoo Joon Sang,Song Joong Ki,same
+4,mean3,composite_011_near_15p_template_06.png,seat_08,Kit Harington,Yoo Joon Sang,Jensen Ackles,same
+4,mean3,composite_011_near_15p_template_06.png,seat_09,Jun Ji-hyun,Liu Wen,Liu Wen,same
+4,mean3,composite_011_near_15p_template_06.png,seat_10,Michael Douglas,Hrithik Roshan,Hrithik Roshan,same
+4,mean3,composite_011_near_15p_template_06.png,seat_11,Gabrielle Union,Angela Bassett,Angela Bassett,same
+4,mean3,composite_011_near_15p_template_06.png,seat_12,Sandra Bullock,Vidya Balan,Sandra Bullock,gain
+4,mean3,composite_011_near_15p_template_06.png,seat_13,Ian McKellen,Yoo Joon Sang,Ian McKellen,gain
+4,mean3,composite_011_near_15p_template_06.png,seat_14,Hwasa,Ko So-young,Yami Gautam,same
+4,mean3,composite_011_near_15p_template_06.png,seat_15,Nawazuddin Siddiqui,Shahid Kapoor,Salman Khan,same
+4,mean3,composite_012_near_15p_template_06.png,seat_01,Jessica Chastain,Kriti Sanon,Cameron Diaz,same
+4,mean3,composite_012_near_15p_template_06.png,seat_02,Mark Sheppard,Al Pacino,Jackie Chan,same
+4,mean3,composite_012_near_15p_template_06.png,seat_03,Alia Bhatt,Emily Blunt,Emma Watson,same
+4,mean3,composite_012_near_15p_template_06.png,seat_04,Lee Mi Sook,Yoo Joon Sang,Gong Yoo,same
+4,mean3,composite_012_near_15p_template_06.png,seat_05,Troy Baker,Kim Hyun-Joong,Kim Hyun-Joong,same
+4,mean3,composite_012_near_15p_template_06.png,seat_06,Winona Ryder,Anne Hathaway,Cameron Diaz,same
+4,mean3,composite_012_near_15p_template_06.png,seat_07,Robin Wright,Akshay Kumar,Halle Berry,same
+4,mean3,composite_012_near_15p_template_06.png,seat_08,Will Smith,Will Smith,Will Smith,same
+4,mean3,composite_012_near_15p_template_06.png,seat_09,Kangana Ranaut,Vidya Balan,Sandra Bullock,same
+4,mean3,composite_012_near_15p_template_06.png,seat_10,Michael Caine,Harrison Ford,Gong Yoo,same
+4,mean3,composite_012_near_15p_template_06.png,seat_11,Jo Bo-ah,Song Ok-sook,Nargis Fakhri,same
+4,mean3,composite_012_near_15p_template_06.png,seat_12,Park Shin-hye,Katrina Kaif,Vidya Balan,same
+4,mean3,composite_012_near_15p_template_06.png,seat_13,Kim Hyun-Joong,Kim Hyun-Joong,Song Joong Ki,loss
+4,mean3,composite_012_near_15p_template_06.png,seat_14,Bae Suzy,Ko So-young,Liu Wen,same
+4,mean3,composite_012_near_15p_template_06.png,seat_15,Eddie Murphy,Priyanka Chopra Jonas,Will Smith,same
+4,mean3,composite_013_far_59p_template_09.png,seat_01,Jennifer Connelly,Vidya Balan,Vidya Balan,same
+4,mean3,composite_013_far_59p_template_09.png,seat_02,Martin Sheen,Han Seok Kyu,Lee Byung-hun,same
+4,mean3,composite_013_far_59p_template_09.png,seat_03,Rachel McAdams,Hema Malini,Kareena Kapoor,same
+4,mean3,composite_013_far_59p_template_09.png,seat_04,Yoon Yeo-jeong,Jo Bo-ah,Jun Ji-hyun,same
+4,mean3,composite_013_far_59p_template_09.png,seat_05,Aamir Khan,Akshay Kumar,Queen Latifah,same
+4,mean3,composite_013_far_59p_template_09.png,seat_06,Harrison Ford,Vishal Veeru Devgan,Harrison Ford,gain
+4,mean3,composite_013_far_59p_template_09.png,seat_07,Taraji Henson,Angela Bassett,Angela Bassett,same
+4,mean3,composite_013_far_59p_template_09.png,seat_08,Song Ok-sook,Priyanka Chopra Jonas,Jennifer Lawrence,same
+4,mean3,composite_013_far_59p_template_09.png,seat_09,Katrina Kaif,Vidya Balan,Scarlett Johansson,same
+4,mean3,composite_013_far_59p_template_09.png,seat_10,Kim Hee-sun,Ko So-young,Anne Hathaway,same
+4,mean3,composite_013_far_59p_template_09.png,seat_11,Angelababy,Liu Wen,Liu Wen,same
+4,mean3,composite_013_far_59p_template_09.png,seat_12,Ranbir Kapoor,Daniel Radcliffe,Daniel Radcliffe,same
+4,mean3,composite_013_far_59p_template_09.png,seat_13,Lee Young-ae,Angela Bassett,Liu Wen,same
+4,mean3,composite_013_far_59p_template_09.png,seat_14,Kirsten Dunst,Jo Bo-ah,Jo Bo-ah,same
+4,mean3,composite_013_far_59p_template_09.png,seat_15,Yoo Joon Sang,Yoo Joon Sang,Daniel Radcliffe,loss
+4,mean3,composite_013_far_59p_template_09.png,seat_16,Kerry Washington,Jensen Ackles,Anushka Sharma,same
+4,mean3,composite_013_far_59p_template_09.png,seat_17,Morgan Freeman,Morgan Freeman,Anil Kapoor,loss
+4,mean3,composite_013_far_59p_template_09.png,seat_18,Liu Xiaoqing,Ko So-young,Scarlett Johansson,same
+4,mean3,composite_013_far_59p_template_09.png,seat_19,Park Bo-gum,Anushka Sharma,Jennifer Hudson,same
+4,mean3,composite_013_far_59p_template_09.png,seat_20,Han Hyo-joo,Liu Wen,Scarlett Johansson,same
+4,mean3,composite_013_far_59p_template_09.png,seat_21,Ayushmann Khurrana,Shahid Kapoor,Daniel Radcliffe,same
+4,mean3,composite_013_far_59p_template_09.png,seat_22,Lee Min Ho,Liu Wen,Liu Wen,same
+4,mean3,composite_013_far_59p_template_09.png,seat_23,Jung Yu-mi,Gwyneth Paltrow,Liu Wen,same
+4,mean3,composite_013_far_59p_template_09.png,seat_24,Kang Ha-neul,Kang Ha-neul,Song Joong Ki,loss
+4,mean3,composite_013_far_59p_template_09.png,seat_25,Nicole Kidman,Sandra Bullock,Julia Roberts,same
+4,mean3,composite_013_far_59p_template_09.png,seat_26,Sunny Leone,Angela Bassett,Yami Gautam,same
+4,mean3,composite_013_far_59p_template_09.png,seat_27,Kim Go-eun,Kim Go-eun,Kim Go-eun,same
+4,mean3,composite_013_far_59p_template_09.png,seat_28,Andrew Garfield,Akshay Kumar,Ian Somerhalder,same
+4,mean3,composite_013_far_59p_template_09.png,seat_29,Irrfan Khan,Jackie Chan,Jackie Chan,same
+4,mean3,composite_013_far_59p_template_09.png,seat_30,Daniel Radcliffe,Anushka Sharma,Anushka Sharma,same
+4,mean3,composite_013_far_59p_template_09.png,seat_31,Angela Lansbury,Gwyneth Paltrow,Natalie Portman,same
+4,mean3,composite_013_far_59p_template_09.png,seat_32,Denzel Washington,Yoo Joon Sang,Gabrielle Union,same
+4,mean3,composite_013_far_59p_template_09.png,seat_33,Kim Tae-ri,Jo Bo-ah,Jo Bo-ah,same
+4,mean3,composite_013_far_59p_template_09.png,seat_34,Neha Sharma,Priyanka Chopra Jonas,Gwyneth Paltrow,same
+4,mean3,composite_013_far_59p_template_09.png,seat_35,Yami Gautam,Keke Palmer,Katrina Kaif,same
+4,mean3,composite_013_far_59p_template_09.png,seat_36,Akshay Kumar,Shahid Kapoor,Gwyneth Paltrow,same
+4,mean3,composite_013_far_59p_template_09.png,seat_37,Ranveer Singh Bhavnani,Daniel Radcliffe,Daniel Radcliffe,same
+4,mean3,composite_013_far_59p_template_09.png,seat_38,Robert Duvall,Jessica Chastain,Jessica Chastain,same
+4,mean3,composite_013_far_59p_template_09.png,seat_39,Disha Patani,Jennifer Connelly,Angela Bassett,same
+4,mean3,composite_013_far_59p_template_09.png,seat_40,Colton Haynes,Jackie Chan,Jackie Chan,same
+4,mean3,composite_013_far_59p_template_09.png,seat_41,Lee Da-hae,Kim Go-eun,Kim Go-eun,same
+4,mean3,composite_013_far_59p_template_09.png,seat_42,Tang Wei,Scarlett Johansson,Kim Go-eun,same
+4,mean3,composite_013_far_59p_template_09.png,seat_43,Kim Hye-ja,Priyanka Chopra Jonas,Gwyneth Paltrow,same
+4,mean3,composite_013_far_59p_template_09.png,seat_44,Lee Seung-gi,Kim Woo Bin,Kim Woo Bin,same
+4,mean3,composite_013_far_59p_template_09.png,seat_45,Shabana Azmi,Gwyneth Paltrow,Liu Wen,same
+4,mean3,composite_013_far_59p_template_09.png,seat_46,Donald Sutherland,Liu Wen,Liu Wen,same
+4,mean3,composite_013_far_59p_template_09.png,seat_47,Song Seung Heon,Priyanka Chopra Jonas,Song Joong Ki,same
+4,mean3,composite_013_far_59p_template_09.png,seat_48,Lee Jong Suk,Han Ji-min,Daniel Radcliffe,same
+4,mean3,composite_013_far_59p_template_09.png,seat_49,Keke Palmer,Taraji Henson,Kerry Washington,same
+4,mean3,composite_013_far_59p_template_09.png,seat_50,Robert Downey Jr,Gwyneth Paltrow,Halle Berry,same
+4,mean3,composite_013_far_59p_template_09.png,seat_51,Park Min-young,Bae Suzy,Scarlett Johansson,same
+4,mean3,composite_013_far_59p_template_09.png,seat_52,Gong Hyo-jin,Gwyneth Paltrow,Gabrielle Union,same
+4,mean3,composite_013_far_59p_template_09.png,seat_53,Gloria Stuart,Ian Somerhalder,Kerry Washington,same
+4,mean3,composite_013_far_59p_template_09.png,seat_54,John Abraham,Priyanka Chopra Jonas,Halle Berry,same
+4,mean3,composite_013_far_59p_template_09.png,seat_55,Ko So-young,Katrina Kaif,Katrina Kaif,same
+4,mean3,composite_013_far_59p_template_09.png,seat_56,Robert Redford,Logan Lerman,Esha Gupta,same
+4,mean3,composite_013_far_59p_template_09.png,seat_57,Im Ye-jin,Jo Bo-ah,Jo Bo-ah,same
+4,mean3,composite_013_far_59p_template_09.png,seat_58,Govind Arun Ahuja,,,same
+4,mean3,composite_013_far_59p_template_09.png,seat_59,Vaani KapoorSara Ali Khan,Taraji Henson,Han Hyo-joo,same
+4,mean3,composite_014_far_59p_template_09.png,seat_01,Kriti Sanon,Deepika Padukone,Deepika Padukone,same
+4,mean3,composite_014_far_59p_template_09.png,seat_02,Michael Fassbender,Akshay Kumar,Gwyneth Paltrow,same
+4,mean3,composite_014_far_59p_template_09.png,seat_03,Kim So-hyun,Jo Bo-ah,Jo Bo-ah,same
+4,mean3,composite_014_far_59p_template_09.png,seat_04,Vidya Balan,Kim Go-eun,Kareena Kapoor,same
+4,mean3,composite_014_far_59p_template_09.png,seat_05,Ice Cube,Michael Fassbender,Chris Hemsworth,same
+4,mean3,composite_014_far_59p_template_09.png,seat_06,Jensen Ackles,Angelina Jolie,Angelina Jolie,same
+4,mean3,composite_014_far_59p_template_09.png,seat_07,Lee Ji-ah,Kim Tae-ri,Katrina Kaif,same
+4,mean3,composite_014_far_59p_template_09.png,seat_08,Kang Han-na,Ranveer Singh Bhavnani,Ranveer Singh Bhavnani,same
+4,mean3,composite_014_far_59p_template_09.png,seat_09,Pooja Hegde,Kim Go-eun,Deepika Padukone,same
+4,mean3,composite_014_far_59p_template_09.png,seat_10,Cameron Diaz,Kareena Kapoor,Cameron Diaz,gain
+4,mean3,composite_014_far_59p_template_09.png,seat_11,Angelina Jolie,Angela Bassett,Liu Wen,same
+4,mean3,composite_014_far_59p_template_09.png,seat_12,Chris Evans,Daniel Radcliffe,Ian Somerhalder,same
+4,mean3,composite_014_far_59p_template_09.png,seat_13,Hema Malini,Scarlett Johansson,Yami Gautam,same
+4,mean3,composite_014_far_59p_template_09.png,seat_14,Queen Latifah,Octavia Spencer,Octavia Spencer,same
+4,mean3,composite_014_far_59p_template_09.png,seat_15,Michael B. Jordan,Nawazuddin Siddiqui,Daniel Radcliffe,same
+4,mean3,composite_014_far_59p_template_09.png,seat_16,Deepika Padukone,Angela Bassett,Liu Wen,same
+4,mean3,composite_014_far_59p_template_09.png,seat_17,Robert De Niro,Daniel Radcliffe,Jensen Ackles,same
+4,mean3,composite_014_far_59p_template_09.png,seat_18,Gwyneth Paltrow,Anushka Sharma,Anushka Sharma,same
+4,mean3,composite_014_far_59p_template_09.png,seat_19,Jung Hae-in,Jennifer Lawrence,Scarlett Johansson,same
+4,mean3,composite_014_far_59p_template_09.png,seat_20,Charlize Theron,Amy Adams,Amy Adams,same
+4,mean3,composite_014_far_59p_template_09.png,seat_21,Park Seo Joon,Neha Sharma,Ranveer Singh Bhavnani,same
+4,mean3,composite_014_far_59p_template_09.png,seat_22,Kirk Douglas,Gwyneth Paltrow,Gwyneth Paltrow,same
+4,mean3,composite_014_far_59p_template_09.png,seat_23,Oprah Winfrey,Octavia Spencer,Liu Wen,same
+4,mean3,composite_014_far_59p_template_09.png,seat_24,Stephen Amell,Shahid Kapoor,Daniel Radcliffe,same
+4,mean3,composite_014_far_59p_template_09.png,seat_25,Natalie Portman,Natalie Portman,Scarlett Johansson,loss
+4,mean3,composite_014_far_59p_template_09.png,seat_26,Priyanka Chopra Jonas,Angela Bassett,Angela Bassett,same
+4,mean3,composite_014_far_59p_template_09.png,seat_27,Jennifer Lawrence,Gwyneth Paltrow,Anushka Sharma,same
+4,mean3,composite_014_far_59p_template_09.png,seat_28,Song Joong Ki,Daniel Radcliffe,Jennifer Hudson,same
+4,mean3,composite_014_far_59p_template_09.png,seat_29,Lee Byung-hun,Priyanka Chopra Jonas,Kang Ha-neul,same
+4,mean3,composite_014_far_59p_template_09.png,seat_30,So Ji-sub,Ian Somerhalder,Kerry Washington,same
+4,mean3,composite_014_far_59p_template_09.png,seat_31,Gong Li,Gwyneth Paltrow,Liu Wen,same
+4,mean3,composite_014_far_59p_template_09.png,seat_32,Ian Somerhalder,Shahid Kapoor,Akshay Kumar,same
+4,mean3,composite_014_far_59p_template_09.png,seat_33,Jennifer Hudson,Liu Wen,Liu Wen,same
+4,mean3,composite_014_far_59p_template_09.png,seat_34,Emma Watson,Gwyneth Paltrow,Kareena Kapoor,same
+4,mean3,composite_014_far_59p_template_09.png,seat_35,Amy Adams,Jessica Chastain,Jessica Chastain,same
+4,mean3,composite_014_far_59p_template_09.png,seat_36,Michael Douglas,Shahid Kapoor,Ian Somerhalder,same
+4,mean3,composite_014_far_59p_template_09.png,seat_37,Hugh Jackman,Shahid Kapoor,Halle Berry,same
+4,mean3,composite_014_far_59p_template_09.png,seat_38,Paul Wesley,Scarlett Johansson,Scarlett Johansson,same
+4,mean3,composite_014_far_59p_template_09.png,seat_39,Tamannaah Bhatia,Rakul Preet Singh,Deepika Padukone,same
+4,mean3,composite_014_far_59p_template_09.png,seat_40,Steve Martin,Patrick Stewart,Halle Berry,same
+4,mean3,composite_014_far_59p_template_09.png,seat_41,Halle Berry,Gwyneth Paltrow,Halle Berry,gain
+4,mean3,composite_014_far_59p_template_09.png,seat_42,Viola Davis,Deepika Padukone,Octavia Spencer,same
+4,mean3,composite_014_far_59p_template_09.png,seat_43,Anushka Sharma,Liu Wen,Liu Wen,same
+4,mean3,composite_014_far_59p_template_09.png,seat_44,Joseph Morgan,Ian Somerhalder,Jensen Ackles,same
+4,mean3,composite_014_far_59p_template_09.png,seat_45,Regina Hall,Angela Bassett,Liu Wen,same
+4,mean3,composite_014_far_59p_template_09.png,seat_46,Ryan Reynolds,Jennifer Hudson,Daniel Radcliffe,same
+4,mean3,composite_014_far_59p_template_09.png,seat_47,Shah Rukh Khan,Shah Rukh Khan,Shah Rukh Khan,same
+4,mean3,composite_014_far_59p_template_09.png,seat_48,Hrithik Roshan,Natalie Portman,Daniel Radcliffe,same
+4,mean3,composite_014_far_59p_template_09.png,seat_49,Angela Bassett,Angela Bassett,Angela Bassett,same
+4,mean3,composite_014_far_59p_template_09.png,seat_50,Jet Li,Gwyneth Paltrow,Logan Lerman,same
+4,mean3,composite_014_far_59p_template_09.png,seat_51,Bae Suzy,Ko So-young,Scarlett Johansson,same
+4,mean3,composite_014_far_59p_template_09.png,seat_52,Taapsee Pannu,Rakul Preet Singh,Deepika Padukone,same
+4,mean3,composite_014_far_59p_template_09.png,seat_53,Park Bo-young,Katrina Kaif,Vidya Balan,same
+4,mean3,composite_014_far_59p_template_09.png,seat_54,Chris Hemsworth,Scarlett Johansson,Song Joong Ki,same
+4,mean3,composite_014_far_59p_template_09.png,seat_55,Kangana Ranaut,Vaani KapoorSara Ali Khan,Angela Bassett,same
+4,mean3,composite_014_far_59p_template_09.png,seat_56,Shahid Kapoor,Hrithik Roshan,Liu Wen,same
+4,mean3,composite_014_far_59p_template_09.png,seat_57,Ileana D_Cruz,Katrina Kaif,Anushka Sharma,same
+4,mean3,composite_014_far_59p_template_09.png,seat_58,Patrick Stewart,Kim Woo Bin,Patrick Stewart,gain
+4,mean3,composite_014_far_59p_template_09.png,seat_59,Emily Blunt,Sandra Bullock,Octavia Spencer,same
+4,mean3,composite_015_far_59p_template_09.png,seat_01,Scarlett Johansson,Ko So-young,Scarlett Johansson,gain
+4,mean3,composite_015_far_59p_template_09.png,seat_02,Troy Baker,Jensen Ackles,Jensen Ackles,same
+4,mean3,composite_015_far_59p_template_09.png,seat_03,Julia Roberts,Kareena Kapoor,Angelina Jolie,same
+4,mean3,composite_015_far_59p_template_09.png,seat_04,Natalie Portman,Scarlett Johansson,Scarlett Johansson,same
+4,mean3,composite_015_far_59p_template_09.png,seat_05,Clint Eastwood,Harrison Ford,Harrison Ford,same
+4,mean3,composite_015_far_59p_template_09.png,seat_06,Gong Yoo,Jung Hae-in,Daniel Radcliffe,same
+4,mean3,composite_015_far_59p_template_09.png,seat_07,Octavia Spencer,Jo Bo-ah,Jo Bo-ah,same
+4,mean3,composite_015_far_59p_template_09.png,seat_08,Nargis Fakhri,Priyanka Chopra Jonas,Jensen Ackles,same
+4,mean3,composite_015_far_59p_template_09.png,seat_09,Lee Sung-kyung,Gong Yoo,Ian Somerhalder,same
+4,mean3,composite_015_far_59p_template_09.png,seat_10,Han Ji-min,Anne Hathaway,Anne Hathaway,same
+4,mean3,composite_015_far_59p_template_09.png,seat_11,Jessica Chastain,Angela Bassett,Yami Gautam,same
+4,mean3,composite_015_far_59p_template_09.png,seat_12,Chris Pratt,Yoo Joon Sang,Daniel Radcliffe,same
+4,mean3,composite_015_far_59p_template_09.png,seat_13,Sandra Bullock,Sandra Bullock,Sandra Bullock,same
+4,mean3,composite_015_far_59p_template_09.png,seat_14,Bhanurekha Ganesan,Kim Go-eun,Bhanurekha Ganesan,gain
+4,mean3,composite_015_far_59p_template_09.png,seat_15,Daniel Gillies,Daniel Radcliffe,Daniel Radcliffe,same
+4,mean3,composite_015_far_59p_template_09.png,seat_16,Choi Ji-woo,Choi Ji-woo,Choi Ji-woo,same
+4,mean3,composite_015_far_59p_template_09.png,seat_17,Chun Ho Jin,So Ji-sub,Song Joong Ki,same
+4,mean3,composite_015_far_59p_template_09.png,seat_18,Alfre Woodard,Gwyneth Paltrow,Anushka Sharma,same
+4,mean3,composite_015_far_59p_template_09.png,seat_19,Jamie Foxx,Jennifer Hudson,Jennifer Hudson,same
+4,mean3,composite_015_far_59p_template_09.png,seat_20,Shraddha Kapoor,Priyanka Chopra Jonas,Vidya Balan,same
+4,mean3,composite_015_far_59p_template_09.png,seat_21,Kim Soo Hyun,Scarlett Johansson,Scarlett Johansson,same
+4,mean3,composite_015_far_59p_template_09.png,seat_22,Rajkummar Rao,Rakul Preet Singh,Scarlett Johansson,same
+4,mean3,composite_015_far_59p_template_09.png,seat_23,Sanaa Lathan,Vidya Balan,Nicole Kidman,same
+4,mean3,composite_015_far_59p_template_09.png,seat_24,Ian McKellen,Ian McKellen,Ian McKellen,same
+4,mean3,composite_015_far_59p_template_09.png,seat_25,Anne Hathaway,Nargis Fakhri,Nargis Fakhri,same
+4,mean3,composite_015_far_59p_template_09.png,seat_26,Kareena Kapoor,Yami Gautam,Yami Gautam,same
+4,mean3,composite_015_far_59p_template_09.png,seat_27,Robin Wright,Kim Hee-sun,Jo Bo-ah,same
+4,mean3,composite_015_far_59p_template_09.png,seat_28,Tom Selleck,Priyanka Chopra Jonas,Gwyneth Paltrow,same
+4,mean3,composite_015_far_59p_template_09.png,seat_29,Kim Woo Bin,Scarlett Johansson,Lee Dong Wook,same
+4,mean3,composite_015_far_59p_template_09.png,seat_30,Samuel L. Jackson,Nicole Kidman,Angelina Jolie,same
+4,mean3,composite_015_far_59p_template_09.png,seat_31,Park Shin-hye,Liu Wen,Liu Wen,same
+4,mean3,composite_015_far_59p_template_09.png,seat_32,Mark Sheppard,,,same
+4,mean3,composite_015_far_59p_template_09.png,seat_33,Kim Hae-sook,Jo Bo-ah,Jo Bo-ah,same
+4,mean3,composite_015_far_59p_template_09.png,seat_34,Alia Bhatt,Natalie Portman,Liu Wen,same
+4,mean3,composite_015_far_59p_template_09.png,seat_35,Lee Mi Sook,Rakul Preet Singh,Kareena Kapoor,same
+4,mean3,composite_015_far_59p_template_09.png,seat_36,William Shatner,,,same
+4,mean3,composite_015_far_59p_template_09.png,seat_37,Will Smith,Gabrielle Union,Gong Yoo,same
+4,mean3,composite_015_far_59p_template_09.png,seat_38,Chris Pine,Shahid Kapoor,Daniel Radcliffe,same
+4,mean3,composite_015_far_59p_template_09.png,seat_39,Gabrielle Union,Halle Berry,Liu Wen,same
+4,mean3,composite_015_far_59p_template_09.png,seat_40,Park Shin Yang,Shahid Kapoor,Halle Berry,same
+4,mean3,composite_015_far_59p_template_09.png,seat_41,Liu Wen,Lee Da-hae,Jo Bo-ah,same
+4,mean3,composite_015_far_59p_template_09.png,seat_42,Jo Bo-ah,Kim Go-eun,Kim Go-eun,same
+4,mean3,composite_015_far_59p_template_09.png,seat_43,Deepika Padukone,Rakul Preet Singh,Liu Wen,same
+4,mean3,composite_015_far_59p_template_09.png,seat_44,Ji Chang Wook,Natalie Portman,Scarlett Johansson,same
+4,mean3,composite_015_far_59p_template_09.png,seat_45,Zhang Ziyi,Kim Hee-sun,Jennifer Connelly,same
+4,mean3,composite_015_far_59p_template_09.png,seat_46,Cha In Pyo,Yoo Joon Sang,Daniel Radcliffe,same
+4,mean3,composite_015_far_59p_template_09.png,seat_47,James McAvoy,Deepika Padukone,Deepika Padukone,same
+4,mean3,composite_015_far_59p_template_09.png,seat_48,Chris Tucker,Gabrielle Union,Daniel Radcliffe,same
+4,mean3,composite_015_far_59p_template_09.png,seat_49,Jun Ji-hyun,Han Hyo-joo,Kim Go-eun,same
+4,mean3,composite_015_far_59p_template_09.png,seat_50,Tyler Hoechlin,,,same
+4,mean3,composite_015_far_59p_template_09.png,seat_51,Angelina Jolie,Gwyneth Paltrow,Gwyneth Paltrow,same
+4,mean3,composite_015_far_59p_template_09.png,seat_52,Gwyneth Paltrow,Cameron Diaz,Sandra Bullock,same
+4,mean3,composite_015_far_59p_template_09.png,seat_53,Esha Gupta,Jennifer Lawrence,Anushka Sharma,same
+4,mean3,composite_015_far_59p_template_09.png,seat_54,Salman Khan,Logan Lerman,Taraji Henson,same
+4,mean3,composite_015_far_59p_template_09.png,seat_55,Jennifer Lawrence,Angelina Jolie,Angelina Jolie,same
+4,mean3,composite_015_far_59p_template_09.png,seat_56,Chris Rock,Angela Bassett,Angela Bassett,same
+4,mean3,composite_015_far_59p_template_09.png,seat_57,Cameron Diaz,Sandra Bullock,Sandra Bullock,same
+4,mean3,composite_015_far_59p_template_09.png,seat_58,Kit Harington,Ian Somerhalder,Kit Harington,gain
+4,mean3,composite_015_far_59p_template_09.png,seat_59,Emma Watson,Vidya Balan,Emma Watson,gain
+4,mean3,composite_016_near_29p_template_08.png,seat_01,Jennifer Lawrence,Jessica Chastain,Lee Byung-hun,same
+4,mean3,composite_016_near_29p_template_08.png,seat_02,Kang Ha-neul,Lee Jong Suk,Lee Mi Sook,same
+4,mean3,composite_016_near_29p_template_08.png,seat_03,Jennifer Connelly,Im Ye-jin,Angelina Jolie,same
+4,mean3,composite_016_near_29p_template_08.png,seat_04,Angelina Jolie,Scarlett Johansson,Anne Hathaway,same
+4,mean3,composite_016_near_29p_template_08.png,seat_05,Shahid Kapoor,Shahid Kapoor,Shahid Kapoor,same
+4,mean3,composite_016_near_29p_template_08.png,seat_06,Deepika Padukone,Amy Adams,Emma Watson,same
+4,mean3,composite_016_near_29p_template_08.png,seat_07,Robert De Niro,So Ji-sub,Shah Rukh Khan,same
+4,mean3,composite_016_near_29p_template_08.png,seat_08,Amy Adams,Esha Gupta,Deepika Padukone,same
+4,mean3,composite_016_near_29p_template_08.png,seat_09,Stephen Amell,Shahid Kapoor,Daniel Radcliffe,same
+4,mean3,composite_016_near_29p_template_08.png,seat_10,Al Pacino,Yoo Joon Sang,Jensen Ackles,same
+4,mean3,composite_016_near_29p_template_08.png,seat_11,Julia Roberts,Gwyneth Paltrow,Anne Hathaway,same
+4,mean3,composite_016_near_29p_template_08.png,seat_12,Jamie Foxx,Jamie Foxx,Jamie Foxx,same
+4,mean3,composite_016_near_29p_template_08.png,seat_13,Kim Soo Hyun,Daniel Radcliffe,Daniel Radcliffe,same
+4,mean3,composite_016_near_29p_template_08.png,seat_14,Emma Watson,Ko So-young,Anushka Sharma,same
+4,mean3,composite_016_near_29p_template_08.png,seat_15,Hugh Jackman,Jensen Ackles,Shah Rukh Khan,same
+4,mean3,composite_016_near_29p_template_08.png,seat_16,Charlize Theron,Esha Gupta,Esha Gupta,same
+4,mean3,composite_016_near_29p_template_08.png,seat_17,Oprah Winfrey,Taraji Henson,Taraji Henson,same
+4,mean3,composite_016_near_29p_template_08.png,seat_18,Gwyneth Paltrow,Cameron Diaz,Anushka Sharma,same
+4,mean3,composite_016_near_29p_template_08.png,seat_19,Hrithik Roshan,Hrithik Roshan,Hrithik Roshan,same
+4,mean3,composite_016_near_29p_template_08.png,seat_20,Shah Rukh Khan,Viola Davis,Viola Davis,same
+4,mean3,composite_016_near_29p_template_08.png,seat_21,Tamannaah Bhatia,Anushka Sharma,Anushka Sharma,same
+4,mean3,composite_016_near_29p_template_08.png,seat_22,Song Joong Ki,Yoo Joon Sang,Song Joong Ki,gain
+4,mean3,composite_016_near_29p_template_08.png,seat_23,Kim Hee-sun,Kim Woo Bin,Angela Bassett,same
+4,mean3,composite_016_near_29p_template_08.png,seat_24,Jung Hae-in,Yami Gautam,Daniel Radcliffe,same
+4,mean3,composite_016_near_29p_template_08.png,seat_25,Halle Berry,Vidya Balan,Sandra Bullock,same
+4,mean3,composite_016_near_29p_template_08.png,seat_26,Joseph Morgan,Kang Ha-neul,Halle Berry,same
+4,mean3,composite_016_near_29p_template_08.png,seat_27,Jennifer Hudson,Angela Bassett,Gabrielle Union,same
+4,mean3,composite_016_near_29p_template_08.png,seat_28,Priyanka Chopra Jonas,Regina Hall,Vidya Balan,same
+4,mean3,composite_016_near_29p_template_08.png,seat_29,Emily Blunt,Ko So-young,Liu Wen,same
+4,mean3,composite_017_near_29p_template_08.png,seat_01,Angela Lansbury,Kim Soo Hyun,Lee Byung-hun,same
+4,mean3,composite_017_near_29p_template_08.png,seat_02,Michael Fassbender,Michael Fassbender,Shah Rukh Khan,loss
+4,mean3,composite_017_near_29p_template_08.png,seat_03,Scarlett Johansson,Deepika Padukone,Deepika Padukone,same
+4,mean3,composite_017_near_29p_template_08.png,seat_04,Nargis Fakhri,Priyanka Chopra Jonas,Priyanka Chopra Jonas,same
+4,mean3,composite_017_near_29p_template_08.png,seat_05,Chris Hemsworth,Aamir Khan,Gong Yoo,same
+4,mean3,composite_017_near_29p_template_08.png,seat_06,Gong Hyo-jin,Gong Hyo-jin,Gong Hyo-jin,same
+4,mean3,composite_017_near_29p_template_08.png,seat_07,Ji Chang Wook,Shahid Kapoor,Jackie Chan,same
+4,mean3,composite_017_near_29p_template_08.png,seat_08,Natalie Portman,Gong Yoo,Deepika Padukone,same
+4,mean3,composite_017_near_29p_template_08.png,seat_09,Chris Pratt,Shah Rukh Khan,Jackie Chan,same
+4,mean3,composite_017_near_29p_template_08.png,seat_10,Kim Woo Bin,Yoo Joon Sang,Deepika Padukone,same
+4,mean3,composite_017_near_29p_template_08.png,seat_11,Taapsee Pannu,Jennifer Lawrence,Gwyneth Paltrow,same
+4,mean3,composite_017_near_29p_template_08.png,seat_12,Salman Khan,Deepika Padukone,Deepika Padukone,same
+4,mean3,composite_017_near_29p_template_08.png,seat_13,Michael Douglas,Jensen Ackles,Jensen Ackles,same
+4,mean3,composite_017_near_29p_template_08.png,seat_14,Anne Hathaway,Jennifer Lawrence,Jennifer Lawrence,same
+4,mean3,composite_017_near_29p_template_08.png,seat_15,Saif Ali Khan,Halle Berry,Charlize Theron,same
+4,mean3,composite_017_near_29p_template_08.png,seat_16,Kirsten Dunst,Esha Gupta,Deepika Padukone,same
+4,mean3,composite_017_near_29p_template_08.png,seat_17,Kerry Washington,Taraji Henson,Angela Bassett,same
+4,mean3,composite_017_near_29p_template_08.png,seat_18,Katrina Kaif,Vidya Balan,Gwyneth Paltrow,same
+4,mean3,composite_017_near_29p_template_08.png,seat_19,Chris Pine,Shahid Kapoor,Shahid Kapoor,same
+4,mean3,composite_017_near_29p_template_08.png,seat_20,Harrison Ford,Harrison Ford,Harrison Ford,same
+4,mean3,composite_017_near_29p_template_08.png,seat_21,Song Ok-sook,Lee Jong Suk,Natalie Portman,same
+4,mean3,composite_017_near_29p_template_08.png,seat_22,Chun Ho Jin,Sushant Singh Rajput,Ian Somerhalder,same
+4,mean3,composite_017_near_29p_template_08.png,seat_23,Viola Davis,Viola Davis,Viola Davis,same
+4,mean3,composite_017_near_29p_template_08.png,seat_24,Andrew Garfield,Kim Woo Bin,Deepika Padukone,same
+4,mean3,composite_017_near_29p_template_08.png,seat_25,Queen Latifah,Gwyneth Paltrow,Liu Wen,same
+4,mean3,composite_017_near_29p_template_08.png,seat_26,Park Hyung Sik,Yoo Joon Sang,Emma Watson,same
+4,mean3,composite_017_near_29p_template_08.png,seat_27,Taraji Henson,Kit Harington,Jennifer Hudson,same
+4,mean3,composite_017_near_29p_template_08.png,seat_28,Han Hyo-joo,Park Min-young,Liu Wen,same
+4,mean3,composite_017_near_29p_template_08.png,seat_29,Han Ji-min,Kim Go-eun,Katrina Kaif,same
+4,mean3,composite_018_far_48p_template_12.png,seat_01,Hugh Jackman,Hugh Jackman,Hugh Jackman,same
+4,mean3,composite_018_far_48p_template_12.png,seat_02,Jennifer Lawrence,Esha Gupta,Anushka Sharma,same
+4,mean3,composite_018_far_48p_template_12.png,seat_03,Angelina Jolie,Ko So-young,Scarlett Johansson,same
+4,mean3,composite_018_far_48p_template_12.png,seat_04,Joseph Morgan,Shahid Kapoor,Jensen Ackles,same
+4,mean3,composite_018_far_48p_template_12.png,seat_05,Christopher Plummer,Vishal Veeru Devgan,Jensen Ackles,same
+4,mean3,composite_018_far_48p_template_12.png,seat_06,Scarlett Johansson,Lee Jong Suk,Scarlett Johansson,gain
+4,mean3,composite_018_far_48p_template_12.png,seat_07,Amy Adams,Daniel Radcliffe,Scarlett Johansson,same
+4,mean3,composite_018_far_48p_template_12.png,seat_08,Han Ji-min,Lee Byung-hun,Lee Byung-hun,same
+4,mean3,composite_018_far_48p_template_12.png,seat_09,Jackie Chan,Lee Dong Wook,Jackie Chan,gain
+4,mean3,composite_018_far_48p_template_12.png,seat_10,Katrina Kaif,Kerry Washington,Kerry Washington,same
+4,mean3,composite_018_far_48p_template_12.png,seat_11,Vishal Veeru Devgan,Halle Berry,Akshay Kumar,same
+4,mean3,composite_018_far_48p_template_12.png,seat_12,Tamannaah Bhatia,Liu Wen,Vidya Balan,same
+4,mean3,composite_018_far_48p_template_12.png,seat_13,Stephen Amell,Shahid Kapoor,Daniel Radcliffe,same
+4,mean3,composite_018_far_48p_template_12.png,seat_14,Emma Watson,Scarlett Johansson,Scarlett Johansson,same
+4,mean3,composite_018_far_48p_template_12.png,seat_15,Chris Hemsworth,Chris Hemsworth,Chris Hemsworth,same
+4,mean3,composite_018_far_48p_template_12.png,seat_16,Charlize Theron,Deepika Padukone,Emma Watson,same
+4,mean3,composite_018_far_48p_template_12.png,seat_17,Gwyneth Paltrow,Gwyneth Paltrow,Gwyneth Paltrow,same
+4,mean3,composite_018_far_48p_template_12.png,seat_18,Shah Rukh Khan,,,same
+4,mean3,composite_018_far_48p_template_12.png,seat_19,Park Shin Yang,Cha In Pyo,Park Shin Yang,gain
+4,mean3,composite_018_far_48p_template_12.png,seat_20,Bae Suzy,Im Ye-jin,Jessica Chastain,same
+4,mean3,composite_018_far_48p_template_12.png,seat_21,Ian Somerhalder,Shahid Kapoor,Ian Somerhalder,gain
+4,mean3,composite_018_far_48p_template_12.png,seat_22,Kim Soo Hyun,Kim Soo Hyun,Kim Soo Hyun,same
+4,mean3,composite_018_far_48p_template_12.png,seat_23,Jessica Chastain,Ko So-young,Kareena Kapoor,same
+4,mean3,composite_018_far_48p_template_12.png,seat_24,Salman Khan,Daniel Radcliffe,Daniel Radcliffe,same
+4,mean3,composite_018_far_48p_template_12.png,seat_25,Chris Pratt,Kit Harington,Kit Harington,same
+4,mean3,composite_018_far_48p_template_12.png,seat_26,Jennifer Hudson,Ko So-young,Jennifer Hudson,gain
+4,mean3,composite_018_far_48p_template_12.png,seat_27,Lee Byung-hun,Park Bo-gum,Angela Bassett,same
+4,mean3,composite_018_far_48p_template_12.png,seat_28,Peter Dinklage,,,same
+4,mean3,composite_018_far_48p_template_12.png,seat_29,Harrison Ford,,,same
+4,mean3,composite_018_far_48p_template_12.png,seat_30,Halle Berry,Priyanka Chopra Jonas,Halle Berry,gain
+4,mean3,composite_018_far_48p_template_12.png,seat_31,James McAvoy,Ian Somerhalder,Ian Somerhalder,same
+4,mean3,composite_018_far_48p_template_12.png,seat_32,Sushant Singh Rajput,,,same
+4,mean3,composite_018_far_48p_template_12.png,seat_33,Paul Wesley,Paul Wesley,Halle Berry,loss
+4,mean3,composite_018_far_48p_template_12.png,seat_34,Natalie Portman,Natalie Portman,Natalie Portman,same
+4,mean3,composite_018_far_48p_template_12.png,seat_35,Chris Evans,Al Pacino,Jennifer Lawrence,same
+4,mean3,composite_018_far_48p_template_12.png,seat_36,Lee Mi Sook,Angelina Jolie,Gwyneth Paltrow,same
+4,mean3,composite_018_far_48p_template_12.png,seat_37,Emily Blunt,Scarlett Johansson,Scarlett Johansson,same
+4,mean3,composite_018_far_48p_template_12.png,seat_38,Octavia Spencer,Halle Berry,Shah Rukh Khan,same
+4,mean3,composite_018_far_48p_template_12.png,seat_39,Kim Hyun-Joong,Yoo Joon Sang,Daniel Radcliffe,same
+4,mean3,composite_018_far_48p_template_12.png,seat_40,Julia Roberts,Shahid Kapoor,Gwyneth Paltrow,same
+4,mean3,composite_018_far_48p_template_12.png,seat_41,Chris Pine,Nawazuddin Siddiqui,Chris Pine,gain
+4,mean3,composite_018_far_48p_template_12.png,seat_42,Kim Ji-won,Jo Bo-ah,Kim Go-eun,same
+4,mean3,composite_018_far_48p_template_12.png,seat_43,Patrick Stewart,Patrick Stewart,Patrick Stewart,same
+4,mean3,composite_018_far_48p_template_12.png,seat_44,Andrew Garfield,Shahid Kapoor,Daniel Radcliffe,same
+4,mean3,composite_018_far_48p_template_12.png,seat_45,Donnie Yen,Yoo Joon Sang,Gong Yoo,same
+4,mean3,composite_018_far_48p_template_12.png,seat_46,Yoo Joon Sang,Yoo Joon Sang,Ranveer Singh Bhavnani,loss
+4,mean3,composite_018_far_48p_template_12.png,seat_47,Michael Fassbender,Shahid Kapoor,Shahid Kapoor,same
+4,mean3,composite_018_far_48p_template_12.png,seat_48,Song Seung Heon,Kang Ha-neul,Gwyneth Paltrow,same
+4,mean3,composite_019_far_48p_template_12.png,seat_01,Hugh Dancy,Hugh Jackman,Hugh Jackman,same
+4,mean3,composite_019_far_48p_template_12.png,seat_02,Oprah Winfrey,Han Ji-min,Oprah Winfrey,gain
+4,mean3,composite_019_far_48p_template_12.png,seat_03,Kangana Ranaut,Yami Gautam,Anushka Sharma,same
+4,mean3,composite_019_far_48p_template_12.png,seat_04,Jensen Ackles,Daniel Radcliffe,Jensen Ackles,gain
+4,mean3,composite_019_far_48p_template_12.png,seat_05,Jung Hae-in,Park Bo-gum,Park Bo-gum,same
+4,mean3,composite_019_far_48p_template_12.png,seat_06,Nicole Kidman,Lee Jong Suk,Angelina Jolie,same
+4,mean3,composite_019_far_48p_template_12.png,seat_07,Kirsten Dunst,Logan Lerman,Jackie Chan,same
+4,mean3,composite_019_far_48p_template_12.png,seat_08,Sandra Bullock,Gong Hyo-jin,Chris Pine,same
+4,mean3,composite_019_far_48p_template_12.png,seat_09,Song Joong Ki,Lee Dong Wook,Kim Soo Hyun,same
+4,mean3,composite_019_far_48p_template_12.png,seat_10,Choi Ji-woo,Taraji Henson,Natalie Portman,same
+4,mean3,composite_019_far_48p_template_12.png,seat_11,Kim Woo Bin,Lee Dong Wook,Halle Berry,same
+4,mean3,composite_019_far_48p_template_12.png,seat_12,Bhanurekha Ganesan,Sandra Bullock,Sandra Bullock,same
+4,mean3,composite_019_far_48p_template_12.png,seat_13,Anthony Hopkins,Kang Ha-neul,Daniel Radcliffe,same
+4,mean3,composite_019_far_48p_template_12.png,seat_14,Jennifer Connelly,Scarlett Johansson,Scarlett Johansson,same
+4,mean3,composite_019_far_48p_template_12.png,seat_15,Amitabh Bachchan,,,same
+4,mean3,composite_019_far_48p_template_12.png,seat_16,Rachel McAdams,Jessica Chastain,Scarlett Johansson,same
+4,mean3,composite_019_far_48p_template_12.png,seat_17,Han Hyo-joo,Gwyneth Paltrow,Gwyneth Paltrow,same
+4,mean3,composite_019_far_48p_template_12.png,seat_18,Lee Sung Min,,,same
+4,mean3,composite_019_far_48p_template_12.png,seat_19,Tyler Hoechlin,Angelina Jolie,Jensen Ackles,same
+4,mean3,composite_019_far_48p_template_12.png,seat_20,Kareena Kapoor,Julia Roberts,Kareena Kapoor,gain
+4,mean3,composite_019_far_48p_template_12.png,seat_21,Ayushmann Khurrana,Shahid Kapoor,Shahid Kapoor,same
+4,mean3,composite_019_far_48p_template_12.png,seat_22,Michael B. Jordan,Shahid Kapoor,Jensen Ackles,same
+4,mean3,composite_019_far_48p_template_12.png,seat_23,Shraddha Kapoor,Regina Hall,Deepika Padukone,same
+4,mean3,composite_019_far_48p_template_12.png,seat_24,Park Bo-gum,Sandra Bullock,Scarlett Johansson,same
+4,mean3,composite_019_far_48p_template_12.png,seat_25,Mark Sheppard,Jackie Chan,Jackie Chan,same
+4,mean3,composite_019_far_48p_template_12.png,seat_26,Anne Hathaway,Amy Adams,Angelina Jolie,same
+4,mean3,composite_019_far_48p_template_12.png,seat_27,Lee Min Ho,Daniel Radcliffe,Daniel Radcliffe,same
+4,mean3,composite_019_far_48p_template_12.png,seat_28,Robert De Niro,Shah Rukh Khan,Shah Rukh Khan,same
+4,mean3,composite_019_far_48p_template_12.png,seat_29,Shaquille O_Neal,,,same
+4,mean3,composite_019_far_48p_template_12.png,seat_30,Park Shin-hye,Bae Suzy,Han Hyo-joo,same
+4,mean3,composite_019_far_48p_template_12.png,seat_31,Lee Jong Suk,Yoo Joon Sang,Daniel Radcliffe,same
+4,mean3,composite_019_far_48p_template_12.png,seat_32,Ian McKellen,Ian McKellen,Ian McKellen,same
+4,mean3,composite_019_far_48p_template_12.png,seat_33,Ranveer Singh Bhavnani,Deepika Padukone,Deepika Padukone,same
+4,mean3,composite_019_far_48p_template_12.png,seat_34,Angela Bassett,Gabrielle Union,Angela Bassett,gain
+4,mean3,composite_019_far_48p_template_12.png,seat_35,Jamie Foxx,Nawazuddin Siddiqui,Chris Hemsworth,same
+4,mean3,composite_019_far_48p_template_12.png,seat_36,Angela Lansbury,Natalie Portman,Natalie Portman,same
+4,mean3,composite_019_far_48p_template_12.png,seat_37,Ko So-young,Lee Byung-hun,Emma Watson,same
+4,mean3,composite_019_far_48p_template_12.png,seat_38,Viola Davis,Shah Rukh Khan,Jennifer Hudson,same
+4,mean3,composite_019_far_48p_template_12.png,seat_39,Sean Connery,Priyanka Chopra Jonas,Akshay Kumar,same
+4,mean3,composite_019_far_48p_template_12.png,seat_40,Liu Wen,Eddie Murphy,Halle Berry,same
+4,mean3,composite_019_far_48p_template_12.png,seat_41,Logan Lerman,Emma Watson,Jackie Chan,same
+4,mean3,composite_019_far_48p_template_12.png,seat_42,Sunny Leone,Emma Watson,Emma Watson,same
+4,mean3,composite_019_far_48p_template_12.png,seat_43,Anupam Kher,Rishi Raj Kapoor,Ranveer Singh Bhavnani,same
+4,mean3,composite_019_far_48p_template_12.png,seat_44,Dustin Hoffman,Jackie Chan,Ian McKellen,same
+4,mean3,composite_019_far_48p_template_12.png,seat_45,Park Hyung Sik,Jensen Ackles,So Ji-sub,same
+4,mean3,composite_019_far_48p_template_12.png,seat_46,Will Smith,Akshay Kumar,Akshay Kumar,same
+4,mean3,composite_019_far_48p_template_12.png,seat_47,Choi Soo Jong,Jackie Chan,Jackie Chan,same
+4,mean3,composite_019_far_48p_template_12.png,seat_48,Robert Downey Jr,Gong Yoo,Ian Somerhalder,same

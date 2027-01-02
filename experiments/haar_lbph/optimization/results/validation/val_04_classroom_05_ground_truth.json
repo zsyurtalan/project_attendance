@@ -1,0 +1,179 @@
+{
+  "image_name": "val_04_classroom_05.png",
+  "image_size": {
+    "width": 2688,
+    "height": 1512
+  },
+  "bbox_format": "xyxy; x1, y1 inclusive; x2, y2 exclusive",
+  "person_count": 15,
+  "people": [
+    {
+      "identity_id": "Park Shin Yang",
+      "seat_id": "seat_01",
+      "source_image": "data/raw/MTF_face_recognition/val/Park Shin Yang/Park Shin Yang_0.jpg",
+      "bbox": {
+        "x1": 394,
+        "y1": 763,
+        "x2": 549,
+        "y2": 955
+      }
+    },
+    {
+      "identity_id": "Colton Haynes",
+      "seat_id": "seat_02",
+      "source_image": "data/raw/MTF_face_recognition/val/Colton Haynes/Colton Haynes_0.jpg",
+      "bbox": {
+        "x1": 1178,
+        "y1": 784,
+        "x2": 1311,
+        "y2": 955
+      }
+    },
+    {
+      "identity_id": "Hugh Jackman",
+      "seat_id": "seat_03",
+      "source_image": "data/raw/MTF_face_recognition/val/Hugh Jackman/Hugh Jackman_0.jpg",
+      "bbox": {
+        "x1": 1938,
+        "y1": 744,
+        "x2": 2086,
+        "y2": 927
+      }
+    },
+    {
+      "identity_id": "Scarlett Johansson",
+      "seat_id": "seat_04",
+      "source_image": "data/raw/MTF_face_recognition/val/Scarlett Johansson/Scarlett Johansson_4.jpg",
+      "bbox": {
+        "x1": 791,
+        "y1": 590,
+        "x2": 901,
+        "y2": 713
+      }
+    },
+    {
+      "identity_id": "Katrina Kaif",
+      "seat_id": "seat_05",
+      "source_image": "data/raw/MTF_face_recognition/val/Katrina Kaif/Katrina Kaif_2.jpg",
+      "bbox": {
+        "x1": 1533,
+        "y1": 588,
+        "x2": 1631,
+        "y2": 712
+      }
+    },
+    {
+      "identity_id": "Lee Jong Suk",
+      "seat_id": "seat_06",
+      "source_image": "data/raw/MTF_face_recognition/val/Lee Jong Suk/Lee Jong Suk_1.jpg",
+      "bbox": {
+        "x1": 2291,
+        "y1": 574,
+        "x2": 2407,
+        "y2": 717
+      }
+    },
+    {
+      "identity_id": "Emma Watson",
+      "seat_id": "seat_07",
+      "source_image": "data/raw/MTF_face_recognition/val/Emma Watson/Emma Watson_8.jpg",
+      "bbox": {
+        "x1": 262,
+        "y1": 492,
+        "x2": 353,
+        "y2": 604
+      }
+    },
+    {
+      "identity_id": "Gwyneth Paltrow",
+      "seat_id": "seat_08",
+      "source_image": "data/raw/MTF_face_recognition/val/Gwyneth Paltrow/Gwyneth Paltrow_0.jpg",
+      "bbox": {
+        "x1": 1105,
+        "y1": 477,
+        "x2": 1190,
+        "y2": 581
+      }
+    },
+    {
+      "identity_id": "Ryan Reynolds",
+      "seat_id": "seat_09",
+      "source_image": "data/raw/MTF_face_recognition/val/Ryan Reynolds/Ryan Reynolds_0.jpg",
+      "bbox": {
+        "x1": 1407,
+        "y1": 516,
+        "x2": 1482,
+        "y2": 616
+      }
+    },
+    {
+      "identity_id": "Ian Somerhalder",
+      "seat_id": "seat_10",
+      "source_image": "data/raw/MTF_face_recognition/val/Ian Somerhalder/Ian Somerhalder_0.jpg",
+      "bbox": {
+        "x1": 1825,
+        "y1": 470,
+        "x2": 1905,
+        "y2": 575
+      }
+    },
+    {
+      "identity_id": "Will Smith",
+      "seat_id": "seat_11",
+      "source_image": "data/raw/MTF_face_recognition/val/Will Smith/Will Smith_0.jpg",
+      "bbox": {
+        "x1": 610,
+        "y1": 461,
+        "x2": 675,
+        "y2": 530
+      }
+    },
+    {
+      "identity_id": "Angelina Jolie",
+      "seat_id": "seat_12",
+      "source_image": "data/raw/MTF_face_recognition/val/Angelina Jolie/Angelina Jolie_3.jpg",
+      "bbox": {
+        "x1": 954,
+        "y1": 439,
+        "x2": 1028,
+        "y2": 519
+      }
+    },
+    {
+      "identity_id": "Jo Bo-ah",
+      "seat_id": "seat_13",
+      "source_image": "data/raw/MTF_face_recognition/val/Jo Bo-ah/Jo Bo-ah_0.jpg",
+      "bbox": {
+        "x1": 1340,
+        "y1": 451,
+        "x2": 1407,
+        "y2": 527
+      }
+    },
+    {
+      "identity_id": "Lee Ji-ah",
+      "seat_id": "seat_14",
+      "source_image": "data/raw/MTF_face_recognition/val/Lee Ji-ah/Lee Ji-ah_0.jpg",
+      "bbox": {
+        "x1": 1647,
+        "y1": 439,
+        "x2": 1715,
+        "y2": 522
+      }
+    },
+    {
+      "identity_id": "Kim Hee-sun",
+      "seat_id": "seat_15",
+      "source_image": "data/raw/MTF_face_recognition/val/Kim Hee-sun/Kim Hee-sun_0.jpg",
+      "bbox": {
+        "x1": 2078,
+        "y1": 441,
+        "x2": 2153,
+        "y2": 525
+      }
+    }
+  ],
+  "mask": "templates/classroom_05_faces_approved.json",
+  "mask_sha256": "5bb092ea3dd2df39ccc2fa15f288f2ab0e2cd9ca566ae15446081f3d70dc2680",
+  "template_sha256": "e17afc4bd637054a2ad74c0b0d8a2099bca2e5f886f79e842a2572b85119144b"
+}

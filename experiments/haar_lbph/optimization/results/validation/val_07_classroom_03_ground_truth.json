@@ -1,0 +1,102 @@
+{
+  "image_name": "val_07_classroom_03.png",
+  "image_size": {
+    "width": 1344,
+    "height": 756
+  },
+  "bbox_format": "xyxy; x1, y1 inclusive; x2, y2 exclusive",
+  "person_count": 8,
+  "people": [
+    {
+      "identity_id": "Fan Bingbing",
+      "seat_id": "seat_01",
+      "source_image": "data/raw/MTF_face_recognition/val/Fan Bingbing/Fan Bingbing_0.jpg",
+      "bbox": {
+        "x1": 194,
+        "y1": 381,
+        "x2": 278,
+        "y2": 479
+      }
+    },
+    {
+      "identity_id": "Jennifer Lawrence",
+      "seat_id": "seat_02",
+      "source_image": "data/raw/MTF_face_recognition/val/Jennifer Lawrence/Jennifer Lawrence_2.jpg",
+      "bbox": {
+        "x1": 400,
+        "y1": 302,
+        "x2": 451,
+        "y2": 369
+      }
+    },
+    {
+      "identity_id": "Emma Watson",
+      "seat_id": "seat_03",
+      "source_image": "data/raw/MTF_face_recognition/val/Emma Watson/Emma Watson_6.jpg",
+      "bbox": {
+        "x1": 766,
+        "y1": 293,
+        "x2": 815,
+        "y2": 358
+      }
+    },
+    {
+      "identity_id": "Christopher Lloyd",
+      "seat_id": "seat_04",
+      "source_image": "data/raw/MTF_face_recognition/val/Christopher Lloyd/Christopher Lloyd_0.jpg",
+      "bbox": {
+        "x1": 1146,
+        "y1": 287,
+        "x2": 1201,
+        "y2": 359
+      }
+    },
+    {
+      "identity_id": "Tamannaah Bhatia",
+      "seat_id": "seat_05",
+      "source_image": "data/raw/MTF_face_recognition/val/Tamannaah Bhatia/Tamannaah Bhatia_0.jpg",
+      "bbox": {
+        "x1": 103,
+        "y1": 273,
+        "x2": 147,
+        "y2": 315
+      }
+    },
+    {
+      "identity_id": "Shraddha Kapoor",
+      "seat_id": "seat_06",
+      "source_image": "data/raw/MTF_face_recognition/val/Shraddha Kapoor/Shraddha Kapoor_0.jpg",
+      "bbox": {
+        "x1": 551,
+        "y1": 237,
+        "x2": 597,
+        "y2": 291
+      }
+    },
+    {
+      "identity_id": "Jung Yu-mi",
+      "seat_id": "seat_07",
+      "source_image": "data/raw/MTF_face_recognition/val/Jung Yu-mi/Jung Yu-mi_0.jpg",
+      "bbox": {
+        "x1": 914,
+        "y1": 245,
+        "x2": 957,
+        "y2": 295
+      }
+    },
+    {
+      "identity_id": "Lee Min Ho",
+      "seat_id": "seat_08",
+      "source_image": "data/raw/MTF_face_recognition/val/Lee Min Ho/Lee Min Ho_0.jpg",
+      "bbox": {
+        "x1": 689,
+        "y1": 235,
+        "x2": 720,
+        "y2": 276
+      }
+    }
+  ],
+  "mask": "templates/classroom_03_jpeg_faces_approved.json",
+  "mask_sha256": "ad690e790bfbeb397bf4dc5b3959172f94f185a04961d6f875842d43ea8ecb27",
+  "template_sha256": "4d28369281a9b4fd26af9b020fddcf5aade130eaf1fc03aa885648f619017c5a"
+}

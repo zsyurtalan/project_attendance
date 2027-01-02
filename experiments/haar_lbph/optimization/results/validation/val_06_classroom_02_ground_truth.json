@@ -1,0 +1,102 @@
+{
+  "image_name": "val_06_classroom_02.png",
+  "image_size": {
+    "width": 1344,
+    "height": 756
+  },
+  "bbox_format": "xyxy; x1, y1 inclusive; x2, y2 exclusive",
+  "person_count": 8,
+  "people": [
+    {
+      "identity_id": "Song Ok-sook",
+      "seat_id": "seat_01",
+      "source_image": "data/raw/MTF_face_recognition/val/Song Ok-sook/Song Ok-sook_0.jpg",
+      "bbox": {
+        "x1": 196,
+        "y1": 382,
+        "x2": 276,
+        "y2": 479
+      }
+    },
+    {
+      "identity_id": "Kangana Ranaut",
+      "seat_id": "seat_02",
+      "source_image": "data/raw/MTF_face_recognition/val/Kangana Ranaut/Kangana Ranaut_0.jpg",
+      "bbox": {
+        "x1": 588,
+        "y1": 389,
+        "x2": 657,
+        "y2": 478
+      }
+    },
+    {
+      "identity_id": "Ji Chang Wook",
+      "seat_id": "seat_03",
+      "source_image": "data/raw/MTF_face_recognition/val/Ji Chang Wook/Ji Chang Wook_0.jpg",
+      "bbox": {
+        "x1": 966,
+        "y1": 368,
+        "x2": 1042,
+        "y2": 467
+      }
+    },
+    {
+      "identity_id": "Ahn Hyo Seop",
+      "seat_id": "seat_04",
+      "source_image": "data/raw/MTF_face_recognition/val/Ahn Hyo Seop/Ahn Hyo Seop_0.jpg",
+      "bbox": {
+        "x1": 397,
+        "y1": 291,
+        "x2": 455,
+        "y2": 358
+      }
+    },
+    {
+      "identity_id": "Emma Watson",
+      "seat_id": "seat_05",
+      "source_image": "data/raw/MTF_face_recognition/val/Emma Watson/Emma Watson_5.jpg",
+      "bbox": {
+        "x1": 767,
+        "y1": 290,
+        "x2": 817,
+        "y2": 358
+      }
+    },
+    {
+      "identity_id": "Pooja Hegde",
+      "seat_id": "seat_06",
+      "source_image": "data/raw/MTF_face_recognition/val/Pooja Hegde/Pooja Hegde_0.jpg",
+      "bbox": {
+        "x1": 1147,
+        "y1": 286,
+        "x2": 1203,
+        "y2": 359
+      }
+    },
+    {
+      "identity_id": "Angelina Jolie",
+      "seat_id": "seat_07",
+      "source_image": "data/raw/MTF_face_recognition/val/Angelina Jolie/Angelina Jolie_4.jpg",
+      "bbox": {
+        "x1": 550,
+        "y1": 247,
+        "x2": 594,
+        "y2": 290
+      }
+    },
+    {
+      "identity_id": "Vishal Veeru Devgan",
+      "seat_id": "seat_08",
+      "source_image": "data/raw/MTF_face_recognition/val/Vishal Veeru Devgan/Vishal Veeru Devgan_0.jpg",
+      "bbox": {
+        "x1": 912,
+        "y1": 234,
+        "x2": 954,
+        "y2": 286
+      }
+    }
+  ],
+  "mask": "templates/classroom_02_jpeg_faces_approved.json",
+  "mask_sha256": "34ddba8ea9c152014e1112b740a4571e4befb5cf4377cc07253404f87a5fc10c",
+  "template_sha256": "880d40b1c555fe66109eb39902b97e416a36c18435f0d98445dbdb7cd5be2459"
+}

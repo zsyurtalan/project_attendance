@@ -1,0 +1,102 @@
+{
+  "image_name": "val_08_classroom_04.png",
+  "image_size": {
+    "width": 1344,
+    "height": 756
+  },
+  "bbox_format": "xyxy; x1, y1 inclusive; x2, y2 exclusive",
+  "person_count": 8,
+  "people": [
+    {
+      "identity_id": "Yami Gautam",
+      "seat_id": "seat_01",
+      "source_image": "data/raw/MTF_face_recognition/val/Yami Gautam/Yami Gautam_0.jpg",
+      "bbox": {
+        "x1": 196,
+        "y1": 394,
+        "x2": 275,
+        "y2": 477
+      }
+    },
+    {
+      "identity_id": "Steven R. McQueen",
+      "seat_id": "seat_02",
+      "source_image": "data/raw/MTF_face_recognition/val/Steven R. McQueen/Steven R. McQueen_0.jpg",
+      "bbox": {
+        "x1": 401,
+        "y1": 302,
+        "x2": 449,
+        "y2": 368
+      }
+    },
+    {
+      "identity_id": "Jeong Bo Seok",
+      "seat_id": "seat_03",
+      "source_image": "data/raw/MTF_face_recognition/val/Jeong Bo Seok/Jeong Bo Seok_0.jpg",
+      "bbox": {
+        "x1": 765,
+        "y1": 294,
+        "x2": 817,
+        "y2": 361
+      }
+    },
+    {
+      "identity_id": "Ruby Dee",
+      "seat_id": "seat_04",
+      "source_image": "data/raw/MTF_face_recognition/val/Ruby Dee/Ruby Dee_0.jpg",
+      "bbox": {
+        "x1": 1146,
+        "y1": 290,
+        "x2": 1201,
+        "y2": 361
+      }
+    },
+    {
+      "identity_id": "Jet Li",
+      "seat_id": "seat_05",
+      "source_image": "data/raw/MTF_face_recognition/val/Jet Li/Jet Li_0.jpg",
+      "bbox": {
+        "x1": 103,
+        "y1": 270,
+        "x2": 148,
+        "y2": 317
+      }
+    },
+    {
+      "identity_id": "Viola Davis",
+      "seat_id": "seat_06",
+      "source_image": "data/raw/MTF_face_recognition/val/Viola Davis/Viola Davis_0.jpg",
+      "bbox": {
+        "x1": 554,
+        "y1": 238,
+        "x2": 595,
+        "y2": 291
+      }
+    },
+    {
+      "identity_id": "Emma Watson",
+      "seat_id": "seat_07",
+      "source_image": "data/raw/MTF_face_recognition/val/Emma Watson/Emma Watson_1.jpg",
+      "bbox": {
+        "x1": 915,
+        "y1": 245,
+        "x2": 957,
+        "y2": 296
+      }
+    },
+    {
+      "identity_id": "Daniel Gillies",
+      "seat_id": "seat_08",
+      "source_image": "data/raw/MTF_face_recognition/val/Daniel Gillies/Daniel Gillies_0.jpg",
+      "bbox": {
+        "x1": 691,
+        "y1": 237,
+        "x2": 720,
+        "y2": 277
+      }
+    }
+  ],
+  "mask": "templates/classroom_04_jpeg_faces_approved.json",
+  "mask_sha256": "e69e519399a48b0530281e6fd12a1b051b5c0f16a718d0f8539842c141ea765f",
+  "template_sha256": "ea3dc991a21b0a207c4ffb0418ca5f37fcc57abf9096912eef114d5edec632ee"
+}

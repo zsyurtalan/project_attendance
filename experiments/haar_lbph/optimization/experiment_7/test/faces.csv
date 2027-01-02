@@ -1,0 +1,665 @@
+﻿image,seat_id,true_identity,predicted_identity,lbph_distance,iou,result,detection_id,neighbors,gt_box,det_box,in_gallery,error,decision_score
+classroom_09_composite_02.png,seat_01,Hema Malini,Tamannaah Bhatia,55.54263504610733,0.5222618575769586,wrong,1,106,"[308, 1009, 367, 1076]","[289, 997, 376, 1084]",True,,56.75680562558379
+classroom_09_composite_02.png,seat_02,Christopher Lloyd,Hugh Jackman,62.28981346692197,0.7316011032080127,wrong,3,46,"[614, 982, 677, 1062]","[604, 979, 687, 1062]",True,,63.33188839432563
+classroom_09_composite_02.png,seat_03,Taraji Henson,Tamannaah Bhatia,52.11507449440002,0.6276482243560433,wrong,4,121,"[909, 974, 967, 1045]","[895, 967, 976, 1048]",True,,53.3537936243167
+classroom_09_composite_02.png,seat_04,Liu Xiaoqing,Julia Roberts,54.571866412151074,0.6505367729530523,wrong,6,82,"[1181, 977, 1239, 1047]","[1168, 973, 1247, 1052]",True,,56.57975052806398
+classroom_09_composite_02.png,seat_05,Salman Khan,Hugh Jackman,58.42872168150274,0.6668214893946431,wrong,5,30,"[1462, 966, 1521, 1040]","[1449, 959, 1529, 1039]",True,,60.263706893540586
+classroom_09_composite_02.png,seat_06,Park Bo-gum,Anushka Sharma,53.966275586505475,0.6872421453506823,wrong,7,42,"[1733, 974, 1794, 1046]","[1723, 966, 1802, 1045]",True,,55.83551412639523
+classroom_09_composite_02.png,seat_07,Rachel McAdams,Angelina Jolie,56.72930277588087,0.5412414965986394,wrong,2,101,"[2034, 998, 2091, 1065]","[2018, 984, 2102, 1068]",True,,58.59277874378183
+classroom_09_composite_02.png,seat_08,Jung Hae-in,Jung Hae-in,58.08167727002228,0.6502158003377745,correct,8,51,"[239, 858, 294, 921]","[231, 849, 304, 922]",True,,60.12230407489335
+classroom_09_composite_02.png,seat_09,Song Ok-sook,Kim Go-eun,51.97796064573768,0.6953271028037383,wrong,10,113,"[493, 848, 547, 911]","[483, 841, 552, 910]",True,,53.85665893708805
+classroom_09_composite_02.png,seat_10,Lee Young-ae,Oprah Winfrey,59.68729794731631,0.7652107572000763,wrong,9,50,"[744, 834, 803, 903]","[736, 830, 808, 902]",True,,61.00930464337907
+classroom_09_composite_02.png,seat_11,Katrina Kaif,Angelina Jolie,58.19827946381071,0.48828125,wrong,13,93,"[985, 847, 1025, 897]","[974, 838, 1038, 902]",True,,62.11976601610234
+classroom_09_composite_02.png,seat_12,Yoo Joon Sang,Kim Hyun-Joong,53.05103852895149,0.6512975560594608,wrong,14,65,"[1211, 831, 1258, 886]","[1200, 824, 1263, 887]",True,,56.54511808225129
+classroom_09_composite_02.png,seat_13,Sunny Leone,Liu Wen,49.85976190044755,0.653050255307713,wrong,16,109,"[1437, 835, 1482, 889]","[1426, 829, 1487, 890]",True,,49.90839270443396
+classroom_09_composite_02.png,seat_14,Angelababy,Anne Hathaway,52.40110697726553,0.658168574401665,wrong,15,95,"[1679, 837, 1725, 892]","[1670, 833, 1732, 895]",True,,53.727046103595114
+classroom_09_composite_02.png,seat_15,Forest Whitaker,Forest Whitaker,56.790571775244736,0.7435465768799102,correct,18,6,"[1919, 841, 1969, 898]","[1915, 836, 1973, 894]",True,,63.894028865874816
+classroom_09_composite_02.png,seat_16,Choi Ji-woo,Choi Ji-woo,51.370938188116384,0.711662075298439,correct,12,66,"[2184, 860, 2234, 922]","[2174, 858, 2240, 924]",True,,52.0447134174031
+classroom_09_composite_02.png,seat_17,Morgan Freeman,Morgan Freeman,56.395972650186124,0.7119382300534548,correct,11,54,"[2426, 851, 2484, 918]","[2420, 844, 2489, 913]",True,,57.56668981272921
+classroom_09_composite_02.png,seat_18,Yoon Yeo-jeong,Julia Roberts,60.52025772320832,0.49107142857142855,wrong,19,83,"[449, 742, 484, 786]","[436, 732, 492, 788]",True,,60.792320469818556
+classroom_09_composite_02.png,seat_19,Harrison Ford,Harrison Ford,63.65473124658756,0.5483333333333333,correct,17,46,"[653, 727, 695, 774]","[647, 716, 707, 776]",True,,65.59171097699912
+classroom_09_composite_02.png,seat_20,Kim Hee-sun,Anne Hathaway,57.45141410806737,0.5427295918367347,wrong,20,60,"[863, 738, 900, 784]","[853, 731, 909, 787]",True,,58.09699542767717
+classroom_09_composite_02.png,seat_21,Ranbir Kapoor,Shahid Kapoor,62.48302356424389,0.5545280612244898,wrong,23,47,"[1047, 726, 1084, 773]","[1038, 718, 1094, 774]",True,,64.23339995007747
+classroom_09_composite_02.png,seat_22,Daniel Radcliffe,Daniel Radcliffe,56.11053500245093,0.5836762688614541,correct,26,50,"[1233, 729, 1270, 775]","[1224, 721, 1278, 775]",True,,57.81732214176336
+classroom_09_composite_02.png,seat_23,Jennifer Connelly,Julia Roberts,53.89917520801251,0.6673691605198454,wrong,27,80,"[1417, 723, 1455, 774]","[1407, 720, 1460, 773]",True,,54.398238635896
+classroom_09_composite_02.png,seat_24,Martin Sheen,Shah Rukh Khan,60.248585959304435,0.6505785123966942,wrong,24,32,"[1608, 734, 1649, 782]","[1602, 727, 1657, 782]",True,,64.17998678698545
+classroom_09_composite_02.png,seat_25,Kirsten Dunst,Anne Hathaway,60.64549748162376,0.545280612244898,wrong,22,50,"[1800, 726, 1838, 771]","[1789, 722, 1845, 778]",True,,62.17262517372217
+classroom_09_composite_02.png,seat_26,Kerry Washington,Katrina Kaif,59.66494310228427,0.5456104252400549,wrong,25,53,"[2003, 738, 2040, 781]","[1994, 730, 2048, 784]",True,,60.05863152599764
+classroom_09_composite_02.png,seat_27,Kim Go-eun,Han Hyo-joo,51.667618556680516,0.6294642857142857,wrong,21,58,"[2203, 738, 2245, 785]","[2194, 733, 2250, 789]",True,,55.50050713934203
+classroom_09_composite_02.png,seat_28,Ayushmann Khurrana,Ian Somerhalder,63.890842561237235,0.5233179067283731,wrong,29,51,"[408, 651, 443, 693]","[398, 643, 451, 696]",True,,64.75838508696546
+classroom_09_composite_02.png,seat_29,Lee Min Ho,Liu Wen,56.24568005822712,0.6297376093294461,wrong,32,31,"[583, 656, 619, 698]","[575, 649, 624, 698]",True,,59.442218318583116
+classroom_09_composite_02.png,seat_30,Clint Eastwood,Sandra Bullock,63.81547257944945,0.5192394748755093,wrong,33,20,"[761, 659, 792, 696]","[750, 652, 797, 699]",True,,65.26166694488214
+classroom_09_composite_02.png,seat_31,Nicole Kidman,Kim Go-eun,55.354942328839044,0.7744904667981591,wrong,42,25,"[927, 651, 958, 689]","[923, 651, 962, 690]",True,,57.39433224106855
+classroom_09_composite_02.png,seat_32,Aamir Khan,Ian Somerhalder,62.370473213744674,0.5888429752066116,wrong,35,34,"[1091, 649, 1121, 687]","[1082, 645, 1126, 689]",True,,63.88593967556201
+classroom_09_composite_02.png,seat_33,Han Hyo-joo,Vidya Balan,54.97996567130025,0.7204515272244356,wrong,43,31,"[1253, 655, 1284, 692]","[1250, 652, 1288, 690]",True,,57.18805291932268
+classroom_09_composite_02.png,seat_34,Tang Wei,Kim Go-eun,51.260548423085524,0.6326530612244898,wrong,38,27,"[1404, 656, 1435, 692]","[1400, 651, 1442, 693]",True,,56.16355888263811
+classroom_09_composite_02.png,seat_35,Jung Yu-mi,Jennifer Lawrence,55.07500317861378,0.5803136830719308,wrong,37,27,"[1570, 654, 1599, 691]","[1562, 649, 1605, 692]",True,,57.61931250605002
+classroom_09_composite_02.png,seat_36,Kang Ha-neul,Kim Soo Hyun,54.883665058490706,0.5604338842975206,wrong,36,21,"[1739, 655, 1770, 690]","[1731, 649, 1775, 693]",True,,59.388633982383816
+classroom_09_composite_02.png,seat_37,Chris Rock,Jennifer Hudson,63.64279125207162,0.48593805624777503,wrong,30,22,"[1909, 654, 1944, 693]","[1901, 643, 1954, 696]",True,,66.35236365202137
+classroom_09_composite_02.png,seat_38,Denzel Washington,Jennifer Hudson,62.24374842260285,0.6068,wrong,31,30,"[2092, 650, 2129, 691]","[2083, 642, 2133, 692]",True,,63.496435267805005
+classroom_09_composite_02.png,seat_39,Keke Palmer,Shraddha Kapoor,56.034383632668586,0.4699181203275187,wrong,28,56,"[2280, 652, 2313, 692]","[2266, 645, 2319, 698]",True,,57.96711707122038
+classroom_09_composite_02.png,seat_40,Andrew Garfield,Shahid Kapoor,58.47928518821838,0.5621653777513385,wrong,40,19,"[682, 593, 709, 628]","[672, 587, 713, 628]",True,,61.88900344862833
+classroom_09_composite_02.png,seat_41,Neha Sharma,Vidya Balan,50.33012817482337,0.6219135802469136,wrong,48,25,"[829, 598, 855, 629]","[823, 595, 859, 631]",True,,52.236574181629784
+classroom_09_composite_02.png,seat_42,Rakul Preet Singh,,,,missed,,,"[971, 594, 1003, 637]",,True,,
+classroom_09_composite_02.png,seat_43,Lee Da-hae,Kim Go-eun,49.715642130074734,0.6579591836734694,wrong,49,29,"[1126, 599, 1152, 630]","[1119, 597, 1154, 632]",True,,55.46820473084648
+classroom_09_composite_02.png,seat_44,Irrfan Khan,Paul Wesley,62.35051968983326,0.591672753834916,wrong,45,19,"[1266, 599, 1293, 629]","[1262, 594, 1299, 631]",True,,63.363542605658246
+classroom_09_composite_02.png,seat_45,Samuel L. Jackson,,,,missed,,,"[1663, 623, 1689, 654]",,True,,
+classroom_09_composite_02.png,seat_46,Disha Patani,Julia Roberts,60.895335071798854,0.6122448979591837,wrong,39,9,"[1542, 596, 1572, 632]","[1536, 592, 1578, 634]",True,,61.186705318892315
+classroom_09_composite_02.png,seat_47,Sean Connery,Kim Soo Hyun,64.58888050090705,0.5775,wrong,41,18,"[1690, 591, 1718, 624]","[1684, 587, 1724, 627]",True,,66.01962098262759
+classroom_09_composite_02.png,seat_48,Akshay Kumar,Sandra Bullock,61.62020823525999,0.5817283950617284,wrong,34,28,"[1838, 595, 1869, 633]","[1829, 588, 1874, 633]",True,,64.63046138781866
+classroom_09_composite_02.png,seat_49,Yami Gautam,Katrina Kaif,55.41404695024312,0.7227979274611399,wrong,44,13,"[1996, 597, 2028, 635]","[1989, 595, 2027, 633]",True,,58.521831985365544
+classroom_09_composite_02.png,seat_50,Saif Ali Khan,Kareena Kapoor,61.925532328385685,0.7669831994156319,wrong,47,10,"[620, 542, 650, 577]","[616, 540, 653, 577]",True,,63.06952443543284
+classroom_09_composite_02.png,seat_51,Angela Lansbury,Natalie Portman,59.83630276197792,0.7741935483870968,wrong,50,26,"[750, 545, 777, 578]","[747, 544, 780, 577]",True,,61.21979218677748
+classroom_09_composite_02.png,seat_52,Gong Hyo-jin,,,,missed,,,"[1135, 554, 1161, 585]",,True,,
+classroom_09_composite_02.png,seat_53,Donald Sutherland,Angela Bassett,55.55297113798024,0.7837837837837838,wrong,53,19,"[1272, 552, 1297, 582]","[1270, 551, 1300, 581]",True,,57.75812117711496
+classroom_09_composite_02.png,seat_54,Ko So-young,Tamannaah Bhatia,56.96947922312441,0.631117604090577,wrong,46,16,"[1405, 596, 1432, 628]","[1398, 593, 1435, 630]",True,,58.653734484698454
+classroom_09_composite_02.png,seat_55,Kim Hye-ja,,,,missed,,,"[1511, 550, 1539, 583]",,True,,
+classroom_09_composite_02.png,seat_56,Lee Seung-gi,Deepika Padukone,56.87598338450984,0.7228699551569506,wrong,51,23,"[1635, 551, 1661, 583]","[1632, 549, 1665, 582]",True,,59.04468759880003
+classroom_09_composite_02.png,seat_57,Im Ye-jin,Emma Watson,65.41435507790833,0.6513671875,wrong,52,18,"[1161, 514, 1184, 543]","[1158, 512, 1190, 544]",True,,66.52218983272319
+classroom_09_composite_02.png,seat_58,Ranveer Singh Bhavnani,,,,missed,,,"[1270, 513, 1293, 542]",,True,,
+classroom_09_composite_02.png,seat_59,Pooja Hegde,,,,missed,,,"[1387, 516, 1414, 555]",,True,,
+classroom_10_composite_01.png,seat_01,Hema Malini,Julia Roberts,50.284576773488936,0.7493056394155295,wrong,1,91,"[296, 995, 369, 1080]","[284, 990, 375, 1081]",True,,53.22525997558707
+classroom_10_composite_01.png,seat_02,Salman Khan,Taapsee Pannu,60.00729557099749,0.5645756457564576,wrong,5,52,"[619, 983, 670, 1059]","[603, 976, 685, 1058]",True,,60.56443048440621
+classroom_10_composite_01.png,seat_03,Liu Xiaoqing,Kareena Kapoor,51.00148042431977,0.6633552315334081,wrong,6,103,"[906, 980, 966, 1049]","[894, 971, 973, 1050]",True,,51.640634230825135
+classroom_10_composite_01.png,seat_04,Katrina Kaif,Scarlett Johansson,58.79910818705896,0.6061837712294963,wrong,4,89,"[1181, 977, 1239, 1049]","[1169, 970, 1252, 1053]",True,,60.09028189560774
+classroom_10_composite_01.png,seat_05,Park Bo-gum,Angela Bassett,57.601067090477585,0.6881720430107527,wrong,3,27,"[1458, 961, 1522, 1047]","[1447, 957, 1531, 1041]",True,,59.545345771412165
+classroom_10_composite_01.png,seat_06,Christopher Lloyd,Denzel Washington,63.555164491648554,0.700396510705789,wrong,7,42,"[1732, 976, 1796, 1046]","[1724, 966, 1803, 1045]",True,,65.91543959366292
+classroom_10_composite_01.png,seat_07,Kim Hee-sun,Vidya Balan,51.575808942172934,0.6856252434748734,wrong,2,90,"[2027, 980, 2093, 1062]","[2016, 973, 2103, 1060]",True,,53.96072940838491
+classroom_10_composite_01.png,seat_08,Jung Hae-in,Jung Hae-in,60.70694251136361,0.5988400193330111,correct,13,67,"[245, 847, 287, 907]","[235, 842, 299, 906]",True,,61.45877116590381
+classroom_10_composite_01.png,seat_09,Taraji Henson,Taraji Henson,48.084994160723184,0.7514018691588785,correct,9,95,"[492, 840, 546, 908]","[484, 838, 553, 907]",True,,50.99822722908857
+classroom_10_composite_01.png,seat_10,Angelababy,Anne Hathaway,52.0167660340735,0.6749311294765841,wrong,10,102,"[748, 837, 797, 897]","[739, 834, 805, 900]",True,,54.424289422581694
+classroom_10_composite_01.png,seat_11,Rachel McAdams,Vidya Balan,56.72945619265809,0.6858611825192802,wrong,15,68,"[984, 833, 1030, 892]","[974, 829, 1036, 891]",True,,57.849587032044305
+classroom_10_composite_01.png,seat_12,Ranbir Kapoor,Kim Soo Hyun,57.5134548607157,0.7105984467793514,wrong,11,57,"[1208, 828, 1259, 892]","[1202, 824, 1267, 889]",True,,60.30548160132838
+classroom_10_composite_01.png,seat_13,Lee Young-ae,Tamannaah Bhatia,56.53538394341569,0.701195219123506,wrong,17,69,"[1437, 829, 1481, 890]","[1427, 828, 1488, 889]",True,,57.38173705718142
+classroom_10_composite_01.png,seat_14,Jung Yu-mi,Priyanka Chopra Jonas,53.51587667953521,0.7100591715976331,wrong,12,54,"[1675, 830, 1725, 890]","[1666, 825, 1731, 890]",True,,58.947570794196956
+classroom_10_composite_01.png,seat_15,Forest Whitaker,Forest Whitaker,50.57792690710008,0.7283980004760772,correct,16,10,"[1915, 831, 1966, 898]","[1912, 829, 1974, 891]",True,,57.39949172816056
+classroom_10_composite_01.png,seat_16,Song Ok-sook,Emma Watson,56.99540695623416,0.5802469135802469,wrong,14,102,"[2181, 865, 2230, 912]","[2171, 853, 2234, 916]",True,,57.68752807788767
+classroom_10_composite_01.png,seat_17,Harrison Ford,Harrison Ford,53.61118065827799,0.6821705426356589,correct,8,44,"[2423, 849, 2483, 918]","[2421, 840, 2496, 915]",True,,59.51309819693453
+classroom_10_composite_01.png,seat_18,Jennifer Connelly,Jun Ji-hyun,53.7602008698635,0.6932223543400713,wrong,19,82,"[443, 733, 487, 786]","[433, 728, 491, 786]",True,,55.43559996936705
+classroom_10_composite_01.png,seat_19,Morgan Freeman,Jackie Chan,65.77012047651077,0.5963648834019204,wrong,28,25,"[658, 726, 695, 773]","[650, 720, 704, 774]",True,,67.64737812365632
+classroom_10_composite_01.png,seat_20,Yoon Yeo-jeong,Tamannaah Bhatia,61.231516242806364,0.5372460496613995,wrong,22,41,"[864, 721, 898, 789]","[853, 722, 909, 778]",True,,63.34070210398725
+classroom_10_composite_01.png,seat_21,Daniel Radcliffe,Gwyneth Paltrow,60.32717671685749,0.6202124235597039,wrong,25,52,"[1045, 723, 1086, 772]","[1037, 715, 1092, 770]",True,,61.12008854218683
+classroom_10_composite_01.png,seat_22,Yoo Joon Sang,Daniel Radcliffe,57.49550283612641,0.6815600151457781,wrong,30,42,"[1234, 726, 1274, 772]","[1226, 720, 1277, 771]",True,,58.38981443466637
+classroom_10_composite_01.png,seat_23,Sunny Leone,Jessica Chastain,60.620340444220545,0.4430727023319616,wrong,27,71,"[1418, 728, 1452, 766]","[1407, 718, 1461, 772]",True,,61.21576272614603
+classroom_10_composite_01.png,seat_24,Martin Sheen,Jackie Chan,64.792292325848,0.6646848989298454,wrong,20,38,"[1607, 730, 1650, 782]","[1601, 724, 1659, 782]",True,,65.77698968815677
+classroom_10_composite_01.png,seat_25,Kirsten Dunst,Gwyneth Paltrow,56.2914782300731,0.6364229765013055,wrong,23,69,"[1797, 724, 1836, 775]","[1789, 719, 1844, 774]",True,,57.36881713687112
+classroom_10_composite_01.png,seat_26,Kerry Washington,Katrina Kaif,54.96835970655271,0.6819960861056752,wrong,24,54,"[2004, 732, 2045, 784]","[1993, 728, 2048, 783]",True,,56.15537648691012
+classroom_10_composite_01.png,seat_27,Keke Palmer,Gabrielle Union,54.37975180454265,0.6139933365064255,wrong,18,59,"[2205, 725, 2248, 799]","[2193, 731, 2253, 791]",True,,56.607296967323855
+classroom_10_composite_01.png,seat_28,Chris Rock,,,,missed,,,"[423, 652, 444, 687]",,True,,
+classroom_10_composite_01.png,seat_29,Ayushmann Khurrana,Shahid Kapoor,58.837431123781066,0.5748760330578513,wrong,26,47,"[580, 653, 617, 700]","[570, 646, 625, 701]",True,,64.9444980452624
+classroom_10_composite_01.png,seat_30,Lee Min Ho,Taapsee Pannu,58.114526981099644,0.6334860474802165,wrong,33,39,"[755, 660, 794, 699]","[749, 652, 798, 701]",True,,59.791398669289244
+classroom_10_composite_01.png,seat_31,Han Hyo-joo,Vidya Balan,55.14206424765269,0.6547960941987364,wrong,40,21,"[928, 652, 958, 692]","[923, 649, 964, 690]",True,,57.50101025275659
+classroom_10_composite_01.png,seat_32,Kang Ha-neul,Jung Hae-in,60.270811418436175,0.6781663516068053,wrong,36,29,"[1088, 650, 1123, 691]","[1081, 645, 1127, 691]",True,,63.43061377384771
+classroom_10_composite_01.png,seat_33,Yami Gautam,Katrina Kaif,63.11424226930305,0.5907012195121951,wrong,32,13,"[1253, 653, 1284, 707]","[1240, 653, 1290, 703]",True,,64.09852986762549
+classroom_10_composite_01.png,seat_34,Nicole Kidman,Sandra Bullock,59.32642962794855,0.6327744726879394,wrong,38,29,"[1407, 652, 1437, 691]","[1399, 650, 1442, 693]",True,,59.98563515604468
+classroom_10_composite_01.png,seat_35,Kim Go-eun,Kim Go-eun,46.56157748969119,0.716875,correct,41,20,"[1569, 657, 1600, 694]","[1562, 655, 1602, 695]",True,,52.345311894320865
+classroom_10_composite_01.png,seat_36,Clint Eastwood,Sandra Bullock,63.66595384183041,0.6871508379888268,wrong,37,27,"[1737, 651, 1770, 693]","[1731, 648, 1775, 692]",True,,64.62821168969181
+classroom_10_composite_01.png,seat_37,Denzel Washington,Viola Davis,62.81696687471816,0.6064690026954178,wrong,31,38,"[1909, 643, 1945, 706]","[1902, 643, 1952, 693]",True,,65.33557585462408
+classroom_10_composite_01.png,seat_38,Aamir Khan,Akshay Kumar,60.352227622950636,0.6126227208976157,wrong,21,53,"[2089, 642, 2128, 709]","[2080, 643, 2136, 699]",True,,62.75828631335158
+classroom_10_composite_01.png,seat_39,Choi Ji-woo,Choi Ji-woo,56.49350631005491,0.5952296190815237,correct,29,46,"[2275, 647, 2313, 691]","[2266, 644, 2319, 697]",True,,58.581315547162596
+classroom_10_composite_01.png,seat_40,Irrfan Khan,Priyanka Chopra Jonas,60.72780643207864,0.5613399728383884,wrong,35,29,"[680, 596, 711, 636]","[674, 591, 721, 638]",True,,62.71272078760895
+classroom_10_composite_01.png,seat_41,Tang Wei,Sandra Bullock,54.64580882553518,0.6135190918472653,wrong,39,21,"[826, 594, 855, 641]","[819, 593, 861, 635]",True,,60.3490688703615
+classroom_10_composite_01.png,seat_42,Neha Sharma,Vidya Balan,50.989518835499595,0.6419753086419753,wrong,44,25,"[979, 602, 1005, 634]","[974, 600, 1010, 636]",True,,52.18656797625875
+classroom_10_composite_01.png,seat_43,Lee Da-hae,Kim Go-eun,49.52772176800061,0.7160493827160493,wrong,45,18,"[1124, 599, 1153, 631]","[1119, 596, 1155, 632]",True,,54.767477563243936
+classroom_10_composite_01.png,seat_44,Andrew Garfield,Daniel Radcliffe,59.18086267551736,0.6185725249424405,wrong,46,17,"[1270, 600, 1296, 634]","[1263, 596, 1298, 631]",True,,60.82471281341869
+classroom_10_composite_01.png,seat_45,Rakul Preet Singh,Kareena Kapoor,64.24426632812737,0.7258883248730964,wrong,47,7,"[1407, 597, 1433, 631]","[1404, 596, 1438, 630]",True,,64.54987872613668
+classroom_10_composite_01.png,seat_46,Sean Connery,,,,missed,,,"[1689, 578, 1717, 637]",,True,,
+classroom_10_composite_01.png,seat_47,Akshay Kumar,Sandra Bullock,55.2273210264169,0.6950732356857523,wrong,43,15,"[1839, 589, 1868, 627]","[1832, 587, 1870, 625]",True,,58.206197666703325
+classroom_10_composite_01.png,seat_48,Disha Patani,Julia Roberts,48.13838990873148,0.682825484764543,wrong,42,24,"[1995, 599, 2024, 633]","[1990, 597, 2028, 635]",True,,51.74930304021973
+classroom_10_composite_01.png,,,Scarlett Johansson,70.29714400770015,,false_detection,34,9,,"[857, 742, 905, 790]",,,72.53333734268494
+classroom_10_composite_01.png,,,Oprah Winfrey,72.27168001610474,,false_detection,48,6,,"[1462, 726, 1490, 754]",,,73.50148958147678
+classroom_11_composite_01.png,seat_01,Rachel McAdams,Jessica Chastain,54.229883437390725,0.6894809950751357,wrong,1,107,"[297, 996, 367, 1079]","[289, 987, 376, 1074]",True,,57.68703584587371
+classroom_11_composite_01.png,seat_02,Salman Khan,Shahid Kapoor,59.88974767911998,0.7449134948096886,wrong,3,11,"[614, 979, 683, 1057]","[609, 974, 694, 1059]",True,,61.150125303508496
+classroom_11_composite_01.png,seat_03,Hema Malini,Vidya Balan,48.53988300503344,0.7042813942384212,wrong,7,122,"[906, 967, 965, 1048]","[895, 965, 972, 1042]",True,,50.09726218354627
+classroom_11_composite_01.png,seat_04,Nicole Kidman,Nicole Kidman,64.12507953139524,0.6394640682095006,correct,5,72,"[1181, 970, 1237, 1048]","[1167, 965, 1247, 1045]",True,,66.9400992719913
+classroom_11_composite_01.png,seat_05,Daniel Sharman,Vidya Balan,59.86951789931507,0.7698815566835872,wrong,6,41,"[1459, 966, 1524, 1047]","[1450, 964, 1529, 1043]",True,,61.455979677369044
+classroom_11_composite_01.png,seat_06,Morgan Freeman,Denzel Washington,60.31383232489341,0.7203842049092849,wrong,8,27,"[1731, 964, 1794, 1049]","[1724, 962, 1801, 1039]",True,,63.495561607494096
+classroom_11_composite_01.png,seat_07,Jung Yu-mi,Song Joong Ki,58.94311450333785,0.6764433875016514,wrong,2,73,"[2028, 981, 2092, 1061]","[2013, 974, 2100, 1061]",True,,61.05881894938349
+classroom_11_composite_01.png,seat_08,Christopher Lloyd,Hugh Jackman,63.65021024410483,0.7522349936143039,wrong,12,32,"[238, 845, 295, 913]","[233, 841, 299, 907]",True,,65.05910084263559
+classroom_11_composite_01.png,seat_09,Kerry Washington,Julia Roberts,60.00015949260994,0.726063829787234,wrong,11,79,"[493, 841, 545, 907]","[489, 838, 555, 904]",True,,61.037382747972494
+classroom_11_composite_01.png,seat_10,Kim Hee-sun,Scarlett Johansson,59.32084314403622,0.6158485856905158,wrong,9,67,"[748, 833, 795, 897]","[737, 827, 806, 896]",True,,59.988343493846095
+classroom_11_composite_01.png,seat_11,Katrina Kaif,Vidya Balan,57.5242808238805,0.6409989594172737,wrong,13,89,"[985, 834, 1029, 890]","[977, 829, 1039, 891]",True,,59.8537407238663
+classroom_11_composite_01.png,seat_12,Lee Seung-gi,,,,missed,,,"[1212, 822, 1255, 889]",,True,,
+classroom_11_composite_01.png,seat_13,Kirsten Dunst,Kim Go-eun,55.23074720458793,0.6883333333333334,wrong,16,75,"[1438, 830, 1480, 889]","[1428, 829, 1488, 889]",True,,56.53695363903734
+classroom_11_composite_01.png,seat_14,Gong Hyo-jin,Kim Go-eun,52.963637154939306,0.7035551991446137,wrong,17,72,"[1676, 831, 1723, 890]","[1666, 827, 1726, 887]",True,,59.19860593901757
+classroom_11_composite_01.png,seat_15,Daniel Radcliffe,Daniel Radcliffe,61.498040766256366,0.6516266919971503,correct,15,7,"[1916, 831, 1965, 897]","[1909, 826, 1970, 887]",True,,63.46404876488281
+classroom_11_composite_01.png,seat_16,Tang Wei,Song Joong Ki,52.70397234096619,0.700794551645857,wrong,10,118,"[2182, 846, 2231, 910]","[2174, 843, 2240, 909]",True,,55.64685629531518
+classroom_11_composite_01.png,seat_17,Yoo Joon Sang,Park Shin Yang,60.827671684466225,0.6167800453514739,wrong,4,19,"[2424, 856, 2492, 920]","[2417, 840, 2501, 924]",True,,64.22992111313603
+classroom_11_composite_01.png,seat_18,Lee Young-ae,Park Min-young,54.69622469063361,0.6492271105826397,wrong,20,79,"[444, 734, 486, 786]","[436, 728, 494, 786]",True,,56.194032411677654
+classroom_11_composite_01.png,seat_19,Akshay Kumar,Shahid Kapoor,62.47459827174822,0.6263376932223543,wrong,21,48,"[650, 723, 693, 772]","[642, 716, 700, 774]",True,,67.25422032765753
+classroom_11_composite_01.png,seat_20,Choi Ji-woo,Gwyneth Paltrow,63.652156111954696,0.5904132231404958,wrong,27,57,"[862, 729, 900, 776]","[852, 724, 907, 779]",True,,64.19372151796475
+classroom_11_composite_01.png,seat_21,Amitabh Bachchan,Jensen Ackles,65.29965755983591,0.5825912094225797,wrong,23,28,"[1046, 727, 1085, 782]","[1037, 721, 1095, 779]",True,,66.58815473877041
+classroom_11_composite_01.png,seat_22,Jackie Chan,Park Shin Yang,67.8996031889213,0.5471938775510204,wrong,25,20,"[1234, 727, 1273, 771]","[1225, 721, 1281, 777]",True,,69.17193739285587
+classroom_11_composite_01.png,seat_23,Jennifer Connelly,Jun Ji-hyun,59.394763782277366,0.6325220647231881,wrong,19,61,"[1412, 720, 1455, 781]","[1403, 716, 1462, 775]",True,,60.824585441168495
+classroom_11_composite_01.png,seat_24,Park Bo-gum,Kim Soo Hyun,65.7940391292932,0.6309633733456448,wrong,24,38,"[1607, 731, 1648, 781]","[1597, 726, 1654, 783]",True,,66.74561475194518
+classroom_11_composite_01.png,seat_25,Kim Go-eun,Gwyneth Paltrow,62.60758817996364,0.6704881656804734,wrong,31,33,"[1798, 725, 1835, 774]","[1786, 722, 1838, 774]",True,,64.93960226079749
+classroom_11_composite_01.png,seat_26,Chris Rock,Sandra Bullock,63.282865439269344,0.6446280991735537,wrong,26,71,"[2005, 732, 2044, 782]","[1994, 727, 2049, 782]",True,,64.16273210984188
+classroom_11_composite_01.png,seat_27,Lee Da-hae,Ko So-young,56.84202948638266,0.615340419419707,wrong,18,100,"[2206, 734, 2248, 785]","[2197, 728, 2256, 787]",True,,59.928269582252774
+classroom_11_composite_01.png,seat_28,Andrew Garfield,Robert De Niro,64.153459501257,0.5325325325325325,wrong,14,26,"[404, 644, 442, 704]","[392, 638, 454, 700]",True,,64.98812676555839
+classroom_11_composite_01.png,seat_29,Aamir Khan,Jackie Chan,65.81988661789555,0.5832402234636872,wrong,22,41,"[579, 643, 615, 707]","[567, 643, 625, 701]",True,,67.30718790188058
+classroom_11_composite_01.png,seat_30,Clint Eastwood,Sandra Bullock,61.10776576372548,0.6391786179921773,wrong,30,48,"[756, 655, 793, 715]","[746, 655, 799, 708]",True,,63.479015941014914
+classroom_11_composite_01.png,seat_31,Rakul Preet Singh,Kim Hyun-Joong,58.24009561059417,0.6031746031746031,wrong,40,13,"[929, 653, 957, 691]","[923, 650, 965, 692]",True,,64.83398349599135
+classroom_11_composite_01.png,seat_32,Martin Sheen,Jackie Chan,67.43307201121618,0.6536312849162011,wrong,38,12,"[1089, 649, 1122, 689]","[1084, 644, 1128, 688]",True,,67.81361102368378
+classroom_11_composite_01.png,seat_33,Denzel Washington,Julia Roberts,57.31704172225843,0.5477990217874611,wrong,36,44,"[1254, 654, 1282, 706]","[1246, 653, 1291, 698]",True,,59.78761910473924
+classroom_11_composite_01.png,seat_34,Disha Patani,Julia Roberts,58.100279873837465,0.4839506172839506,wrong,37,36,"[1408, 654, 1436, 689]","[1399, 649, 1444, 694]",True,,59.830279726007866
+classroom_11_composite_01.png,seat_35,Angelababy,Liu Wen,48.955926008096526,0.5589569160997733,wrong,39,42,"[1570, 659, 1599, 693]","[1564, 655, 1606, 697]",True,,50.51233249940676
+classroom_11_composite_01.png,seat_36,Harrison Ford,Harrison Ford,62.9834212413275,0.5486725663716814,correct,35,20,"[1738, 654, 1769, 693]","[1733, 646, 1779, 692]",True,,66.4353754137732
+classroom_11_composite_01.png,seat_37,Forest Whitaker,Forest Whitaker,62.64306316556284,0.5549315549315549,correct,32,6,"[1911, 642, 1942, 701]","[1900, 643, 1951, 694]",True,,65.009918861431
+classroom_11_composite_01.png,seat_38,Ayushmann Khurrana,Shahid Kapoor,54.81567323649971,0.5963648834019204,wrong,28,68,"[2090, 646, 2127, 693]","[2081, 641, 2135, 695]",True,,62.284907006628224
+classroom_11_composite_01.png,seat_39,Taraji Henson,Tamannaah Bhatia,55.518624304554706,0.5532217871128515,wrong,29,62,"[2276, 648, 2313, 690]","[2267, 642, 2320, 695]",True,,56.719016066552996
+classroom_11_composite_01.png,seat_40,Donald Sutherland,Jackie Chan,66.6501568496022,0.5618821668643733,wrong,33,22,"[680, 587, 709, 637]","[670, 586, 720, 636]",True,,67.11338282785216
+classroom_11_composite_01.png,seat_41,Kim Hye-ja,Kim Go-eun,57.76702050128798,0.6077428780131483,wrong,43,14,"[827, 598, 853, 630]","[820, 594, 857, 631]",True,,60.91936524704493
+classroom_11_composite_01.png,seat_42,Angela Lansbury,Vidya Balan,57.44933205171881,0.6900269541778976,wrong,48,25,"[980, 600, 1004, 633]","[976, 599, 1009, 632]",True,,58.111957893388144
+classroom_11_composite_01.png,seat_43,Neha Sharma,Vidya Balan,52.633021471944545,0.6522491349480969,wrong,46,26,"[1126, 601, 1152, 630]","[1121, 598, 1155, 632]",True,,55.09901531055046
+classroom_11_composite_01.png,seat_44,Sean Connery,Daniel Radcliffe,65.82379119427779,0.5761772853185596,wrong,42,9,"[1269, 597, 1295, 629]","[1262, 593, 1300, 631]",True,,66.55689748753599
+classroom_11_composite_01.png,seat_45,Liu Xiaoqing,Julia Roberts,58.81225280899808,0.596885813148789,wrong,47,23,"[1408, 599, 1431, 629]","[1401, 595, 1435, 629]",True,,59.988786238744524
+classroom_11_composite_01.png,seat_46,Yami Gautam,,,,missed,,,"[1543, 591, 1569, 641]",,True,,
+classroom_11_composite_01.png,seat_47,Robert Downey Jr,,,,missed,,,"[1690, 575, 1715, 637]",,True,,
+classroom_11_composite_01.png,seat_48,Irrfan Khan,Kim Hyun-Joong,59.46393238543612,0.634375,wrong,41,27,"[1838, 592, 1867, 627]","[1833, 587, 1873, 627]",True,,63.00112788598417
+classroom_11_composite_01.png,seat_49,Song Ok-sook,Vidya Balan,54.06430481119519,0.6875,wrong,44,33,"[1996, 599, 2023, 632]","[1990, 596, 2026, 632]",True,,56.23681558359351
+classroom_11_composite_01.png,seat_50,Saif Ali Khan,Lee Dong Wook,66.44047410733856,0.4623073719283632,wrong,34,15,"[622, 543, 652, 580]","[611, 534, 660, 583]",True,,68.02361044951722
+classroom_11_composite_01.png,seat_51,Han Hyo-joo,Natalie Portman,57.510460112615576,0.6391184573002755,wrong,49,21,"[749, 548, 773, 577]","[745, 544, 778, 577]",True,,59.05539632627014
+classroom_11_composite_01.png,seat_52,Sameera Reddy,Angela Bassett,64.94483983543194,0.6078224101479915,wrong,54,12,"[1145, 553, 1168, 580]","[1141, 548, 1171, 578]",True,,65.15792078422716
+classroom_11_composite_01.png,seat_53,Lee Min Ho,Kim Go-eun,52.019147769633435,0.5992865636147443,wrong,56,27,"[1274, 557, 1295, 581]","[1269, 552, 1298, 581]",True,,52.82192489802933
+classroom_11_composite_01.png,seat_54,Ranbir Kapoor,Daniel Radcliffe,63.36951690498361,0.5817901234567902,wrong,45,17,"[1396, 548, 1422, 577]","[1391, 543, 1427, 579]",True,,64.60820745681599
+classroom_11_composite_01.png,seat_55,Park Bo-young,Kim Go-eun,55.61172656761066,0.6242568370986921,wrong,57,23,"[1518, 556, 1539, 581]","[1513, 553, 1542, 582]",True,,59.160599473043135
+classroom_11_composite_01.png,seat_56,Ranveer Singh Bhavnani,Ian Somerhalder,62.62912904488208,0.6182795698924731,wrong,50,14,"[1636, 554, 1659, 588]","[1631, 552, 1663, 584]",True,,64.07406532003421
+classroom_11_composite_01.png,seat_57,Sunny Leone,Esha Gupta,45.73697921323289,0.5833333333333334,wrong,51,24,"[2068, 547, 2089, 572]","[2063, 543, 2093, 573]",True,,49.804915197055834
+classroom_11_composite_01.png,seat_58,Keke Palmer,Angelina Jolie,58.627006449425764,0.5918367346938775,wrong,53,17,"[1162, 512, 1182, 545]","[1156, 511, 1186, 541]",True,,59.774649623111294
+classroom_11_composite_01.png,seat_59,Jung Hae-in,Kim Soo Hyun,66.69475835222482,0.6829268292682927,wrong,55,8,"[1271, 510, 1296, 543]","[1268, 508, 1298, 538]",True,,67.55972709582856
+classroom_11_composite_01.png,seat_60,Kang Ha-neul,Kim Go-eun,56.489141071166195,0.5366666666666666,wrong,52,20,"[1387, 514, 1408, 537]","[1383, 510, 1413, 540]",True,,61.16453512929493
+classroom_11_composite_01.png,seat_61,Yoon Yeo-jeong,Jun Ji-hyun,59.553112856519604,0.6058673469387755,wrong,58,9,"[1507, 512, 1526, 537]","[1501, 510, 1529, 538]",True,,60.58302225849017
+composite_001_near_08p_template_01.png,seat_01,Chris Tucker,Shah Rukh Khan,56.778415424884,0.776505272706656,wrong,1,97,"[206, 428, 313, 558]","[192, 424, 324, 556]",True,,58.387049173980465
+composite_001_near_08p_template_01.png,seat_02,Zhang Ziyi,Liu Wen,50.454707541371114,0.743572997684498,wrong,3,93,"[739, 459, 840, 585]","[726, 454, 855, 583]",True,,52.333704768683674
+composite_001_near_08p_template_01.png,seat_03,Taapsee Pannu,Taapsee Pannu,47.06323915879996,0.7237569060773481,correct,2,96,"[1380, 449, 1479, 585]","[1369, 448, 1501, 580]",True,,47.72796393289844
+composite_001_near_08p_template_01.png,seat_04,Daniel Gillies,Taraji Henson,55.07226941862177,0.7006920415224913,wrong,5,59,"[425, 287, 506, 377]","[414, 278, 516, 380]",True,,56.364569500380156
+composite_001_near_08p_template_01.png,seat_05,Anupam Kher,Shah Rukh Khan,51.77392935330808,0.6332278224170116,wrong,4,72,"[825, 285, 908, 379]","[813, 270, 924, 381]",True,,57.204536775269645
+composite_001_near_08p_template_01.png,seat_06,Charlize Theron,Charlize Theron,53.793764915487735,0.7721196040412287,correct,6,105,"[1249, 290, 1327, 392]","[1233, 290, 1330, 387]",True,,54.09481201111893
+composite_001_near_08p_template_01.png,seat_07,Dustin Hoffman,Yoo Joon Sang,62.59072810739653,0.5646895594866459,wrong,7,52,"[576, 176, 642, 250]","[559, 160, 652, 253]",True,,64.77306471415851
+composite_001_near_08p_template_01.png,seat_08,Queen Latifah,Taraji Henson,46.583143559651965,0.7593850554165177,wrong,9,123,"[1042, 184, 1101, 258]","[1034, 182, 1108, 256]",True,,48.18138909128791
+composite_001_near_08p_template_01.png,,,Ranbir Kapoor,73.02144591027229,,false_detection,8,6,,"[823, 357, 911, 445]",,,74.16664854581248
+composite_002_near_08p_template_01.png,seat_01,Kirk Douglas,Kirk Douglas,56.83550304758871,0.7228861889412348,correct,2,75,"[202, 428, 315, 562]","[182, 417, 322, 557]",True,,59.821719541004576
+composite_002_near_08p_template_01.png,seat_02,Emma Watson,Scarlett Johansson,50.59983238805165,0.7381964388282596,wrong,3,95,"[738, 459, 840, 590]","[724, 455, 854, 585]",True,,53.0827755903476
+composite_002_near_08p_template_01.png,seat_03,Fan Bingbing,Scarlett Johansson,49.79308606571991,0.7534832251898798,wrong,1,79,"[1380, 449, 1487, 589]","[1362, 449, 1503, 590]",True,,50.92249427999345
+composite_002_near_08p_template_01.png,seat_04,Choi Soo Jong,Lee Byung-hun,51.5319471461123,0.7058131555729831,wrong,7,66,"[426, 287, 506, 377]","[415, 277, 516, 378]",True,,53.52617265781996
+composite_002_near_08p_template_01.png,seat_05,Chun Ho Jin,Deepika Padukone,59.108027786444126,0.6447933884297521,wrong,5,45,"[825, 285, 908, 379]","[813, 274, 923, 384]",True,,62.46108134907487
+composite_002_near_08p_template_01.png,seat_06,Kim Yoon-jin,Vidya Balan,49.22420479901322,0.6303501945525292,wrong,6,95,"[1255, 290, 1327, 390]","[1235, 283, 1341, 389]",True,,50.60601276783552
+composite_002_near_08p_template_01.png,seat_07,Jet Li,Lee Byung-hun,58.80169282210751,0.6076560801835527,wrong,8,43,"[574, 176, 642, 250]","[561, 160, 652, 251]",True,,61.010186664343685
+composite_002_near_08p_template_01.png,seat_08,Kim Yoo-jung,Liu Wen,56.737492318988124,0.7065996037189453,wrong,9,84,"[1041, 184, 1102, 260]","[1027, 179, 1108, 260]",True,,58.4213933329558
+composite_002_near_08p_template_01.png,,,Yoo Joon Sang,72.54043086785683,,false_detection,4,8,,"[1379, 551, 1491, 663]",,,74.11516574441428
+composite_003_near_08p_template_02.png,seat_01,Billy Dee Williams,Billy Dee Williams,49.6890479630441,0.7827372949717666,correct,2,111,"[201, 386, 272, 471]","[193, 383, 278, 468]",True,,52.677250174257836
+composite_003_near_08p_template_02.png,seat_02,Deepika Padukone,Deepika Padukone,42.10374489545566,0.7537012113055181,correct,3,134,"[591, 392, 654, 474]","[581, 391, 662, 472]",True,,46.951972862973086
+composite_003_near_08p_template_02.png,seat_03,Sushant Singh Rajput,Kim Soo Hyun,52.664231819890425,0.7042389210019268,wrong,1,94,"[970, 373, 1038, 462]","[959, 369, 1049, 459]",True,,55.153012653638235
+composite_003_near_08p_template_02.png,seat_04,Chris Tucker,Tyler Hoechlin,60.1964210248286,0.7520811654526535,wrong,7,70,"[402, 294, 451, 353]","[394, 291, 456, 353]",True,,60.58094425792134
+composite_003_near_08p_template_02.png,seat_05,Regina King,Vidya Balan,54.00662801432106,0.6740170031880978,wrong,8,90,"[771, 293, 814, 353]","[760, 291, 821, 352]",True,,55.929466617715285
+composite_003_near_08p_template_02.png,seat_06,Tommy Lee Jones,Chris Hemsworth,57.4262429738436,0.7390996936130096,wrong,6,57,"[1150, 288, 1199, 355]","[1141, 288, 1205, 352]",True,,58.70888812443667
+composite_003_near_08p_template_02.png,seat_07,Park Hyung Sik,,,,missed,,,"[554, 254, 589, 286]",,True,,
+composite_003_near_08p_template_02.png,seat_08,Halle Berry,Halle Berry,49.2985204104353,0.5895336418654326,correct,9,69,"[914, 237, 950, 283]","[906, 234, 959, 287]",True,,49.977580653213884
+composite_003_near_08p_template_02.png,,,Lee Seung-gi,73.1498418096891,,false_detection,4,6,,"[537, 228, 615, 306]",,,73.64140588041074
+composite_003_near_08p_template_02.png,,,Ian McKellen,72.12334015927001,,false_detection,5,8,,"[846, 560, 918, 632]",,,74.33101160879387
+composite_004_near_08p_template_02.png,seat_01,Al Pacino,Al Pacino,57.92802703041805,0.7263993726105283,correct,1,56,"[197, 383, 275, 478]","[186, 377, 287, 478]",True,,58.484009492598624
+composite_004_near_08p_template_02.png,seat_02,Anushka Sharma,Anne Hathaway,48.379743351231056,0.7393223419446969,wrong,3,95,"[589, 390, 656, 477]","[579, 388, 666, 475]",True,,49.58552946620963
+composite_004_near_08p_template_02.png,seat_03,Donnie Yen,Donnie Yen,55.27320937279738,0.7414829659318637,correct,2,94,"[967, 369, 1041, 466]","[957, 367, 1049, 459]",True,,58.05396269397619
+composite_004_near_08p_template_02.png,seat_04,Hugh Jackman,Hugh Jackman,64.7675526878549,0.5547934766041762,correct,4,38,"[398, 292, 454, 357]","[383, 285, 464, 366]",True,,65.02643988180978
+composite_004_near_08p_template_02.png,seat_05,Gwyneth Paltrow,Liu Wen,51.41757694898193,0.7392072708911891,wrong,8,111,"[768, 291, 816, 357]","[760, 293, 821, 354]",True,,52.93911296573228
+composite_004_near_08p_template_02.png,seat_06,Lee Sung Min,Daniel Radcliffe,55.40486852369932,0.728238659583163,wrong,6,44,"[1148, 287, 1202, 358]","[1139, 285, 1207, 353]",True,,56.205555640941206
+composite_004_near_08p_template_02.png,seat_07,Gong Yoo,,,,missed,,,"[551, 248, 593, 289]",,True,,
+composite_004_near_08p_template_02.png,seat_08,Sanaa Lathan,Amy Adams,54.53456231650257,0.6377551020408163,wrong,9,45,"[913, 235, 953, 285]","[905, 230, 961, 286]",True,,56.82829623295371
+composite_004_near_08p_template_02.png,,,Ian McKellen,72.89088504656083,,false_detection,5,7,,"[845, 559, 918, 632]",,,74.60608260342394
+composite_004_near_08p_template_02.png,,,Lee Min Ho,64.79079184727944,,false_detection,7,30,,"[538, 234, 604, 300]",,,65.41970005061646
+composite_005_near_08p_template_03.png,seat_01,Chris Hemsworth,Ian Somerhalder,50.91698039373664,0.8406246274883776,wrong,1,75,"[195, 382, 277, 478]","[194, 381, 281, 468]",True,,54.8248086338559
+composite_005_near_08p_template_03.png,seat_02,Angelina Jolie,Angelina Jolie,45.26457188435411,0.7612127286394388,correct,4,96,"[401, 303, 450, 368]","[394, 303, 456, 365]",True,,46.30127218734958
+composite_005_near_08p_template_03.png,seat_03,Julia Roberts,Vidya Balan,51.52553191162788,0.6638110673767076,wrong,2,86,"[767, 294, 814, 357]","[758, 290, 823, 355]",True,,53.40000099737241
+composite_005_near_08p_template_03.png,seat_04,Wesley Snipes,Will Smith,60.982844154756805,0.7068237386085797,wrong,3,38,"[1147, 288, 1200, 358]","[1137, 285, 1200, 348]",True,,62.09754989011399
+composite_005_near_08p_template_03.png,seat_05,Lee Byung-hun,Lee Seung-gi,60.513762999895135,0.5553719008264463,wrong,7,22,"[104, 274, 146, 314]","[95, 264, 150, 319]",True,,61.97183024405566
+composite_005_near_08p_template_03.png,seat_06,Stephen Amell,Jennifer Hudson,60.782671802509306,0.6572823901177822,wrong,5,55,"[552, 238, 596, 290]","[543, 231, 602, 290]",True,,62.230307812457426
+composite_005_near_08p_template_03.png,seat_07,Song Joong Ki,Scarlett Johansson,57.35466519536577,0.5850178359096314,wrong,6,62,"[915, 246, 956, 294]","[906, 238, 964, 296]",True,,59.39852857680776
+composite_005_near_08p_template_03.png,seat_08,Amy Adams,Vidya Balan,54.162021615288594,0.6471652593486128,wrong,8,27,"[690, 236, 719, 275]","[684, 233, 724, 273]",True,,58.597108199993386
+composite_006_near_08p_template_04.png,seat_01,Chris Pratt,Chris Pratt,61.30101829129009,0.77,correct,1,16,"[197, 395, 274, 476]","[189, 386, 279, 476]",True,,62.06650758602647
+composite_006_near_08p_template_04.png,seat_02,Kim Hae-sook,Liu Wen,52.19318278876088,0.6852035749751738,wrong,4,90,"[402, 303, 448, 367]","[393, 301, 455, 363]",True,,54.06290588547489
+composite_006_near_08p_template_04.png,seat_03,James McAvoy,Tyler Hoechlin,56.60113003312803,0.6879715934309809,wrong,3,47,"[766, 295, 816, 360]","[760, 291, 826, 357]",True,,59.03819728374285
+composite_006_near_08p_template_04.png,seat_04,Michael Jordan,Shah Rukh Khan,57.476466815475774,0.6235294117647059,wrong,2,44,"[1147, 291, 1200, 360]","[1138, 283, 1207, 352]",True,,61.57165739032911
+composite_006_near_08p_template_04.png,seat_05,Ian Somerhalder,Ian Somerhalder,60.1435974160255,0.5955678670360111,correct,6,19,"[104, 271, 147, 316]","[98, 260, 155, 317]",True,,61.47536817551586
+composite_006_near_08p_template_04.png,seat_06,Patrick Stewart,Sandra Bullock,56.71587722882108,0.5945861854387057,wrong,7,58,"[555, 239, 594, 290]","[547, 232, 603, 288]",True,,60.47678978703885
+composite_006_near_08p_template_04.png,seat_07,Park Shin Yang,Park Shin Yang,56.89380141249742,0.6032625423207141,correct,5,55,"[916, 246, 956, 295]","[906, 240, 963, 297]",True,,59.1399160281326
+composite_006_near_08p_template_04.png,seat_08,Tika Sumpter,Deepika Padukone,50.22468620491,0.6791298436437797,wrong,8,21,"[692, 238, 719, 276]","[686, 237, 724, 275]",True,,53.69937304061214
+composite_007_near_08p_template_04_test.png,seat_01,Shah Rukh Khan,Laurence Fishburne,56.70671098096305,0.7874005807347557,wrong,1,20,"[197, 395, 274, 476]","[189, 387, 278, 476]",True,,60.440421759315974
+composite_007_near_08p_template_04_test.png,seat_02,Cameron Diaz,Gwyneth Paltrow,54.46097967955687,0.6852035749751738,wrong,5,101,"[402, 303, 448, 367]","[393, 301, 455, 363]",True,,56.68729089715461
+composite_007_near_08p_template_04_test.png,seat_03,Shahid Kapoor,Julia Roberts,53.75129318443014,0.730098916627414,wrong,2,75,"[766, 295, 816, 360]","[758, 293, 822, 357]",True,,54.93195488337084
+composite_007_near_08p_template_04_test.png,seat_04,Snoop Dogg,Snoop Dogg,58.87890512363081,0.7571428571428571,correct,3,51,"[1147, 291, 1200, 360]","[1142, 290, 1205, 353]",True,,60.28048577020652
+composite_007_near_08p_template_04_test.png,seat_05,Arjun Rampal,Jennifer Hudson,61.57520222942332,0.5558747486354496,wrong,6,32,"[104, 271, 147, 316]","[96, 261, 155, 320]",True,,63.723793468219924
+composite_007_near_08p_template_04_test.png,seat_06,Ji Chang Wook,Song Joong Ki,60.896262061502455,0.5957988542329726,wrong,7,38,"[555, 239, 594, 290]","[546, 232, 601, 287]",True,,62.847482146066625
+composite_007_near_08p_template_04_test.png,seat_07,Chris Pine,Jennifer Hudson,60.801782241377325,0.49382716049382713,wrong,4,47,"[916, 246, 956, 295]","[904, 237, 967, 300]",True,,63.15063068262742
+composite_007_near_08p_template_04_test.png,seat_08,Viola Davis,Angela Bassett,53.10139541303252,0.6196721311475409,wrong,8,12,"[692, 238, 719, 276]","[686, 235, 724, 273]",True,,53.35183481549257
+composite_008_near_15p_template_05.png,seat_01,Robert De Niro,Robert De Niro,51.308706833190556,0.7921746776084408,correct,2,55,"[396, 765, 547, 953]","[383, 763, 564, 944]",True,,52.97519482215777
+composite_008_near_15p_template_05.png,seat_02,Ruby Dee,Oprah Winfrey,52.35045616144857,0.7780108634575763,wrong,3,113,"[1180, 786, 1309, 953]","[1166, 788, 1327, 949]",True,,52.78170279372421
+composite_008_near_15p_template_05.png,seat_03,Hugh Dancy,Tyler Hoechlin,55.62628631946201,0.7140166204986149,wrong,1,72,"[1940, 746, 2084, 925]","[1916, 735, 2106, 925]",True,,57.17210100062034
+composite_008_near_15p_template_05.png,seat_04,Kim Soo Hyun,Gong Yoo,51.015748162864526,0.6435714285714286,wrong,6,69,"[793, 592, 899, 711]","[774, 578, 914, 718]",True,,55.6091630742265
+composite_008_near_15p_template_05.png,seat_05,Jennifer Hudson,Sandra Bullock,54.80566309388652,0.7126702647134413,wrong,7,76,"[1535, 590, 1629, 710]","[1519, 584, 1643, 708]",True,,54.9735944536125
+composite_008_near_15p_template_05.png,seat_06,Shaquille O_Neal,Jensen Ackles,59.31144880563169,0.6879672396552545,wrong,5,52,"[2293, 576, 2405, 715]","[2285, 564, 2426, 705]",True,,59.70552271384806
+composite_008_near_15p_template_05.png,seat_07,Natalie Portman,Song Joong Ki,55.79230791660921,0.7533087103724223,wrong,8,71,"[263, 493, 352, 603]","[250, 489, 364, 603]",True,,59.0002976896809
+composite_008_near_15p_template_05.png,seat_08,Jon Voight,Jon Voight,52.67464878360593,0.8054814972805802,correct,11,22,"[1106, 478, 1189, 580]","[1105, 477, 1197, 569]",True,,54.34717129902447
+composite_008_near_15p_template_05.png,seat_09,Scarlett Johansson,Angela Bassett,45.47617483969081,0.7334379905808477,wrong,10,93,"[1408, 517, 1481, 615]","[1395, 516, 1492, 613]",True,,48.58229919332072
+composite_008_near_15p_template_05.png,seat_10,Oprah Winfrey,Oprah Winfrey,46.4863704368687,0.7367806018112767,correct,9,92,"[1826, 471, 1904, 574]","[1814, 469, 1913, 568]",True,,47.3474088410321
+composite_008_near_15p_template_05.png,seat_11,Paul Wesley,Paul Wesley,60.71342261385763,0.5133333333333333,correct,12,50,"[611, 463, 674, 529]","[598, 449, 688, 539]",True,,66.48747876639113
+composite_008_near_15p_template_05.png,seat_12,Rajkummar Rao,Ian Somerhalder,54.68854605348238,0.7393281502127035,wrong,15,75,"[955, 440, 1027, 518]","[952, 431, 1031, 510]",True,,55.408950809679006
+composite_008_near_15p_template_05.png,seat_13,Anne Hathaway,Anne Hathaway,48.20291317761184,0.715348007138608,correct,14,102,"[1341, 452, 1406, 526]","[1330, 447, 1412, 529]",True,,49.705720532920374
+composite_008_near_15p_template_05.png,seat_14,Joseph Morgan,Chris Hemsworth,56.246097914886334,0.7280919825978869,wrong,16,75,"[1648, 440, 1714, 521]","[1639, 435, 1715, 511]",True,,59.2719042324945
+composite_008_near_15p_template_05.png,seat_15,Steven R. McQueen,Liu Wen,53.39772216059256,0.7239370273955622,wrong,13,97,"[2079, 442, 2152, 524]","[2072, 433, 2161, 522]",True,,56.32585424640103
+composite_008_near_15p_template_05.png,,,William Shatner,70.97984478382435,,false_detection,4,10,,"[1695, 1114, 1844, 1263]",,,72.89609871077144
+composite_009_near_15p_template_05.png,seat_01,Tom Selleck,Robert Redford,57.582321957331395,0.705445354982002,wrong,1,77,"[396, 765, 547, 953]","[384, 752, 580, 948]",True,,57.944185545117755
+composite_009_near_15p_template_05.png,seat_02,Kareena Kapoor,Julia Roberts,49.00900194851107,0.7454325259515571,wrong,3,125,"[1180, 786, 1309, 953]","[1158, 783, 1328, 953]",True,,50.90714863150239
+composite_009_near_15p_template_05.png,seat_03,Steve Martin,Kareena Kapoor,58.727405476389244,0.7371100117246704,wrong,2,82,"[1940, 746, 2084, 925]","[1914, 740, 2101, 927]",True,,59.42312621927645
+composite_009_near_15p_template_05.png,seat_04,Jensen Ackles,Jensen Ackles,52.15381303165462,0.7834841340639735,correct,6,76,"[793, 592, 899, 711]","[786, 584, 910, 708]",True,,54.709084918690856
+composite_009_near_15p_template_05.png,seat_05,Vidya Balan,Vidya Balan,47.560726167552836,0.7518417175331509,correct,7,116,"[1535, 590, 1629, 710]","[1523, 587, 1640, 704]",True,,49.240059557310694
+composite_009_near_15p_template_05.png,seat_06,Jeong Bo Seok,Kim Soo Hyun,58.631248322754146,0.7170220455366824,wrong,5,47,"[2293, 576, 2405, 715]","[2277, 567, 2410, 700]",True,,60.87275667975814
+composite_009_near_15p_template_05.png,seat_07,Octavia Spencer,Octavia Spencer,50.80937379447377,0.7717400280782889,correct,9,63,"[263, 493, 352, 603]","[253, 490, 361, 598]",True,,51.239065291484415
+composite_009_near_15p_template_05.png,seat_08,Michael Fassbender,Harrison Ford,56.428526923938094,0.7406131283682305,wrong,10,84,"[1106, 478, 1189, 580]","[1091, 473, 1197, 579]",True,,56.66893987127498
+composite_009_near_15p_template_05.png,seat_09,Liu Wen,Kim Hyun-Joong,45.88720696761435,0.7097115079784424,wrong,13,90,"[1408, 517, 1481, 615]","[1396, 514, 1491, 609]",True,,50.51368282153704
+composite_009_near_15p_template_05.png,seat_10,Shraddha Kapoor,Julia Roberts,44.89864618597265,0.7635716404627707,wrong,12,121,"[1826, 471, 1904, 574]","[1814, 473, 1913, 572]",True,,46.44496403816703
+composite_009_near_15p_template_05.png,seat_11,Kim Woo Bin,Song Joong Ki,60.66848245374777,0.549346016646849,wrong,14,50,"[611, 463, 674, 529]","[599, 449, 686, 536]",True,,63.223488041042366
+composite_009_near_15p_template_05.png,seat_12,Ryan Reynolds,Angela Bassett,54.863016444428624,0.7733499377334994,wrong,17,106,"[955, 440, 1027, 518]","[948, 436, 1024, 512]",True,,57.579598927541134
+composite_009_near_15p_template_05.png,seat_13,Priyanka Chopra Jonas,Kareena Kapoor,50.72679104629007,0.7905982905982906,wrong,15,111,"[1341, 452, 1406, 526]","[1334, 449, 1412, 527]",True,,53.335321333464286
+composite_009_near_15p_template_05.png,seat_14,Jamie Foxx,Jamie Foxx,53.058521893931854,0.8005671077504726,correct,16,50,"[1648, 440, 1714, 521]","[1644, 439, 1722, 517]",True,,59.04147595578049
+composite_009_near_15p_template_05.png,seat_15,Tyler Hoechlin,Shahid Kapoor,58.27846037925072,0.5986,wrong,11,48,"[2079, 442, 2152, 524]","[2066, 430, 2166, 530]",True,,63.07763504385458
+composite_009_near_15p_template_05.png,,,William Shatner,70.94531685111455,,false_detection,4,9,,"[1694, 1115, 1842, 1263]",,,72.49512958053855
+composite_009_near_15p_template_05.png,,,Park Shin Yang,70.75160836925758,,false_detection,8,6,,"[1175, 964, 1291, 1080]",,,74.94098939489523
+composite_010_near_15p_template_06.png,seat_01,Han Ji-min,Julia Roberts,52.877740745055895,0.7049616833354981,wrong,2,59,"[602, 900, 732, 1071]","[580, 893, 754, 1067]",True,,55.48207137538251
+composite_010_near_15p_template_06.png,seat_02,Chris Evans,Chris Evans,56.141343466647626,0.6030906189636348,correct,1,48,"[1272, 883, 1401, 1050]","[1241, 866, 1430, 1055]",True,,57.81802277628386
+composite_010_near_15p_template_06.png,seat_03,Jennifer Lawrence,Jennifer Lawrence,54.894455878190435,0.5376313241779913,correct,3,54,"[1942, 954, 2068, 1073]","[1921, 919, 2088, 1086]",True,,59.99270191186958
+composite_010_near_15p_template_06.png,seat_04,Angela Bassett,Angela Bassett,58.818079547008736,0.6599971210594501,correct,4,29,"[359, 680, 464, 812]","[338, 667, 482, 811]",True,,59.64257496163526
+composite_010_near_15p_template_06.png,seat_05,Hrithik Roshan,Shah Rukh Khan,62.6295823357715,0.705951302679951,wrong,7,63,"[902, 664, 1008, 789]","[884, 652, 1021, 789]",True,,63.59758735239396
+composite_010_near_15p_template_06.png,seat_06,Gong Li,Scarlett Johansson,55.78354686817655,0.6549334641564972,wrong,8,67,"[1679, 666, 1768, 788]","[1660, 659, 1787, 786]",True,,57.99440131582529
+composite_010_near_15p_template_06.png,seat_07,Ileana D_Cruz,Liu Wen,52.587464070533976,0.665406427221172,wrong,6,88,"[2248, 663, 2344, 795]","[2224, 657, 2362, 795]",True,,53.56796937177853
+composite_010_near_15p_template_06.png,seat_08,William Shatner,Jackie Chan,60.420567894505055,0.7560321715817694,wrong,12,19,"[663, 542, 747, 646]","[660, 538, 758, 636]",True,,61.509128899778545
+composite_010_near_15p_template_06.png,seat_09,Tamannaah Bhatia,Anushka Sharma,50.78614083090565,0.7045340303609129,wrong,11,83,"[1141, 533, 1214, 631]","[1129, 530, 1228, 629]",True,,51.694561200196574
+composite_010_near_15p_template_06.png,seat_10,Logan Lerman,Kim Hyun-Joong,59.45462996650164,0.6525965932696303,wrong,9,69,"[1509, 522, 1586, 626]","[1492, 515, 1601, 624]",True,,60.01902578249307
+composite_010_near_15p_template_06.png,seat_11,Alfre Woodard,Halle Berry,51.954663822247625,0.6639252336448598,wrong,10,61,"[1947, 543, 2021, 643]","[1935, 537, 2037, 639]",True,,52.65145933191305
+composite_010_near_15p_template_06.png,seat_12,Regina Hall,Angela Bassett,43.05125432411307,0.6795108772927627,wrong,16,99,"[941, 448, 1000, 537]","[929, 449, 1010, 530]",True,,44.38801276182043
+composite_010_near_15p_template_06.png,seat_13,Ben Kingsley,Bhanurekha Ganesan,55.88766475758155,0.7326746451433342,wrong,14,81,"[1334, 444, 1399, 527]","[1323, 441, 1407, 525]",True,,56.89587125582367
+composite_010_near_15p_template_06.png,seat_14,Nargis Fakhri,Julia Roberts,45.849054243365444,0.7010600706713781,wrong,15,105,"[1738, 450, 1800, 533]","[1730, 447, 1813, 530]",True,,47.51718291755302
+composite_010_near_15p_template_06.png,seat_15,Cha Eun Woo,Ian McKellen,62.97494839466815,0.7158176943699732,wrong,13,7,"[2136, 445, 2211, 538]","[2126, 439, 2221, 534]",True,,66.2614144007626
+composite_010_near_15p_template_06.png,,,Robert De Niro,67.29928452782664,,false_detection,5,11,,"[1846, 289, 1990, 433]",,,69.00759502676306
+composite_010_near_15p_template_06.png,,,Robert De Niro,66.32892150215508,,false_detection,17,10,,"[1424, 1182, 1485, 1243]",,,68.20296912149739
+composite_010_near_15p_template_06.png,,,Harrison Ford,72.39213843036862,,false_detection,18,7,,"[1262, 1152, 1314, 1204]",,,74.8649347816248
+composite_010_near_15p_template_06.png,,,Katrina Kaif,72.44614353436555,,false_detection,19,6,,"[2118, 532, 2146, 560]",,,73.95133237475947
+composite_011_near_15p_template_06.png,seat_01,Esha Gupta,Julia Roberts,48.53775818275251,0.7428836744169435,wrong,2,100,"[602, 900, 732, 1071]","[588, 897, 751, 1060]",True,,49.03392490885028
+composite_011_near_15p_template_06.png,seat_02,Anthony Hopkins,Chris Hemsworth,57.52766164145923,0.636312618147448,wrong,1,41,"[1272, 883, 1401, 1050]","[1243, 875, 1427, 1059]",True,,61.147602420619044
+composite_011_near_15p_template_06.png,seat_03,Seo Ye-ji,So Ji-sub,55.308159340237495,0.6006248998557924,wrong,3,63,"[1942, 954, 2068, 1073]","[1925, 924, 2083, 1082]",True,,57.65295733578358
+composite_011_near_15p_template_06.png,seat_04,Bhanurekha Ganesan,Bhanurekha Ganesan,53.41297548923227,0.709756864389017,correct,6,65,"[359, 680, 464, 812]","[344, 672, 481, 809]",True,,54.5621132416031
+composite_011_near_15p_template_06.png,seat_05,Cha In Pyo,Song Joong Ki,59.788143912646106,0.6873604762410971,wrong,7,70,"[902, 664, 1008, 789]","[893, 650, 1029, 786]",True,,60.20483210991932
+composite_011_near_15p_template_06.png,seat_06,Emily Blunt,Andrew Garfield,62.05733116581004,0.5461495900608622,wrong,4,81,"[1679, 666, 1768, 788]","[1653, 655, 1794, 796]",True,,63.36785730991858
+composite_011_near_15p_template_06.png,seat_07,Lee Sung-kyung,Halle Berry,56.86611427436543,0.6373924852874604,wrong,5,80,"[2248, 663, 2344, 795]","[2223, 654, 2364, 795]",True,,57.66340575959594
+composite_011_near_15p_template_06.png,seat_08,Kit Harington,Daniel Radcliffe,58.3837759321921,0.6860437184722555,wrong,9,44,"[663, 542, 747, 646]","[645, 533, 756, 644]",True,,59.550558556041175
+composite_011_near_15p_template_06.png,seat_09,Jun Ji-hyun,Liu Wen,51.68313161904952,0.6934114793856103,wrong,12,92,"[1141, 533, 1214, 631]","[1131, 529, 1229, 627]",True,,53.217542630634476
+composite_011_near_15p_template_06.png,seat_10,Michael Douglas,Jensen Ackles,58.82876104212299,0.7110718145200904,wrong,13,48,"[1509, 522, 1586, 626]","[1503, 519, 1600, 616]",True,,60.66538535336409
+composite_011_near_15p_template_06.png,seat_11,Gabrielle Union,Julia Roberts,47.37985402674528,0.6463446589221766,wrong,10,36,"[1947, 543, 2021, 643]","[1928, 538, 2035, 645]",True,,51.18838868595886
+composite_011_near_15p_template_06.png,seat_12,Sandra Bullock,Julia Roberts,49.29311636565282,0.6844960072321832,wrong,16,113,"[941, 448, 1000, 537]","[929, 450, 1006, 527]",True,,50.402593120056174
+composite_011_near_15p_template_06.png,seat_13,Ian McKellen,Ian McKellen,53.72574622590261,0.7326746451433342,correct,14,59,"[1334, 444, 1399, 527]","[1324, 441, 1408, 525]",True,,55.95164691642469
+composite_011_near_15p_template_06.png,seat_14,Hwasa,Liu Wen,53.42736784449234,0.7160986738913446,wrong,15,107,"[1738, 450, 1800, 533]","[1726, 448, 1809, 531]",True,,54.60844517056912
+composite_011_near_15p_template_06.png,seat_15,Nawazuddin Siddiqui,Daniel Radcliffe,65.53206923267751,0.6448779585798816,wrong,11,30,"[2136, 445, 2211, 538]","[2118, 440, 2222, 544]",True,,65.75095627581545
+composite_011_near_15p_template_06.png,,,Robert De Niro,67.22616001613467,,false_detection,8,6,,"[1850, 293, 1984, 427]",,,67.54696067021484
+composite_011_near_15p_template_06.png,,,Robert De Niro,66.32892150215508,,false_detection,17,10,,"[1424, 1182, 1485, 1243]",,,68.20296912149739
+composite_011_near_15p_template_06.png,,,Hugh Jackman,74.1745642133196,,false_detection,18,9,,"[1262, 1151, 1315, 1204]",,,74.3346420177587
+composite_012_near_15p_template_06.png,seat_01,Jessica Chastain,Julia Roberts,52.934795422724946,0.7667409911529885,wrong,3,100,"[602, 900, 732, 1071]","[583, 903, 747, 1067]",True,,54.13582291706794
+composite_012_near_15p_template_06.png,seat_02,Mark Sheppard,Logan Lerman,60.674897787925644,0.6497040259018216,wrong,2,22,"[1272, 883, 1401, 1050]","[1262, 867, 1432, 1037]",True,,63.444986498111454
+composite_012_near_15p_template_06.png,seat_03,Alia Bhatt,Emma Watson,56.51356218021739,0.5009856660763807,wrong,1,49,"[1942, 954, 2068, 1073]","[1918, 915, 2091, 1088]",True,,58.049691533470785
+composite_012_near_15p_template_06.png,seat_04,Lee Mi Sook,Yoo Joon Sang,56.56596316390829,0.6529343179168287,wrong,4,65,"[359, 680, 464, 812]","[338, 666, 480, 808]",True,,60.45249707076033
+composite_012_near_15p_template_06.png,seat_05,Troy Baker,Tyler Hoechlin,57.714064707503525,0.7392832841914266,wrong,6,80,"[902, 664, 1008, 789]","[893, 655, 1025, 787]",True,,59.18285401148096
+composite_012_near_15p_template_06.png,seat_06,Winona Ryder,Cameron Diaz,57.88101113116011,0.5794457896152811,wrong,5,77,"[1679, 666, 1768, 788]","[1656, 651, 1792, 787]",True,,60.25298579048533
+composite_012_near_15p_template_06.png,seat_07,Robin Wright,Halle Berry,52.14348454003161,0.7025614218504966,wrong,8,120,"[2248, 663, 2344, 795]","[2232, 660, 2361, 789]",True,,53.130219625111124
+composite_012_near_15p_template_06.png,seat_08,Will Smith,Will Smith,52.69863469928938,0.7837014470677837,correct,12,23,"[663, 542, 747, 646]","[653, 540, 753, 640]",True,,55.357060303801155
+composite_012_near_15p_template_06.png,seat_09,Kangana Ranaut,Sandra Bullock,53.0298337049639,0.6772977674688315,wrong,11,69,"[1141, 533, 1214, 631]","[1127, 528, 1228, 629]",True,,55.15695430103662
+composite_012_near_15p_template_06.png,seat_10,Michael Caine,Harrison Ford,60.60936738634791,0.7174354243542436,wrong,10,30,"[1509, 522, 1586, 626]","[1491, 520, 1594, 623]",True,,63.6497286206064
+composite_012_near_15p_template_06.png,seat_11,Jo Bo-ah,Anne Hathaway,53.18478488036958,0.6841715976331361,wrong,9,55,"[1947, 543, 2021, 643]","[1934, 541, 2038, 645]",True,,55.37035636887676
+composite_012_near_15p_template_06.png,seat_12,Park Shin-hye,Vidya Balan,47.86123967465984,0.6590425531914894,wrong,15,78,"[941, 448, 1000, 537]","[926, 447, 1011, 532]",True,,50.93144695397143
+composite_012_near_15p_template_06.png,seat_13,Kim Hyun-Joong,Kim Hyun-Joong,40.0848994034817,0.7528221668377071,correct,16,77,"[1334, 444, 1399, 527]","[1327, 442, 1408, 523]",True,,49.87067309856307
+composite_012_near_15p_template_06.png,seat_14,Bae Suzy,Kim Go-eun,49.28189458107569,0.6816840976133012,wrong,14,80,"[1738, 450, 1800, 533]","[1726, 446, 1812, 532]",True,,49.91444174242565
+composite_012_near_15p_template_06.png,seat_15,Eddie Murphy,Michael B. Jordan,58.87903017783282,0.7449508884229114,wrong,13,33,"[2136, 445, 2211, 538]","[2125, 441, 2219, 535]",True,,61.31758420234496
+composite_012_near_15p_template_06.png,,,Robert De Niro,66.62699037821032,,false_detection,7,7,,"[1851, 293, 1983, 425]",,,67.1115881682493
+composite_012_near_15p_template_06.png,,,Robert De Niro,66.32892150215508,,false_detection,17,10,,"[1424, 1182, 1485, 1243]",,,68.20296912149739
+composite_012_near_15p_template_06.png,,,Harrison Ford,74.02980668047678,,false_detection,18,6,,"[1212, 558, 1271, 617]",,,79.44908856072978
+composite_012_near_15p_template_06.png,,,Harrison Ford,72.37191341995629,,false_detection,19,8,,"[1263, 1152, 1314, 1203]",,,74.62938102168877
+composite_013_far_59p_template_09.png,seat_01,Jennifer Connelly,Sandra Bullock,59.886310853835376,0.62838400666389,wrong,1,86,"[296, 994, 367, 1079]","[278, 981, 376, 1079]",True,,62.792020033600345
+composite_013_far_59p_template_09.png,seat_02,Martin Sheen,Jackie Chan,64.14849654213604,0.6804221137186959,wrong,6,37,"[615, 980, 675, 1059]","[609, 975, 686, 1052]",True,,64.27695237947577
+composite_013_far_59p_template_09.png,seat_03,Rachel McAdams,Anne Hathaway,51.78539743550475,0.6853630969200339,wrong,2,81,"[905, 969, 968, 1049]","[892, 963, 975, 1046]",True,,54.03879618371394
+composite_013_far_59p_template_09.png,seat_04,Yoon Yeo-jeong,Jun Ji-hyun,59.38425519279445,0.681907250163292,wrong,7,91,"[1180, 971, 1238, 1049]","[1165, 967, 1241, 1043]",True,,60.192748579541274
+composite_013_far_59p_template_09.png,seat_05,Aamir Khan,Taapsee Pannu,60.43294335582638,0.7616511318242344,wrong,4,40,"[1459, 963, 1525, 1044]","[1447, 960, 1528, 1041]",True,,60.76926143310348
+composite_013_far_59p_template_09.png,seat_06,Harrison Ford,Harrison Ford,53.96102160785628,0.7370151216305062,correct,5,53,"[1737, 971, 1796, 1047]","[1728, 969, 1806, 1047]",True,,57.74972708879275
+composite_013_far_59p_template_09.png,seat_07,Taraji Henson,Taraji Henson,48.774768520898974,0.7265693430656934,correct,3,130,"[2029, 979, 2092, 1060]","[2018, 976, 2100, 1058]",True,,50.06308448605446
+composite_013_far_59p_template_09.png,seat_08,Song Ok-sook,Jennifer Lawrence,61.43113028674871,0.7374301675977654,wrong,10,39,"[238, 847, 294, 915]","[228, 843, 298, 913]",True,,62.97834027884875
+composite_013_far_59p_template_09.png,seat_09,Katrina Kaif,Scarlett Johansson,58.015100783092066,0.7070025788534021,wrong,8,88,"[492, 842, 546, 908]","[484, 838, 555, 909]",True,,58.59123189364917
+composite_013_far_59p_template_09.png,seat_10,Kim Hee-sun,Anne Hathaway,57.150538587877534,0.6570069204152249,wrong,12,79,"[748, 836, 797, 898]","[738, 831, 806, 899]",True,,58.84010309600725
+composite_013_far_59p_template_09.png,seat_11,Angelababy,Liu Wen,49.27475290711047,0.7242676699811879,wrong,16,90,"[983, 836, 1032, 891]","[977, 832, 1038, 893]",True,,51.83584924883871
+composite_013_far_59p_template_09.png,seat_12,Ranbir Kapoor,Daniel Radcliffe,57.53701706383474,0.6719541749283984,wrong,13,55,"[1208, 829, 1258, 891]","[1201, 823, 1268, 890]",True,,60.98979909565509
+composite_013_far_59p_template_09.png,seat_13,Lee Young-ae,Taapsee Pannu,53.86931751331499,0.6882799782962561,wrong,18,80,"[1437, 830, 1480, 891]","[1429, 829, 1489, 889]",True,,54.522942963336305
+composite_013_far_59p_template_09.png,seat_14,Kirsten Dunst,Jo Bo-ah,53.39149425947798,0.7351029252437703,wrong,19,71,"[1677, 831, 1723, 892]","[1668, 830, 1728, 890]",True,,58.51509553578899
+composite_013_far_59p_template_09.png,seat_15,Yoo Joon Sang,Kim Soo Hyun,56.24874452098241,0.682233502538071,wrong,15,37,"[1916, 840, 1964, 898]","[1908, 834, 1970, 896]",True,,58.57475591500714
+composite_013_far_59p_template_09.png,seat_16,Kerry Washington,Anushka Sharma,52.82395199306869,0.6872727272727273,wrong,11,106,"[2181, 847, 2232, 911]","[2174, 842, 2242, 910]",True,,54.574283574170416
+composite_013_far_59p_template_09.png,seat_17,Morgan Freeman,Morgan Freeman,57.482164204657614,0.7434360140583006,correct,14,55,"[2426, 849, 2484, 917]","[2421, 844, 2488, 911]",True,,58.070213566153065
+composite_013_far_59p_template_09.png,seat_18,Liu Xiaoqing,Julia Roberts,55.68677013728549,0.6722206262568228,wrong,20,79,"[442, 734, 487, 786]","[436, 730, 495, 789]",True,,57.989674361832066
+composite_013_far_59p_template_09.png,seat_19,Park Bo-gum,Anushka Sharma,55.162080534977626,0.6315506584251546,wrong,17,42,"[649, 725, 696, 775]","[641, 718, 702, 779]",True,,59.72779531472705
+composite_013_far_59p_template_09.png,seat_20,Han Hyo-joo,Scarlett Johansson,53.97614999030618,0.5954946131243879,wrong,28,55,"[863, 729, 901, 778]","[854, 722, 909, 777]",True,,56.891156336560734
+composite_013_far_59p_template_09.png,seat_21,Ayushmann Khurrana,Shahid Kapoor,57.29059593550244,0.605724838411819,wrong,23,56,"[1044, 725, 1085, 773]","[1035, 717, 1092, 774]",True,,62.72690596345044
+composite_013_far_59p_template_09.png,seat_22,Lee Min Ho,Angela Bassett,55.701768112613,0.6162219101123596,wrong,31,49,"[1235, 727, 1274, 773]","[1226, 719, 1279, 772]",True,,56.86642936475884
+composite_013_far_59p_template_09.png,seat_23,Jung Yu-mi,Kim Go-eun,51.16911885473439,0.6722068328716528,wrong,22,67,"[1415, 721, 1457, 773]","[1406, 717, 1463, 774]",True,,56.88587913731882
+composite_013_far_59p_template_09.png,seat_24,Kang Ha-neul,Song Joong Ki,58.75797030951563,0.625,wrong,25,46,"[1608, 733, 1648, 782]","[1598, 728, 1654, 784]",True,,59.8046946456133
+composite_013_far_59p_template_09.png,seat_25,Nicole Kidman,Sandra Bullock,58.86084749982797,0.6776859504132231,wrong,27,66,"[1796, 725, 1837, 775]","[1788, 722, 1843, 777]",True,,61.05270899558665
+composite_013_far_59p_template_09.png,seat_26,Sunny Leone,Yami Gautam,52.661151688862674,0.6377551020408163,wrong,24,74,"[2004, 733, 2044, 783]","[1996, 730, 2052, 786]",True,,55.061681340752095
+composite_013_far_59p_template_09.png,seat_27,Kim Go-eun,Kim Go-eun,45.83139183533314,0.6932223543400713,correct,21,61,"[2205, 734, 2249, 787]","[2194, 731, 2252, 789]",True,,52.57190862984848
+composite_013_far_59p_template_09.png,seat_28,Andrew Garfield,Ian Somerhalder,59.40975374143524,0.6144770408163265,wrong,26,41,"[402, 650, 443, 697]","[392, 642, 448, 698]",True,,61.78701982048083
+composite_013_far_59p_template_09.png,seat_29,Irrfan Khan,Jackie Chan,65.12364246623889,0.5432098765432098,wrong,30,37,"[579, 650, 615, 694]","[572, 642, 626, 696]",True,,65.92170600873332
+composite_013_far_59p_template_09.png,seat_30,Daniel Radcliffe,Daniel Radcliffe,56.26984600054544,0.6076388888888888,correct,36,20,"[757, 660, 792, 700]","[749, 653, 797, 701]",True,,57.66125355950535
+composite_013_far_59p_template_09.png,seat_31,Angela Lansbury,Gwyneth Paltrow,54.1667740223631,0.7177914110429447,wrong,44,38,"[929, 652, 959, 692]","[925, 651, 965, 691]",True,,55.197493089373665
+composite_013_far_59p_template_09.png,seat_32,Denzel Washington,Daniel Radcliffe,62.02306569832483,0.6886326194398682,wrong,42,8,"[1090, 651, 1124, 692]","[1082, 648, 1123, 689]",True,,64.56595257770975
+composite_013_far_59p_template_09.png,seat_33,Kim Tae-ri,Bae Suzy,52.05892366947528,0.6327744726879394,wrong,39,32,"[1254, 655, 1284, 694]","[1245, 653, 1288, 696]",True,,59.26602406475683
+composite_013_far_59p_template_09.png,seat_34,Neha Sharma,Vidya Balan,52.386778078420434,0.5991735537190083,wrong,38,39,"[1408, 653, 1437, 693]","[1400, 650, 1444, 694]",True,,55.3103828550108
+composite_013_far_59p_template_09.png,seat_35,Yami Gautam,Katrina Kaif,55.81069623061224,0.7404148334380892,wrong,47,17,"[1569, 657, 1601, 696]","[1561, 656, 1600, 695]",True,,57.781285038160014
+composite_013_far_59p_template_09.png,seat_36,Akshay Kumar,Sandra Bullock,61.29591475668224,0.4978298611111111,wrong,35,26,"[1738, 657, 1769, 694]","[1727, 649, 1775, 697]",True,,63.37320130290335
+composite_013_far_59p_template_09.png,seat_37,Ranveer Singh Bhavnani,Kang Ha-neul,67.92511091172607,0.48793388429752066,wrong,29,37,"[1908, 653, 1944, 694]","[1898, 642, 1953, 697]",True,,71.28956194964923
+composite_013_far_59p_template_09.png,seat_38,Robert Duvall,Lee Dong Wook,63.48934602583189,0.6108935564257743,wrong,32,39,"[2089, 650, 2128, 694]","[2082, 641, 2135, 694]",True,,65.91239321397556
+composite_013_far_59p_template_09.png,seat_39,Disha Patani,Tamannaah Bhatia,53.53703526519388,0.5857988165680473,wrong,33,63,"[2277, 648, 2313, 692]","[2268, 644, 2320, 696]",True,,54.0567697438531
+composite_013_far_59p_template_09.png,seat_40,Colton Haynes,Jackie Chan,63.91892218900729,0.6238185255198487,wrong,37,17,"[678, 591, 711, 631]","[674, 586, 720, 632]",True,,65.02132648827963
+composite_013_far_59p_template_09.png,seat_41,Lee Da-hae,Kim Go-eun,47.44076427836097,0.7190332326283988,wrong,48,22,"[827, 597, 855, 632]","[821, 595, 857, 631]",True,,53.28722214911829
+composite_013_far_59p_template_09.png,seat_42,Tang Wei,Kim Go-eun,50.16269899498516,0.6938775510204082,wrong,51,20,"[980, 599, 1005, 633]","[974, 598, 1009, 633]",True,,54.36377671531411
+composite_013_far_59p_template_09.png,seat_43,Kim Hye-ja,Liu Wen,56.341554010782964,0.6875,wrong,50,19,"[1126, 599, 1153, 632]","[1120, 596, 1156, 632]",True,,58.554139754878996
+composite_013_far_59p_template_09.png,seat_44,Lee Seung-gi,Song Joong Ki,55.16175783151647,0.6259040105193951,wrong,45,21,"[1269, 599, 1297, 633]","[1264, 595, 1303, 634]",True,,57.4840797429404
+composite_013_far_59p_template_09.png,seat_45,Shabana Azmi,Angela Bassett,55.92697059689799,0.7352941176470589,wrong,52,26,"[1407, 597, 1432, 631]","[1402, 597, 1436, 631]",True,,56.44656911764205
+composite_013_far_59p_template_09.png,seat_46,Donald Sutherland,Jensen Ackles,61.8105495838708,0.6875,wrong,49,22,"[1542, 598, 1569, 631]","[1538, 596, 1574, 632]",True,,63.27612809351732
+composite_013_far_59p_template_09.png,seat_47,Song Seung Heon,Priyanka Chopra Jonas,59.54348243720113,0.6210588935157644,wrong,41,19,"[1688, 590, 1717, 626]","[1683, 585, 1724, 626]",True,,61.647685768473714
+composite_013_far_59p_template_09.png,seat_48,Lee Jong Suk,Scarlett Johansson,60.700639452651444,0.6292517006802721,wrong,40,14,"[1837, 592, 1867, 629]","[1828, 588, 1870, 630]",True,,62.58503297614637
+composite_013_far_59p_template_09.png,seat_49,Keke Palmer,Angelina Jolie,56.045243750747815,0.7677419354838709,wrong,53,24,"[1995, 598, 2023, 635]","[1989, 599, 2023, 633]",True,,56.44048647428887
+composite_013_far_59p_template_09.png,seat_50,Robert Downey Jr,Hugh Jackman,60.44853253175073,0.5663295657346817,wrong,43,6,"[620, 542, 648, 576]","[615, 536, 656, 577]",True,,64.23317440450832
+composite_013_far_59p_template_09.png,seat_51,Park Min-young,Jung Hae-in,58.91115420516313,0.643598615916955,wrong,54,16,"[748, 546, 772, 577]","[744, 545, 778, 579]",True,,60.38141603118811
+composite_013_far_59p_template_09.png,seat_52,Gong Hyo-jin,Vidya Balan,59.40417238418709,0.691358024691358,wrong,56,24,"[1145, 551, 1169, 582]","[1141, 549, 1171, 579]",True,,59.98071069922679
+composite_013_far_59p_template_09.png,seat_53,Gloria Stuart,Priyanka Chopra Jonas,62.6388017550138,0.6355555555555555,wrong,57,20,"[1274, 555, 1296, 581]","[1270, 552, 1300, 582]",True,,64.53398453468945
+composite_013_far_59p_template_09.png,seat_54,John Abraham,Hugh Jackman,60.876542543269686,0.5470085470085471,wrong,46,17,"[1397, 548, 1423, 580]","[1391, 543, 1430, 582]",True,,62.118624637621174
+composite_013_far_59p_template_09.png,seat_55,Ko So-young,Han Hyo-joo,54.50102965430736,0.6991676575505351,wrong,58,25,"[1518, 556, 1539, 584]","[1512, 555, 1541, 584]",True,,56.37661007554673
+composite_013_far_59p_template_09.png,seat_56,Robert Redford,Kit Harington,59.45759905962419,0.7099391480730223,wrong,55,32,"[1635, 555, 1660, 584]","[1632, 552, 1663, 583]",True,,60.736526591595975
+composite_013_far_59p_template_09.png,seat_57,Im Ye-jin,Emma Watson,67.15731579980154,0.6420927467300832,wrong,59,18,"[1162, 510, 1182, 537]","[1159, 509, 1188, 538]",True,,69.59695703688266
+composite_013_far_59p_template_09.png,seat_58,Govind Arun Ahuja,,,,missed,,,"[1273, 511, 1295, 536]",,True,,
+composite_013_far_59p_template_09.png,seat_59,Vaani KapoorSara Ali Khan,Kim Go-eun,54.49391859974203,0.7857142857142857,wrong,60,12,"[1386, 512, 1408, 540]","[1382, 512, 1410, 540]",True,,59.161120433144866
+composite_013_far_59p_template_09.png,,,Jackie Chan,76.68134885070248,,false_detection,9,9,,"[1175, 941, 1246, 1012]",,,77.28775750259729
+composite_013_far_59p_template_09.png,,,Hugh Jackman,74.52565163261809,,false_detection,34,13,,"[1209, 853, 1261, 905]",,,75.45050231821737
+composite_014_far_59p_template_09.png,seat_01,Kriti Sanon,Liu Wen,52.200427069820854,0.7287767177877068,wrong,1,102,"[296, 994, 367, 1079]","[291, 988, 382, 1079]",True,,56.68463498727567
+composite_014_far_59p_template_09.png,seat_02,Michael Fassbender,Daniel Radcliffe,59.335534233317865,0.6734781983019139,wrong,4,30,"[615, 980, 675, 1059]","[603, 975, 686, 1058]",True,,60.42866881808118
+composite_014_far_59p_template_09.png,seat_03,Kim So-hyun,Jo Bo-ah,56.22831247730879,0.7159090909090909,wrong,3,64,"[905, 969, 968, 1049]","[892, 965, 975, 1048]",True,,59.980144539747904
+composite_014_far_59p_template_09.png,seat_04,Vidya Balan,Angelina Jolie,55.525963914533186,0.7127642143208258,wrong,7,91,"[1180, 971, 1238, 1049]","[1166, 969, 1243, 1046]",True,,56.59983244670146
+composite_014_far_59p_template_09.png,seat_05,Ice Cube,Ice Cube,55.269544392535586,0.5950351982215636,correct,2,11,"[1459, 963, 1525, 1044]","[1449, 949, 1536, 1036]",True,,65.6321392026517
+composite_014_far_59p_template_09.png,seat_06,Jensen Ackles,Jensen Ackles,60.53095473233104,0.6401446654611211,correct,5,47,"[1737, 971, 1796, 1047]","[1730, 963, 1810, 1043]",True,,61.17117963084297
+composite_014_far_59p_template_09.png,seat_07,Lee Ji-ah,Ko So-young,53.12303904317852,0.765625,wrong,6,124,"[2029, 979, 2092, 1060]","[2017, 978, 2095, 1056]",True,,57.032596651633355
+composite_014_far_59p_template_09.png,seat_08,Kang Han-na,Kang Han-na,60.91984364715407,0.7145805967348471,correct,9,18,"[238, 847, 294, 915]","[225, 844, 298, 917]",True,,67.27676553358458
+composite_014_far_59p_template_09.png,seat_09,Pooja Hegde,Anne Hathaway,60.161729508171206,0.7273469387755102,wrong,10,74,"[492, 842, 546, 908]","[488, 838, 558, 908]",True,,60.802000865244416
+composite_014_far_59p_template_09.png,seat_10,Cameron Diaz,Cameron Diaz,48.55858665342582,0.6800832755031229,correct,13,93,"[748, 836, 797, 898]","[740, 831, 805, 896]",True,,55.95002322830603
+composite_014_far_59p_template_09.png,seat_11,Angelina Jolie,Angela Bassett,46.68337060640144,0.7486111111111111,wrong,18,97,"[983, 836, 1032, 891]","[977, 832, 1037, 892]",True,,48.5290779355447
+composite_014_far_59p_template_09.png,seat_12,Chris Evans,Ian Somerhalder,60.37412101153114,0.655367231638418,wrong,14,59,"[1208, 829, 1258, 891]","[1202, 822, 1267, 887]",True,,60.697326158710574
+composite_014_far_59p_template_09.png,seat_13,Hema Malini,Tamannaah Bhatia,47.96338041264323,0.6823621227887617,wrong,16,98,"[1437, 830, 1480, 891]","[1426, 829, 1488, 891]",True,,48.98337475768981
+composite_014_far_59p_template_09.png,seat_14,Queen Latifah,Queen Latifah,50.37090769451747,0.7137506688068486,correct,19,90,"[1677, 831, 1723, 892]","[1669, 829, 1729, 889]",True,,51.60377006468351
+composite_014_far_59p_template_09.png,seat_15,Michael B. Jordan,Daniel Radcliffe,58.12596612013438,0.7014361300075586,wrong,15,22,"[1916, 840, 1964, 898]","[1904, 836, 1967, 899]",True,,59.705379892467114
+composite_014_far_59p_template_09.png,seat_16,Deepika Padukone,Deepika Padukone,48.29584345798103,0.7058823529411765,correct,11,124,"[2181, 847, 2232, 911]","[2170, 844, 2238, 912]",True,,49.09045285634793
+composite_014_far_59p_template_09.png,seat_17,Robert De Niro,Shah Rukh Khan,49.98091415457357,0.8084923868754021,wrong,12,76,"[2426, 849, 2484, 917]","[2420, 847, 2487, 914]",True,,53.38021287298164
+composite_014_far_59p_template_09.png,seat_18,Gwyneth Paltrow,Anushka Sharma,51.44297755627893,0.7202216066481995,wrong,21,82,"[442, 734, 487, 786]","[437, 730, 494, 787]",True,,54.95863862435834
+composite_014_far_59p_template_09.png,seat_19,Jung Hae-in,James McAvoy,62.53873918777195,0.6113423517169615,wrong,17,42,"[649, 725, 696, 775]","[642, 717, 704, 779]",True,,63.83227449731655
+composite_014_far_59p_template_09.png,seat_20,Charlize Theron,Anne Hathaway,54.566349175952595,0.6628693485226059,wrong,30,58,"[863, 729, 901, 778]","[855, 726, 908, 779]",True,,57.476323074582034
+composite_014_far_59p_template_09.png,seat_21,Park Seo Joon,Gong Yoo,60.990232867253546,0.6748971193415638,wrong,29,21,"[1044, 725, 1085, 773]","[1035, 720, 1089, 774]",True,,62.90411442080555
+composite_014_far_59p_template_09.png,seat_22,Kirk Douglas,Julia Roberts,59.62045982642617,0.5930578512396695,wrong,26,46,"[1235, 727, 1274, 773]","[1226, 720, 1281, 775]",True,,61.82449767692995
+composite_014_far_59p_template_09.png,seat_23,Oprah Winfrey,Oprah Winfrey,53.50896818952417,0.7241379310344828,correct,28,61,"[1415, 721, 1457, 773]","[1409, 718, 1463, 772]",True,,54.218181392454994
+composite_014_far_59p_template_09.png,seat_24,Stephen Amell,Stephen Amell,59.15196046160304,0.6032625423207141,correct,22,46,"[1608, 733, 1648, 782]","[1598, 726, 1655, 783]",True,,61.20545527108797
+composite_014_far_59p_template_09.png,seat_25,Natalie Portman,Natalie Portman,50.26958760138771,0.6536989795918368,correct,23,87,"[1796, 725, 1837, 775]","[1788, 720, 1844, 776]",True,,53.320996350477465
+composite_014_far_59p_template_09.png,seat_26,Priyanka Chopra Jonas,Tamannaah Bhatia,53.60500180703717,0.6611570247933884,wrong,25,74,"[2004, 733, 2044, 783]","[1996, 728, 2051, 783]",True,,53.89007380233605
+composite_014_far_59p_template_09.png,seat_27,Jennifer Lawrence,Jennifer Lawrence,50.88698971159252,0.6932223543400713,correct,20,95,"[2205, 734, 2249, 787]","[2197, 729, 2255, 787]",True,,52.95259964219074
+composite_014_far_59p_template_09.png,seat_28,Song Joong Ki,Anushka Sharma,61.12540932997,0.6144770408163265,wrong,24,29,"[402, 650, 443, 697]","[394, 642, 450, 698]",True,,65.04699146624996
+composite_014_far_59p_template_09.png,seat_29,Lee Byung-hun,Priyanka Chopra Jonas,58.17765133498538,0.6089965397923875,wrong,34,21,"[579, 650, 615, 694]","[570, 644, 621, 695]",True,,64.43749521851733
+composite_014_far_59p_template_09.png,seat_30,So Ji-sub,Jackie Chan,58.777620635466434,0.5830903790087464,wrong,35,17,"[757, 660, 792, 700]","[751, 652, 800, 701]",True,,62.584304233688066
+composite_014_far_59p_template_09.png,seat_31,Gong Li,Kim Go-eun,48.941797454327485,0.7138607971445569,wrong,43,24,"[929, 652, 959, 692]","[923, 651, 964, 692]",True,,52.977748442089386
+composite_014_far_59p_template_09.png,seat_32,Ian Somerhalder,Shahid Kapoor,65.9398059527276,0.5359477124183006,wrong,33,23,"[1090, 651, 1124, 692]","[1081, 644, 1132, 695]",True,,68.0264700202539
+composite_014_far_59p_template_09.png,seat_33,Jennifer Hudson,Liu Wen,52.38759658674147,0.6632653061224489,wrong,42,36,"[1254, 655, 1284, 694]","[1248, 653, 1290, 695]",True,,54.99306375348519
+composite_014_far_59p_template_09.png,seat_34,Emma Watson,Julia Roberts,48.96130967675329,0.6273661438615468,wrong,39,42,"[1408, 653, 1437, 693]","[1401, 650, 1444, 693]",True,,52.23025186313757
+composite_014_far_59p_template_09.png,seat_35,Amy Adams,Amy Adams,55.60687180655037,0.674959437533802,correct,40,34,"[1569, 657, 1601, 696]","[1563, 653, 1606, 696]",True,,57.127779359078
+composite_014_far_59p_template_09.png,seat_36,Michael Douglas,Paul Wesley,61.63753712992067,0.5192394748755093,wrong,36,23,"[1738, 657, 1769, 694]","[1731, 648, 1778, 695]",True,,63.341956161632744
+composite_014_far_59p_template_09.png,seat_37,Hugh Jackman,Daniel Radcliffe,66.3632178370138,0.48793388429752066,wrong,27,45,"[1908, 653, 1944, 694]","[1898, 643, 1953, 698]",True,,67.0987783412558
+composite_014_far_59p_template_09.png,seat_38,Paul Wesley,Paul Wesley,54.69944825778023,0.6108935564257743,correct,31,50,"[2089, 650, 2128, 694]","[2082, 643, 2135, 696]",True,,57.63718527967243
+composite_014_far_59p_template_09.png,seat_39,Tamannaah Bhatia,Deepika Padukone,53.904625464324326,0.6089965397923875,wrong,32,51,"[2277, 648, 2313, 692]","[2270, 642, 2321, 693]",True,,56.22617358781776
+composite_014_far_59p_template_09.png,seat_40,Steve Martin,Gwyneth Paltrow,68.77225981775494,0.6238185255198487,wrong,38,16,"[678, 591, 711, 631]","[668, 585, 714, 631]",True,,69.21927320566067
+composite_014_far_59p_template_09.png,seat_41,Halle Berry,Halle Berry,47.45346049112674,0.7158509861212564,correct,46,33,"[827, 597, 855, 632]","[822, 596, 859, 633]",True,,49.530692699335304
+composite_014_far_59p_template_09.png,seat_42,Viola Davis,Taraji Henson,52.93367106334871,0.7405745062836625,wrong,53,20,"[980, 599, 1005, 633]","[976, 599, 1009, 632]",True,,53.93332314019415
+composite_014_far_59p_template_09.png,seat_43,Anushka Sharma,Yami Gautam,49.401590565050256,0.6875,wrong,47,28,"[1126, 599, 1153, 632]","[1121, 597, 1157, 633]",True,,52.783248455291066
+composite_014_far_59p_template_09.png,seat_44,Joseph Morgan,Song Joong Ki,61.15731096375178,0.595,wrong,44,11,"[1269, 599, 1297, 633]","[1263, 594, 1303, 634]",True,,62.9338784758858
+composite_014_far_59p_template_09.png,seat_45,Regina Hall,Julia Roberts,48.35175175982211,0.6985605419136325,wrong,51,19,"[1407, 597, 1432, 631]","[1402, 596, 1436, 630]",True,,51.57322690307586
+composite_014_far_59p_template_09.png,seat_46,Ryan Reynolds,Chris Hemsworth,63.45244681820317,0.6202143950995406,wrong,49,23,"[1542, 598, 1569, 631]","[1536, 593, 1571, 628]",True,,64.58548491047856
+composite_014_far_59p_template_09.png,seat_47,Shah Rukh Khan,Shah Rukh Khan,55.75715267082785,0.5646295294753921,correct,41,25,"[1688, 590, 1717, 626]","[1682, 585, 1725, 628]",True,,57.18934696267994
+composite_014_far_59p_template_09.png,seat_48,Hrithik Roshan,Daniel Radcliffe,62.353173137685395,0.5245746691871456,wrong,37,17,"[1837, 592, 1867, 629]","[1829, 586, 1875, 632]",True,,64.47307531699619
+composite_014_far_59p_template_09.png,seat_49,Angela Bassett,Angela Bassett,49.14678863087492,0.6533333333333333,correct,45,21,"[1995, 598, 2023, 635]","[1990, 595, 2028, 633]",True,,50.42402721113211
+composite_014_far_59p_template_09.png,seat_50,Jet Li,Kareena Kapoor,61.33140810175123,0.6978851963746223,wrong,48,8,"[620, 542, 648, 576]","[616, 539, 652, 575]",True,,62.800877650012616
+composite_014_far_59p_template_09.png,seat_51,Bae Suzy,Bae Suzy,56.55756288491239,0.643598615916955,correct,52,18,"[748, 546, 772, 577]","[743, 544, 777, 578]",True,,57.3228140730785
+composite_014_far_59p_template_09.png,seat_52,Taapsee Pannu,Taapsee Pannu,52.94156844908928,0.7309644670050761,correct,54,26,"[1145, 551, 1169, 582]","[1142, 550, 1173, 581]",True,,55.63904122332283
+composite_014_far_59p_template_09.png,seat_53,Park Bo-young,Ian Somerhalder,58.60709533340419,0.7295918367346939,wrong,59,18,"[1274, 555, 1296, 581]","[1269, 553, 1297, 581]",True,,60.39064686069704
+composite_014_far_59p_template_09.png,seat_54,Chris Hemsworth,Song Joong Ki,57.11834842987071,0.7256977863330125,wrong,55,19,"[1397, 548, 1423, 580]","[1395, 546, 1426, 577]",True,,60.581552563729105
+composite_014_far_59p_template_09.png,seat_55,Kangana Ranaut,Kim Go-eun,48.556269031639914,0.6577726218097448,wrong,57,32,"[1518, 556, 1539, 584]","[1514, 554, 1543, 583]",True,,52.39091294330414
+composite_014_far_59p_template_09.png,seat_56,Shahid Kapoor,Kareena Kapoor,56.573894330369114,0.6271626297577855,wrong,50,20,"[1635, 555, 1660, 584]","[1631, 551, 1665, 585]",True,,57.36795532294715
+composite_014_far_59p_template_09.png,seat_57,Ileana D_Cruz,Tamannaah Bhatia,56.50679175908962,0.6467661691542289,wrong,60,16,"[1162, 510, 1182, 537]","[1157, 508, 1185, 536]",True,,58.216223773912844
+composite_014_far_59p_template_09.png,seat_58,Patrick Stewart,Shah Rukh Khan,60.69877565681229,0.6111111111111112,wrong,56,11,"[1273, 511, 1295, 536]","[1270, 506, 1300, 536]",True,,62.41598154787914
+composite_014_far_59p_template_09.png,seat_59,Emily Blunt,Vidya Balan,55.344796592425055,0.6882966396292005,wrong,58,21,"[1386, 512, 1408, 540]","[1383, 510, 1412, 539]",True,,57.44454747304445
+composite_014_far_59p_template_09.png,,,Robert De Niro,73.88732499020718,,false_detection,8,6,,"[234, 814, 310, 890]",,,75.04114891690037
+composite_015_far_59p_template_09.png,seat_01,Scarlett Johansson,Julia Roberts,43.918059693798554,0.7287767177877068,wrong,1,111,"[296, 994, 367, 1079]","[285, 989, 376, 1080]",True,,47.21154257564317
+composite_015_far_59p_template_09.png,seat_02,Troy Baker,Jensen Ackles,57.088346914349195,0.6764574988874055,wrong,4,42,"[615, 980, 675, 1059]","[606, 975, 687, 1056]",True,,58.643652969918435
+composite_015_far_59p_template_09.png,seat_03,Julia Roberts,Julia Roberts,53.377532661324025,0.7391786903440621,correct,6,119,"[905, 969, 968, 1049]","[902, 966, 979, 1043]",True,,53.76191175239554
+composite_015_far_59p_template_09.png,seat_04,Natalie Portman,Scarlett Johansson,52.23899226276214,0.6747242785919323,wrong,3,80,"[1180, 971, 1238, 1049]","[1170, 967, 1251, 1048]",True,,55.23395299350792
+composite_015_far_59p_template_09.png,seat_05,Clint Eastwood,Harrison Ford,59.37006982472451,0.7360546430313872,wrong,8,18,"[1459, 963, 1525, 1044]","[1463, 963, 1536, 1036]",True,,60.98353593730955
+composite_015_far_59p_template_09.png,seat_06,Gong Yoo,Gong Yoo,59.558153687424834,0.7370151216305062,correct,5,49,"[1737, 971, 1796, 1047]","[1725, 970, 1803, 1048]",True,,60.558240625471456
+composite_015_far_59p_template_09.png,seat_07,Octavia Spencer,Jo Bo-ah,46.440355226780895,0.6899675500270417,wrong,2,30,"[2029, 979, 2092, 1060]","[2013, 976, 2099, 1062]",True,,56.937480985293604
+composite_015_far_59p_template_09.png,seat_08,Nargis Fakhri,Nargis Fakhri,55.21219173733073,0.6953981008035062,correct,7,37,"[238, 847, 294, 915]","[228, 844, 302, 918]",True,,59.86199131600778
+composite_015_far_59p_template_09.png,seat_09,Lee Sung-kyung,Priyanka Chopra Jonas,62.69698311400984,0.7303465765004227,wrong,10,80,"[492, 842, 546, 908]","[489, 838, 557, 906]",True,,64.76883552373366
+composite_015_far_59p_template_09.png,seat_10,Han Ji-min,Anne Hathaway,51.968538447440835,0.7211097708082026,wrong,13,75,"[748, 836, 797, 898]","[742, 833, 806, 897]",True,,54.448752067770585
+composite_015_far_59p_template_09.png,seat_11,Jessica Chastain,Julia Roberts,48.8611669855068,0.6790123456790124,wrong,14,85,"[983, 836, 1032, 891]","[975, 831, 1038, 894]",True,,51.77288930465585
+composite_015_far_59p_template_09.png,seat_12,Chris Pratt,Chris Pratt,58.30004736894755,0.6936416184971098,correct,12,68,"[1208, 829, 1258, 891]","[1201, 824, 1266, 889]",True,,60.09822533220515
+composite_015_far_59p_template_09.png,seat_13,Sandra Bullock,Sandra Bullock,48.6443499255228,0.6637509647543093,correct,15,106,"[1437, 830, 1480, 891]","[1426, 828, 1488, 890]",True,,51.591122306050984
+composite_015_far_59p_template_09.png,seat_14,Bhanurekha Ganesan,Bhanurekha Ganesan,52.74769111354307,0.7326785240244226,correct,16,84,"[1677, 831, 1723, 892]","[1667, 830, 1728, 891]",True,,53.00921994009526
+composite_015_far_59p_template_09.png,seat_15,Daniel Gillies,Chris Hemsworth,53.0408310503333,0.7042179722294996,wrong,17,40,"[1916, 840, 1964, 898]","[1906, 835, 1967, 896]",True,,55.437050710650944
+composite_015_far_59p_template_09.png,seat_16,Choi Ji-woo,Choi Ji-woo,46.75148126564511,0.7493112947658402,correct,11,105,"[2181, 847, 2232, 911]","[2171, 846, 2237, 912]",True,,48.49148603968673
+composite_015_far_59p_template_09.png,seat_17,Chun Ho Jin,Ian Somerhalder,57.34983658904896,0.7233047544816835,wrong,9,79,"[2426, 849, 2484, 917]","[2420, 843, 2490, 913]",True,,60.35466000701566
+composite_015_far_59p_template_09.png,seat_18,Alfre Woodard,Gwyneth Paltrow,57.47747833182885,0.6722206262568228,wrong,19,72,"[442, 734, 487, 786]","[435, 729, 494, 788]",True,,59.569878696361364
+composite_015_far_59p_template_09.png,seat_19,Jamie Foxx,Jamie Foxx,60.824450321571675,0.6527777777777778,correct,18,50,"[649, 725, 696, 775]","[645, 717, 705, 777]",True,,63.30065180435944
+composite_015_far_59p_template_09.png,seat_20,Shraddha Kapoor,Vidya Balan,52.95009436674701,0.5730994152046783,wrong,23,70,"[863, 729, 901, 778]","[853, 723, 910, 780]",True,,55.37617091207769
+composite_015_far_59p_template_09.png,seat_21,Kim Soo Hyun,Kim Soo Hyun,53.18658033824539,0.6761403508771929,correct,28,38,"[1044, 725, 1085, 773]","[1039, 719, 1092, 772]",True,,55.18983581906562
+composite_015_far_59p_template_09.png,seat_22,Rajkummar Rao,Song Joong Ki,60.124624572847885,0.6152263374485597,wrong,27,49,"[1235, 727, 1274, 773]","[1229, 720, 1283, 774]",True,,61.71924784070324
+composite_015_far_59p_template_09.png,seat_23,Sanaa Lathan,Sanaa Lathan,60.01161614149427,0.62889019377569,correct,20,42,"[1415, 721, 1457, 773]","[1405, 714, 1463, 772]",True,,60.13113907064825
+composite_015_far_59p_template_09.png,seat_24,Ian McKellen,Ian McKellen,56.3644800000241,0.625,correct,24,41,"[1608, 733, 1648, 782]","[1598, 726, 1654, 782]",True,,57.46881743369741
+composite_015_far_59p_template_09.png,seat_25,Anne Hathaway,Angelina Jolie,52.34467691471964,0.6776859504132231,wrong,25,84,"[1796, 725, 1837, 775]","[1788, 721, 1843, 776]",True,,53.17622426708098
+composite_015_far_59p_template_09.png,seat_26,Kareena Kapoor,Yami Gautam,48.612697019375574,0.6858710562414266,wrong,26,65,"[2004, 733, 2044, 783]","[1996, 730, 2050, 784]",True,,53.642811393131716
+composite_015_far_59p_template_09.png,seat_27,Robin Wright,Kim Hyun-Joong,54.731558167882795,0.6724602936769554,wrong,22,79,"[2205, 734, 2249, 787]","[2196, 728, 2253, 785]",True,,57.74711540650154
+composite_015_far_59p_template_09.png,seat_28,Tom Selleck,Ian Somerhalder,62.551757419188206,0.5728299643281808,wrong,21,38,"[402, 650, 443, 697]","[394, 643, 452, 701]",True,,64.28240051194294
+composite_015_far_59p_template_09.png,seat_29,Kim Woo Bin,Kim Soo Hyun,64.3704984193419,0.5857988165680473,wrong,31,21,"[579, 650, 615, 694]","[573, 646, 625, 698]",True,,66.79107099076093
+composite_015_far_59p_template_09.png,seat_30,Samuel L. Jackson,Kirk Douglas,65.51103412792267,0.56,wrong,32,13,"[757, 660, 792, 700]","[751, 652, 801, 702]",True,,67.19833093904089
+composite_015_far_59p_template_09.png,seat_31,Park Shin-hye,Priyanka Chopra Jonas,57.42794167385388,0.6802721088435374,wrong,37,28,"[929, 652, 959, 692]","[923, 651, 965, 693]",True,,59.991526624709344
+composite_015_far_59p_template_09.png,seat_32,Mark Sheppard,,,,missed,,,"[1090, 651, 1124, 692]",,True,,
+composite_015_far_59p_template_09.png,seat_33,Kim Hae-sook,Choi Ji-woo,54.022153343367854,0.7040417209908736,wrong,42,33,"[1254, 655, 1284, 694]","[1246, 653, 1284, 691]",True,,57.926003232776054
+composite_015_far_59p_template_09.png,seat_34,Alia Bhatt,Priyanka Chopra Jonas,56.51770920084148,0.5991735537190083,wrong,35,34,"[1408, 653, 1437, 693]","[1401, 650, 1445, 694]",True,,59.935122271616535
+composite_015_far_59p_template_09.png,seat_35,Lee Mi Sook,Sandra Bullock,57.55294260993217,0.6446280991735537,wrong,36,17,"[1569, 657, 1601, 696]","[1565, 653, 1609, 697]",True,,59.17319310186152
+composite_015_far_59p_template_09.png,seat_36,William Shatner,,,,missed,,,"[1738, 657, 1769, 694]",,True,,
+composite_015_far_59p_template_09.png,seat_37,Will Smith,Jennifer Hudson,59.97726321436433,0.614743856726364,wrong,33,24,"[1908, 653, 1944, 694]","[1900, 647, 1949, 696]",True,,61.273015379904756
+composite_015_far_59p_template_09.png,seat_38,Chris Pine,Daniel Radcliffe,57.587299064591576,0.6346153846153846,wrong,29,50,"[2089, 650, 2128, 694]","[2080, 643, 2132, 695]",True,,59.423220970851084
+composite_015_far_59p_template_09.png,seat_39,Gabrielle Union,Anne Hathaway,52.107576443686526,0.5857988165680473,wrong,30,45,"[2277, 648, 2313, 692]","[2269, 643, 2321, 695]",True,,53.42821542793615
+composite_015_far_59p_template_09.png,seat_40,Park Shin Yang,Gwyneth Paltrow,65.35123780674613,0.5729166666666666,wrong,34,11,"[678, 591, 711, 631]","[667, 584, 715, 632]",True,,66.30698915047846
+composite_015_far_59p_template_09.png,seat_41,Liu Wen,Jo Bo-ah,59.899766527549716,0.6786703601108033,wrong,43,21,"[827, 597, 855, 632]","[821, 595, 859, 633]",True,,60.271875690022284
+composite_015_far_59p_template_09.png,seat_42,Jo Bo-ah,Kim Go-eun,50.14609173256868,0.6938775510204082,wrong,46,20,"[980, 599, 1005, 633]","[973, 598, 1008, 633]",True,,54.54289077355503
+composite_015_far_59p_template_09.png,seat_43,Deepika Padukone,Kareena Kapoor,51.71876448682147,0.7273469387755102,wrong,45,27,"[1126, 599, 1153, 632]","[1122, 598, 1157, 633]",True,,53.40667245173747
+composite_015_far_59p_template_09.png,seat_44,Ji Chang Wook,Jennifer Hudson,62.885653550388966,0.595,wrong,39,15,"[1269, 599, 1297, 633]","[1262, 596, 1302, 636]",True,,63.91787683181027
+composite_015_far_59p_template_09.png,seat_45,Zhang Ziyi,Choi Ji-woo,58.39640275238365,0.7405745062836625,wrong,48,8,"[1407, 597, 1432, 631]","[1400, 598, 1433, 631]",True,,61.37829126316902
+composite_015_far_59p_template_09.png,seat_46,Cha In Pyo,Cha In Pyo,54.453224442595946,0.5300416418798334,correct,38,15,"[1542, 598, 1569, 631]","[1533, 592, 1574, 633]",True,,61.18696750094364
+composite_015_far_59p_template_09.png,seat_47,James McAvoy,Deepika Padukone,54.82471777984572,0.6548387096774193,wrong,41,22,"[1688, 590, 1717, 626]","[1686, 586, 1725, 625]",True,,60.67472945011201
+composite_015_far_59p_template_09.png,seat_48,Chris Tucker,Daniel Radcliffe,62.253890830550674,0.6625766871165644,wrong,40,8,"[1837, 592, 1867, 629]","[1830, 588, 1870, 628]",True,,62.94337558394753
+composite_015_far_59p_template_09.png,seat_49,Jun Ji-hyun,Kim Go-eun,58.68401821308129,0.7567567567567568,wrong,44,14,"[1995, 598, 2023, 635]","[1990, 598, 2027, 635]",True,,59.53574085038599
+composite_015_far_59p_template_09.png,seat_50,Tyler Hoechlin,,,,missed,,,"[620, 542, 648, 576]",,True,,
+composite_015_far_59p_template_09.png,seat_51,Angelina Jolie,Scarlett Johansson,55.33407061751062,0.643598615916955,wrong,47,25,"[748, 546, 772, 577]","[743, 543, 777, 577]",True,,55.808545734623074
+composite_015_far_59p_template_09.png,seat_52,Gwyneth Paltrow,Halle Berry,51.19622693917543,0.7265625,wrong,49,25,"[1145, 551, 1169, 582]","[1140, 550, 1172, 582]",True,,53.83696330621594
+composite_015_far_59p_template_09.png,seat_53,Esha Gupta,Anushka Sharma,52.60757564042457,0.6355555555555555,wrong,53,19,"[1274, 555, 1296, 581]","[1269, 552, 1299, 582]",True,,54.96630774570116
+composite_015_far_59p_template_09.png,seat_54,Salman Khan,Taraji Henson,58.97809796848655,0.7256977863330125,wrong,52,11,"[1397, 548, 1423, 580]","[1394, 546, 1425, 577]",True,,60.2210404538792
+composite_015_far_59p_template_09.png,seat_55,Jennifer Lawrence,Angelina Jolie,54.37385686686039,0.6118626430801248,wrong,51,28,"[1518, 556, 1539, 584]","[1513, 554, 1544, 585]",True,,54.72057395718948
+composite_015_far_59p_template_09.png,seat_56,Chris Rock,Angela Bassett,55.90525097381054,0.667302192564347,wrong,50,8,"[1635, 555, 1660, 584]","[1632, 551, 1664, 583]",True,,57.44340835234278
+composite_015_far_59p_template_09.png,seat_57,Cameron Diaz,Sandra Bullock,51.19497537502539,0.6420927467300832,wrong,56,18,"[1162, 510, 1182, 537]","[1157, 509, 1186, 538]",True,,55.13105990466173
+composite_015_far_59p_template_09.png,seat_58,Kit Harington,Kit Harington,62.90764353677874,0.6111111111111112,correct,54,10,"[1273, 511, 1295, 536]","[1270, 506, 1300, 536]",True,,64.47076646621413
+composite_015_far_59p_template_09.png,seat_59,Emma Watson,Katrina Kaif,53.81053360799009,0.7324613555291319,wrong,55,20,"[1386, 512, 1408, 540]","[1382, 511, 1411, 540]",True,,56.112979375524525
+composite_016_near_29p_template_08.png,seat_01,Jennifer Lawrence,Lee Byung-hun,60.78399130477273,0.7391601520782605,wrong,1,46,"[529, 987, 650, 1130]","[509, 977, 662, 1130]",True,,63.3767555948074
+composite_016_near_29p_template_08.png,seat_02,Kang Ha-neul,Song Joong Ki,57.90866819690482,0.7114014887805923,wrong,2,39,"[1061, 896, 1169, 1033]","[1058, 888, 1189, 1019]",True,,62.2566204650866
+composite_016_near_29p_template_08.png,seat_03,Jennifer Connelly,Julia Roberts,52.61974104096058,0.6964517524881004,wrong,6,128,"[1428, 906, 1515, 1027]","[1410, 903, 1524, 1017]",True,,53.89021470225043
+composite_016_near_29p_template_08.png,seat_04,Angelina Jolie,Anne Hathaway,48.49052552252445,0.7362013542165379,wrong,5,123,"[1817, 896, 1909, 1018]","[1804, 894, 1923, 1013]",True,,48.99581795524571
+composite_016_near_29p_template_08.png,seat_05,Shahid Kapoor,Shahid Kapoor,46.94848216992686,0.6907426246185148,correct,3,103,"[2198, 897, 2295, 1022]","[2180, 889, 2307, 1016]",True,,50.27906369325181
+composite_016_near_29p_template_08.png,seat_06,Deepika Padukone,Jessica Chastain,60.20027536730428,0.6528912993659767,wrong,7,40,"[312, 744, 389, 865]","[297, 748, 408, 859]",True,,63.05931669914227
+composite_016_near_29p_template_08.png,seat_07,Robert De Niro,Robert De Niro,56.3693100729223,0.7820078580138192,correct,12,23,"[829, 781, 907, 857]","[824, 770, 909, 855]",True,,57.974682351297666
+composite_016_near_29p_template_08.png,seat_08,Amy Adams,Taapsee Pannu,48.12453384414833,0.7257383966244726,wrong,11,90,"[1269, 728, 1341, 820]","[1258, 724, 1348, 814]",True,,51.97994417393151
+composite_016_near_29p_template_08.png,seat_09,Stephen Amell,Chris Hemsworth,59.01789288966489,0.6370306430729391,wrong,8,63,"[1601, 721, 1673, 809]","[1587, 709, 1681, 803]",True,,60.222084884841685
+composite_016_near_29p_template_08.png,seat_10,Al Pacino,Jensen Ackles,56.555649292314655,0.6953467954345918,wrong,9,47,"[2002, 718, 2074, 815]","[1989, 714, 2081, 806]",True,,57.688744052835695
+composite_016_near_29p_template_08.png,seat_11,Julia Roberts,Anne Hathaway,53.87383510902322,0.7354527717204178,wrong,10,61,"[2320, 700, 2392, 795]","[2305, 698, 2396, 789]",True,,56.67408159740612
+composite_016_near_29p_template_08.png,seat_12,Jamie Foxx,Jamie Foxx,50.74494932682106,0.77088948787062,correct,15,36,"[617, 605, 683, 692]","[605, 605, 683, 683]",True,,54.06184548216225
+composite_016_near_29p_template_08.png,seat_13,Kim Soo Hyun,Kim Soo Hyun,58.64982441769966,0.6675811614083219,correct,13,53,"[881, 608, 941, 681]","[873, 600, 954, 681]",True,,59.68487696367226
+composite_016_near_29p_template_08.png,seat_14,Emma Watson,Julia Roberts,45.721128009247764,0.711400651465798,wrong,14,105,"[1109, 596, 1165, 675]","[1098, 596, 1176, 674]",True,,48.057213298702095
+composite_016_near_29p_template_08.png,seat_15,Hugh Jackman,Tyler Hoechlin,55.669174335194825,0.7306334757570129,wrong,20,76,"[1613, 590, 1670, 665]","[1606, 588, 1677, 659]",True,,58.445872083049984
+composite_016_near_29p_template_08.png,seat_16,Charlize Theron,Esha Gupta,51.382432336974766,0.6748889985199803,wrong,17,115,"[2099, 586, 2156, 666]","[2088, 583, 2163, 658]",True,,52.59350598548442
+composite_016_near_29p_template_08.png,seat_17,Oprah Winfrey,Oprah Winfrey,46.9821320931849,0.6692423671315492,correct,19,89,"[427, 509, 480, 581]","[421, 505, 492, 576]",True,,49.04183517352857
+composite_016_near_29p_template_08.png,seat_18,Gwyneth Paltrow,Vidya Balan,57.13674803905415,0.7557806650517507,wrong,23,98,"[768, 509, 820, 576]","[757, 508, 824, 575]",True,,59.97427804565488
+composite_016_near_29p_template_08.png,seat_19,Hrithik Roshan,Hrithik Roshan,49.504375740589346,0.6257668711656442,correct,21,38,"[987, 512, 1038, 577]","[980, 504, 1050, 574]",True,,53.953224267739756
+composite_016_near_29p_template_08.png,seat_20,Shah Rukh Khan,Daniel Radcliffe,61.77362524687887,0.6842105263157895,wrong,25,74,"[1212, 519, 1264, 583]","[1204, 513, 1268, 577]",True,,64.08738364692842
+composite_016_near_29p_template_08.png,seat_21,Tamannaah Bhatia,Anushka Sharma,49.353237456855666,0.6606833910034602,wrong,22,86,"[1405, 507, 1452, 572]","[1394, 504, 1462, 572]",True,,49.79915648850129
+composite_016_near_29p_template_08.png,seat_22,Song Joong Ki,Song Joong Ki,54.30705439938411,0.6912442396313364,correct,16,47,"[1863, 490, 1923, 565]","[1853, 484, 1929, 560]",True,,55.371677519297016
+composite_016_near_29p_template_08.png,seat_23,Kim Hee-sun,Priyanka Chopra Jonas,57.04052153588964,0.6245074122724714,wrong,18,103,"[2295, 521, 2347, 585]","[2285, 515, 2358, 588]",True,,58.14058866597378
+composite_016_near_29p_template_08.png,seat_24,Jung Hae-in,Shah Rukh Khan,57.75889745607603,0.7351387054161163,wrong,24,36,"[213, 440, 266, 504]","[204, 436, 271, 503]",True,,60.14730188609811
+composite_016_near_29p_template_08.png,seat_25,Halle Berry,Halle Berry,48.90440778923336,0.6688888888888889,correct,26,56,"[607, 446, 650, 502]","[597, 442, 657, 502]",True,,53.58759583750119
+composite_016_near_29p_template_08.png,seat_26,Joseph Morgan,Daniel Radcliffe,61.40411639893834,0.6410406313943291,wrong,30,53,"[1079, 453, 1122, 508]","[1071, 447, 1128, 504]",True,,62.39199955971813
+composite_016_near_29p_template_08.png,seat_27,Jennifer Hudson,Jennifer Hudson,52.59445529532285,0.6530127634312852,correct,31,52,"[1534, 453, 1574, 511]","[1522, 451, 1579, 508]",True,,54.432445719142834
+composite_016_near_29p_template_08.png,seat_28,Priyanka Chopra Jonas,Vidya Balan,50.80514092564506,0.5942857142857143,wrong,29,61,"[1724, 459, 1762, 513]","[1714, 454, 1771, 511]",True,,54.53573096068748
+composite_016_near_29p_template_08.png,seat_29,Emily Blunt,Kim Go-eun,52.83155346531103,0.6893787575150301,wrong,27,98,"[2039, 448, 2082, 507]","[2029, 446, 2087, 504]",True,,56.824499255675484
+composite_016_near_29p_template_08.png,,,Ian McKellen,71.86927157030632,,false_detection,4,17,,"[683, 1227, 806, 1350]",,,72.44907863326134
+composite_016_near_29p_template_08.png,,,Chris Hemsworth,76.17177442490188,,false_detection,28,8,,"[1269, 781, 1327, 839]",,,78.43819647274485
+composite_016_near_29p_template_08.png,,,Michael Douglas,70.57054546601894,,false_detection,32,9,,"[984, 616, 1037, 669]",,,71.78022395125498
+composite_017_near_29p_template_08.png,seat_01,Angela Lansbury,Emma Watson,65.12569797646916,0.750269881252249,wrong,1,72,"[529, 987, 650, 1130]","[502, 979, 649, 1126]",True,,65.5520190751136
+composite_017_near_29p_template_08.png,seat_02,Michael Fassbender,Chris Pratt,57.353740734625106,0.6516945692119233,wrong,2,39,"[1061, 896, 1169, 1033]","[1051, 882, 1198, 1029]",True,,59.45621892447508
+composite_017_near_29p_template_08.png,seat_03,Scarlett Johansson,Deepika Padukone,51.71696809928446,0.6747990410379354,wrong,5,110,"[1428, 906, 1515, 1027]","[1420, 901, 1535, 1016]",True,,54.5467766452655
+composite_017_near_29p_template_08.png,seat_04,Nargis Fakhri,Priyanka Chopra Jonas,53.766176022058396,0.68505859375,wrong,3,98,"[1817, 896, 1909, 1018]","[1803, 890, 1931, 1018]",True,,55.36614445203683
+composite_017_near_29p_template_08.png,seat_05,Chris Hemsworth,Chris Hemsworth,56.7893420209434,0.712289550814532,correct,6,79,"[2198, 897, 2295, 1022]","[2179, 893, 2293, 1007]",True,,58.47807077496096
+composite_017_near_29p_template_08.png,seat_06,Gong Hyo-jin,Angelina Jolie,62.02728088191948,0.6611921634014173,wrong,7,47,"[312, 744, 389, 865]","[290, 748, 393, 851]",True,,63.86015249418818
+composite_017_near_29p_template_08.png,seat_07,Ji Chang Wook,Jackie Chan,62.889223340511066,0.6708918062471707,wrong,8,40,"[829, 781, 907, 857]","[821, 766, 915, 860]",True,,63.066728774469965
+composite_017_near_29p_template_08.png,seat_08,Natalie Portman,Deepika Padukone,53.037131016583245,0.7239488117001828,wrong,10,45,"[1269, 728, 1341, 820]","[1252, 724, 1344, 816]",True,,54.37880316979054
+composite_017_near_29p_template_08.png,seat_09,Chris Pratt,Chris Pratt,59.33487129162185,0.6638588503130336,correct,11,36,"[1601, 721, 1673, 809]","[1598, 711, 1689, 802]",True,,60.53571560468381
+composite_017_near_29p_template_08.png,seat_10,Kim Woo Bin,Kim Hyun-Joong,55.612670831203104,0.6946341463414634,wrong,9,61,"[2002, 718, 2074, 815]","[1985, 714, 2078, 807]",True,,57.00741110981767
+composite_017_near_29p_template_08.png,seat_11,Taapsee Pannu,Taapsee Pannu,55.060963246317414,0.7690607734806629,correct,12,77,"[2320, 700, 2392, 795]","[2308, 700, 2395, 787]",True,,56.3222598585372
+composite_017_near_29p_template_08.png,seat_12,Salman Khan,Daniel Radcliffe,61.611603406798864,0.6731946144430845,wrong,14,29,"[617, 605, 683, 692]","[605, 599, 686, 680]",True,,63.61123738320833
+composite_017_near_29p_template_08.png,seat_13,Michael Douglas,Jensen Ackles,59.87720799593485,0.744306609887058,wrong,20,71,"[881, 608, 941, 681]","[880, 604, 951, 675]",True,,60.68882189704011
+composite_017_near_29p_template_08.png,seat_14,Anne Hathaway,Halle Berry,53.56573649394773,0.6601178781925344,wrong,13,103,"[1109, 596, 1165, 675]","[1096, 597, 1177, 678]",True,,56.06475277311231
+composite_017_near_29p_template_08.png,seat_15,Saif Ali Khan,Julia Roberts,54.85546713657931,0.7680774340482065,wrong,19,86,"[1613, 590, 1670, 665]","[1604, 590, 1675, 661]",True,,56.820144202511216
+composite_017_near_29p_template_08.png,seat_16,Kirsten Dunst,Anne Hathaway,54.34983606044968,0.72643156424581,wrong,16,101,"[2099, 586, 2156, 666]","[2086, 586, 2159, 659]",True,,56.06134549748733
+composite_017_near_29p_template_08.png,seat_17,Kerry Washington,Angela Bassett,48.17178467653194,0.6679021497405485,wrong,17,96,"[427, 509, 480, 581]","[417, 505, 489, 577]",True,,50.216076014774636
+composite_017_near_29p_template_08.png,seat_18,Katrina Kaif,Vidya Balan,56.79678055214805,0.6193777777777778,wrong,15,77,"[768, 509, 820, 576]","[755, 501, 830, 576]",True,,62.490735423642285
+composite_017_near_29p_template_08.png,seat_19,Chris Pine,Jensen Ackles,60.37969824488808,0.6410054988216811,wrong,21,62,"[987, 512, 1038, 577]","[978, 505, 1049, 576]",True,,61.9431495350174
+composite_017_near_29p_template_08.png,seat_20,Harrison Ford,Harrison Ford,54.60414165156946,0.6266277939747328,correct,22,45,"[1212, 519, 1264, 583]","[1209, 510, 1280, 581]",True,,59.92401893671765
+composite_017_near_29p_template_08.png,seat_21,Song Ok-sook,Scarlett Johansson,56.71400966240011,0.6653932584269663,wrong,24,69,"[1405, 507, 1452, 572]","[1397, 504, 1463, 570]",True,,57.13257623027872
+composite_017_near_29p_template_08.png,seat_22,Chun Ho Jin,Song Joong Ki,59.462806595109306,0.6918238993710691,wrong,18,48,"[1863, 490, 1923, 565]","[1858, 484, 1930, 556]",True,,61.81847500297251
+composite_017_near_29p_template_08.png,seat_23,Viola Davis,Angela Bassett,51.79644316843397,0.7447447447447447,wrong,25,117,"[2295, 521, 2347, 585]","[2289, 518, 2354, 583]",True,,53.160148064363
+composite_017_near_29p_template_08.png,seat_24,Andrew Garfield,Ian Somerhalder,57.076124765763936,0.6571138211382114,wrong,23,69,"[213, 440, 266, 504]","[210, 432, 279, 501]",True,,57.43660377900545
+composite_017_near_29p_template_08.png,seat_25,Queen Latifah,Taapsee Pannu,56.87120655228001,0.6917552427463373,wrong,26,75,"[607, 446, 650, 502]","[599, 444, 658, 503]",True,,57.66813770312992
+composite_017_near_29p_template_08.png,seat_26,Park Hyung Sik,Logan Lerman,59.092448080663985,0.6417910447761194,wrong,30,41,"[1079, 453, 1122, 508]","[1072, 447, 1127, 502]",True,,60.90309501690643
+composite_017_near_29p_template_08.png,seat_27,Taraji Henson,Deepika Padukone,56.80818233932595,0.6109414051652319,wrong,27,53,"[1534, 453, 1574, 511]","[1527, 449, 1586, 508]",True,,59.13811161686425
+composite_017_near_29p_template_08.png,seat_28,Han Hyo-joo,Liu Wen,54.82835434774884,0.6345305608065532,wrong,29,63,"[1724, 459, 1762, 513]","[1716, 456, 1772, 512]",True,,56.122197560524796
+composite_017_near_29p_template_08.png,seat_29,Han Ji-min,Kim Go-eun,53.42024127095719,0.7104347826086956,wrong,28,68,"[2039, 448, 2082, 507]","[2029, 447, 2087, 505]",True,,56.52332640434281
+composite_017_near_29p_template_08.png,,,Ian McKellen,71.88304294190328,,false_detection,4,16,,"[683, 1226, 806, 1349]",,,72.41651283918758
+composite_017_near_29p_template_08.png,,,Michael Douglas,70.57054546601894,,false_detection,31,10,,"[984, 616, 1037, 669]",,,71.78022395125498
+composite_018_far_48p_template_12.png,seat_01,Hugh Jackman,Hugh Jackman,54.366891034612706,0.6673603884842179,correct,2,25,"[282, 933, 360, 1007]","[270, 920, 363, 1013]",True,,58.120341951867125
+composite_018_far_48p_template_12.png,seat_02,Jennifer Lawrence,Taapsee Pannu,55.686640045625744,0.6817996465950795,wrong,6,69,"[577, 960, 643, 1038]","[567, 951, 652, 1036]",True,,58.42064145623052
+composite_018_far_48p_template_12.png,seat_03,Angelina Jolie,Anne Hathaway,52.736695321744314,0.6646888019189496,wrong,3,95,"[889, 941, 954, 1022]","[876, 935, 965, 1024]",True,,54.00140962391287
+composite_018_far_48p_template_12.png,seat_04,Joseph Morgan,Shahid Kapoor,60.017010986094846,0.6248,wrong,1,48,"[1166, 916, 1237, 1004]","[1158, 904, 1258, 1004]",True,,62.18136660665302
+composite_018_far_48p_template_12.png,seat_05,Christopher Plummer,Akshay Kumar,66.19870077982574,0.7135590526148466,wrong,13,25,"[1462, 952, 1530, 1030]","[1455, 945, 1529, 1019]",True,,67.67833722192573
+composite_018_far_48p_template_12.png,seat_06,Scarlett Johansson,Scarlett Johansson,51.817756315830664,0.6941431670281996,correct,7,96,"[1756, 946, 1820, 1031]","[1745, 942, 1829, 1026]",True,,52.382123502819844
+composite_018_far_48p_template_12.png,seat_07,Amy Adams,Ian Somerhalder,62.67283018041449,0.6249210958212347,wrong,4,29,"[2056, 978, 2131, 1044]","[2048, 959, 2137, 1048]",True,,62.9932464762858
+composite_018_far_48p_template_12.png,seat_08,Han Ji-min,Lee Byung-hun,59.29965990954087,0.6777691711851278,wrong,5,37,"[2347, 972, 2427, 1042]","[2336, 959, 2422, 1045]",True,,59.5616249805963
+composite_018_far_48p_template_12.png,seat_09,Jackie Chan,Jackie Chan,61.01114900845627,0.690625,correct,10,53,"[174, 792, 239, 860]","[170, 780, 250, 860]",True,,62.17587985423061
+composite_018_far_48p_template_12.png,seat_10,Katrina Kaif,Priyanka Chopra Jonas,58.209881448639855,0.6072888888888889,wrong,11,46,"[439, 820, 500, 876]","[435, 807, 510, 882]",True,,60.42036160651847
+composite_018_far_48p_template_12.png,seat_11,Vishal Veeru Devgan,Jackie Chan,64.44392952948253,0.6139455782312925,wrong,8,13,"[697, 784, 754, 860]","[686, 779, 770, 863]",True,,64.59017654441595
+composite_018_far_48p_template_12.png,seat_12,Tamannaah Bhatia,Vidya Balan,55.50221174677425,0.6633663366336634,wrong,15,103,"[959, 789, 1009, 859]","[946, 786, 1016, 856]",True,,56.4236399027103
+composite_018_far_48p_template_12.png,seat_13,Stephen Amell,Stephen Amell,56.57024765816346,0.6861327065630085,correct,12,59,"[1195, 777, 1250, 847]","[1185, 772, 1259, 846]",True,,57.07687652066707
+composite_018_far_48p_template_12.png,seat_14,Emma Watson,Scarlett Johansson,52.41346011307493,0.7083983069725996,wrong,17,109,"[1436, 809, 1489, 869]","[1428, 804, 1495, 871]",True,,54.619457585844124
+composite_018_far_48p_template_12.png,seat_15,Chris Hemsworth,Chris Hemsworth,54.67764544568156,0.627007733491969,correct,9,53,"[1690, 791, 1752, 859]","[1674, 778, 1756, 860]",True,,57.71400213988242
+composite_018_far_48p_template_12.png,seat_16,Charlize Theron,Emma Watson,53.981189994399685,0.7245629762438368,wrong,22,91,"[1941, 805, 1994, 868]","[1936, 800, 2002, 866]",True,,54.34251662563556
+composite_018_far_48p_template_12.png,seat_17,Gwyneth Paltrow,Gwyneth Paltrow,57.721166530491686,0.8304498269896193,correct,16,60,"[2193, 800, 2253, 864]","[2185, 796, 2253, 864]",True,,58.81381264084211
+composite_018_far_48p_template_12.png,seat_18,Shah Rukh Khan,,,,missed,,,"[2465, 820, 2518, 881]",,True,,
+composite_018_far_48p_template_12.png,seat_19,Park Shin Yang,Park Shin Yang,61.712099887610485,0.7580993520518359,correct,26,22,"[359, 691, 411, 747]","[357, 685, 417, 745]",True,,62.27295214420264
+composite_018_far_48p_template_12.png,seat_20,Bae Suzy,Cameron Diaz,60.21666384407277,0.5713152152350724,wrong,14,87,"[577, 681, 625, 741]","[565, 674, 636, 745]",True,,62.631821744425345
+composite_018_far_48p_template_12.png,seat_21,Ian Somerhalder,Ian Somerhalder,58.3909575555092,0.6365932047750229,correct,21,107,"[786, 676, 833, 735]","[775, 669, 841, 735]",True,,60.42332150069709
+composite_018_far_48p_template_12.png,seat_22,Kim Soo Hyun,Kim Soo Hyun,53.10500866138576,0.604588995321898,correct,18,62,"[1008, 687, 1054, 746]","[999, 681, 1066, 748]",True,,53.414483709064086
+composite_018_far_48p_template_12.png,seat_23,Jessica Chastain,Anne Hathaway,55.41459307482768,0.7230046948356808,wrong,27,77,"[1217, 686, 1261, 743]","[1208, 684, 1266, 742]",True,,57.33798163753793
+composite_018_far_48p_template_12.png,seat_24,Salman Khan,Taapsee Pannu,59.873678758988106,0.6308754733793718,wrong,19,18,"[1426, 679, 1474, 738]","[1412, 672, 1479, 739]",True,,60.506792386321145
+composite_018_far_48p_template_12.png,seat_25,Chris Pratt,Chris Pratt,57.217725750891375,0.6657483930211203,correct,23,59,"[1640, 684, 1690, 742]","[1637, 676, 1703, 742]",True,,58.959856886094684
+composite_018_far_48p_template_12.png,seat_26,Jennifer Hudson,Anne Hathaway,54.205251885855404,0.6689342403628118,wrong,24,64,"[1851, 678, 1896, 737]","[1840, 674, 1903, 737]",True,,55.89129042298894
+composite_018_far_48p_template_12.png,seat_27,Lee Byung-hun,Lee Byung-hun,54.4436075382092,0.7192008879023307,correct,30,44,"[2073, 685, 2121, 744]","[2066, 681, 2124, 739]",True,,57.88299232002311
+composite_018_far_48p_template_12.png,seat_28,Peter Dinklage,,,,missed,,,"[2296, 686, 2350, 746]",,True,,
+composite_018_far_48p_template_12.png,seat_29,Harrison Ford,,,,missed,,,"[490, 629, 533, 660]",,True,,
+composite_018_far_48p_template_12.png,seat_30,Halle Berry,Halle Berry,47.9518255149321,0.6278855032317636,correct,32,74,"[673, 610, 713, 661]","[662, 606, 719, 663]",True,,50.9420325459281
+composite_018_far_48p_template_12.png,seat_31,James McAvoy,Emma Watson,60.4499217228707,0.6367419738406659,wrong,28,74,"[863, 607, 905, 658]","[852, 601, 910, 659]",True,,61.83466260915997
+composite_018_far_48p_template_12.png,seat_32,Sushant Singh Rajput,,,,missed,,,"[1051, 609, 1091, 659]",,True,,
+composite_018_far_48p_template_12.png,seat_33,Paul Wesley,Paul Wesley,57.94949959463023,0.5448870392390012,correct,31,41,"[1233, 612, 1272, 659]","[1225, 603, 1283, 661]",True,,61.66735297043095
+composite_018_far_48p_template_12.png,seat_34,Natalie Portman,Natalie Portman,52.24539243273832,0.656934306569343,correct,39,72,"[1415, 607, 1451, 658]","[1407, 605, 1459, 657]",True,,53.38024623783176
+composite_018_far_48p_template_12.png,seat_35,Chris Evans,Ian McKellen,63.736553757319115,0.5165028974552784,wrong,25,33,"[1605, 611, 1646, 661]","[1598, 600, 1661, 663]",True,,64.88633596694844
+composite_018_far_48p_template_12.png,seat_36,Lee Mi Sook,Anne Hathaway,60.82543322153006,0.5564803804994055,wrong,29,67,"[1784, 604, 1820, 656]","[1771, 599, 1829, 657]",True,,61.71154767708637
+composite_018_far_48p_template_12.png,seat_37,Emily Blunt,Scarlett Johansson,57.70549376014165,0.6310013717421125,wrong,36,36,"[1983, 622, 2023, 668]","[1975, 618, 2029, 672]",True,,59.63064084995356
+composite_018_far_48p_template_12.png,seat_38,Octavia Spencer,Taapsee Pannu,59.211403842008124,0.6625514403292181,wrong,37,12,"[2172, 614, 2214, 660]","[2169, 609, 2223, 663]",True,,60.339465536295336
+composite_018_far_48p_template_12.png,seat_39,Kim Hyun-Joong,Daniel Radcliffe,63.135490980908315,0.6020710059171598,wrong,40,35,"[587, 546, 624, 590]","[576, 541, 628, 593]",True,,64.19245726059587
+composite_018_far_48p_template_12.png,seat_40,Julia Roberts,Shahid Kapoor,56.32992799639023,0.6048,wrong,43,49,"[758, 553, 794, 595]","[750, 548, 800, 598]",True,,59.30898240109408
+composite_018_far_48p_template_12.png,seat_41,Chris Pine,Chris Pine,64.08919686080074,0.5446778212887149,correct,38,25,"[928, 545, 962, 590]","[914, 537, 967, 590]",True,,64.39015689584598
+composite_018_far_48p_template_12.png,seat_42,Kim Ji-won,Kim Go-eun,52.96989553774493,0.6637037037037037,wrong,46,21,"[1092, 553, 1124, 595]","[1086, 550, 1131, 595]",True,,56.90644827192252
+composite_018_far_48p_template_12.png,seat_43,Patrick Stewart,Patrick Stewart,61.699661593557195,0.5501183898973955,correct,44,36,"[1255, 548, 1289, 590]","[1249, 539, 1299, 589]",True,,62.613724570745354
+composite_018_far_48p_template_12.png,seat_44,Andrew Garfield,Shahid Kapoor,59.33154237215406,0.6107738998482549,wrong,42,17,"[1403, 540, 1438, 587]","[1392, 535, 1443, 586]",True,,62.89043725371106
+composite_018_far_48p_template_12.png,seat_45,Donnie Yen,Deepika Padukone,61.41280056885762,0.6597251145356101,wrong,45,12,"[1564, 546, 1600, 590]","[1554, 541, 1603, 590]",True,,62.54285232797472
+composite_018_far_48p_template_12.png,seat_46,Yoo Joon Sang,Yoo Joon Sang,61.632249368446466,0.6055363321799307,correct,41,40,"[1730, 542, 1765, 587]","[1720, 538, 1771, 589]",True,,62.20006323462891
+composite_018_far_48p_template_12.png,seat_47,Michael Fassbender,Chris Hemsworth,64.30619824110515,0.5276033057851239,wrong,35,32,"[1902, 559, 1940, 601]","[1895, 554, 1950, 609]",True,,65.37131257246764
+composite_018_far_48p_template_12.png,seat_48,Song Seung Heon,Shahid Kapoor,57.74018304279224,0.5259504132231405,wrong,34,41,"[2069, 549, 2106, 592]","[2057, 541, 2112, 596]",True,,61.90396139920344
+composite_018_far_48p_template_12.png,,,Robert Redford,69.89162987097313,,false_detection,20,13,,"[503, 1278, 570, 1345]",,,72.08400564679752
+composite_018_far_48p_template_12.png,,,Harrison Ford,73.08335536452742,,false_detection,33,6,,"[1147, 787, 1203, 843]",,,74.12870742284737
+composite_019_far_48p_template_12.png,seat_01,Hugh Dancy,Hugh Jackman,64.69154365702272,0.5889194980104071,wrong,2,25,"[282, 933, 360, 1007]","[269, 918, 368, 1017]",True,,67.36317435394332
+composite_019_far_48p_template_12.png,seat_02,Oprah Winfrey,Oprah Winfrey,59.88204832246306,0.7135636057287279,correct,9,73,"[577, 960, 643, 1038]","[564, 953, 648, 1037]",True,,60.47199629642682
+composite_019_far_48p_template_12.png,seat_03,Kangana Ranaut,Anne Hathaway,52.55286825503628,0.6956004756242569,wrong,5,129,"[889, 941, 954, 1022]","[879, 936, 966, 1023]",True,,52.88012464984292
+composite_019_far_48p_template_12.png,seat_04,Jensen Ackles,Jensen Ackles,52.83638578821008,0.6393047848392839,correct,4,34,"[1166, 916, 1237, 1004]","[1145, 905, 1242, 1002]",True,,57.42114398944963
+composite_019_far_48p_template_12.png,seat_05,Jung Hae-in,Park Bo-gum,60.52427965566258,0.7007530717399921,wrong,8,20,"[1462, 952, 1530, 1030]","[1449, 944, 1536, 1031]",True,,66.17021066693177
+composite_019_far_48p_template_12.png,seat_06,Nicole Kidman,Charlize Theron,57.47284548825884,0.6624920127795527,wrong,6,113,"[1756, 946, 1820, 1031]","[1749, 940, 1836, 1027]",True,,58.39376548544019
+composite_019_far_48p_template_12.png,seat_07,Kirsten Dunst,Gwyneth Paltrow,64.98159414344273,0.5154102457309454,wrong,3,15,"[2056, 978, 2131, 1044]","[2043, 956, 2141, 1054]",True,,67.10703116086104
+composite_019_far_48p_template_12.png,seat_08,Sandra Bullock,Angelina Jolie,62.994426775550835,0.56,wrong,1,39,"[2347, 972, 2427, 1042]","[2335, 949, 2435, 1049]",True,,64.97425753613383
+composite_019_far_48p_template_12.png,seat_09,Song Joong Ki,Song Joong Ki,59.64375203604263,0.5839608931166601,correct,7,50,"[174, 792, 239, 860]","[168, 778, 255, 865]",True,,60.900113985898905
+composite_019_far_48p_template_12.png,seat_10,Choi Ji-woo,Song Joong Ki,55.59556279526623,0.6971428571428572,wrong,14,50,"[439, 820, 500, 876]","[437, 811, 507, 881]",True,,58.188635609662676
+composite_019_far_48p_template_12.png,seat_11,Kim Woo Bin,Taapsee Pannu,57.21977713982958,0.7629921259842519,wrong,16,29,"[697, 784, 754, 860]","[689, 786, 757, 854]",True,,59.79756169840993
+composite_019_far_48p_template_12.png,seat_12,Bhanurekha Ganesan,Katrina Kaif,51.2223940887109,0.696969696969697,wrong,13,112,"[959, 789, 1009, 859]","[944, 788, 1014, 858]",True,,53.07407089333018
+composite_019_far_48p_template_12.png,seat_13,Anthony Hopkins,Daniel Radcliffe,58.772489261559045,0.7243748807024242,wrong,12,40,"[1195, 777, 1250, 847]","[1185, 774, 1257, 846]",True,,59.39739026577413
+composite_019_far_48p_template_12.png,seat_14,Jennifer Connelly,Julia Roberts,56.916368262033274,0.7300275482093664,wrong,20,85,"[1436, 809, 1489, 869]","[1430, 804, 1496, 870]",True,,57.396869380569456
+composite_019_far_48p_template_12.png,seat_15,Amitabh Bachchan,,,,missed,,,"[1690, 791, 1752, 859]",,True,,
+composite_019_far_48p_template_12.png,seat_16,Rachel McAdams,Jessica Chastain,54.69835273456283,0.6440972222222222,wrong,10,92,"[1941, 805, 1994, 868]","[1928, 797, 2000, 869]",True,,56.20468212499531
+composite_019_far_48p_template_12.png,seat_17,Han Hyo-joo,Lee Byung-hun,61.30807784423119,0.7553213909378292,wrong,18,30,"[2193, 800, 2253, 864]","[2182, 797, 2249, 864]",True,,62.25776219774716
+composite_019_far_48p_template_12.png,seat_18,Lee Sung Min,,,,missed,,,"[2465, 820, 2518, 881]",,True,,
+composite_019_far_48p_template_12.png,seat_19,Tyler Hoechlin,Stephen Amell,59.23931473210269,0.5942857142857143,wrong,15,30,"[359, 691, 411, 747]","[354, 682, 424, 752]",True,,62.428992672603215
+composite_019_far_48p_template_12.png,seat_20,Kareena Kapoor,Julia Roberts,56.65212786651462,0.6415682780129205,wrong,17,100,"[577, 681, 625, 741]","[567, 677, 634, 744]",True,,59.28911320429558
+composite_019_far_48p_template_12.png,seat_21,Ayushmann Khurrana,Shahid Kapoor,55.24392851185789,0.6381086142322098,wrong,23,77,"[786, 676, 833, 735]","[777, 669, 842, 734]",True,,61.07552385116782
+composite_019_far_48p_template_12.png,seat_22,Michael B. Jordan,Kim Soo Hyun,61.83629027216847,0.5235339506172839,wrong,11,62,"[1008, 687, 1054, 746]","[998, 677, 1070, 749]",True,,64.37334754517546
+composite_019_far_48p_template_12.png,seat_23,Shraddha Kapoor,Anne Hathaway,57.47339374216661,0.6524453694068678,wrong,27,85,"[1217, 686, 1261, 743]","[1205, 681, 1267, 743]",True,,58.27645783441545
+composite_019_far_48p_template_12.png,seat_24,Park Bo-gum,Taapsee Pannu,63.41904657398432,0.650137741046832,wrong,21,42,"[1426, 679, 1474, 738]","[1415, 672, 1481, 738]",True,,63.57960538163892
+composite_019_far_48p_template_12.png,seat_25,Mark Sheppard,Taapsee Pannu,62.46729303009591,0.6883116883116883,wrong,29,8,"[1640, 684, 1690, 742]","[1636, 677, 1696, 737]",True,,64.28291864728072
+composite_019_far_48p_template_12.png,seat_26,Anne Hathaway,Angelina Jolie,57.66128784363898,0.6127568084089823,wrong,25,57,"[1851, 678, 1896, 737]","[1844, 671, 1908, 735]",True,,59.54609355757825
+composite_019_far_48p_template_12.png,seat_27,Lee Min Ho,Kareena Kapoor,60.7746952340829,0.6702958579881657,wrong,24,40,"[2073, 685, 2121, 744]","[2061, 682, 2126, 747]",True,,62.72134040862348
+composite_019_far_48p_template_12.png,seat_28,Robert De Niro,Robert De Niro,53.620275894555064,0.791015625,correct,26,11,"[2296, 686, 2350, 746]","[2294, 682, 2358, 746]",True,,56.819437957176326
+composite_019_far_48p_template_12.png,seat_29,Shaquille O_Neal,,,,missed,,,"[490, 629, 533, 660]",,True,,
+composite_019_far_48p_template_12.png,seat_30,Park Shin-hye,Park Shin-hye,50.78077646935448,0.6743801652892562,correct,35,60,"[673, 610, 713, 661]","[661, 607, 716, 662]",True,,55.34787763728533
+composite_019_far_48p_template_12.png,seat_31,Lee Jong Suk,Gong Yoo,58.904962006511525,0.6592797783933518,wrong,32,54,"[863, 607, 905, 658]","[852, 602, 909, 659]",True,,59.69103426948021
+composite_019_far_48p_template_12.png,seat_32,Ian McKellen,Ian McKellen,58.16899431169348,0.5374899220639613,correct,28,36,"[1051, 609, 1091, 659]","[1035, 600, 1096, 661]",True,,60.51191498760925
+composite_019_far_48p_template_12.png,seat_33,Ranveer Singh Bhavnani,Gong Yoo,57.83704506806943,0.6525453898184407,wrong,43,31,"[1233, 612, 1272, 659]","[1222, 607, 1275, 660]",True,,60.460604570194256
+composite_019_far_48p_template_12.png,seat_34,Angela Bassett,Katrina Kaif,57.63907085646777,0.656934306569343,wrong,44,52,"[1415, 607, 1451, 658]","[1404, 605, 1456, 657]",True,,57.94282101271299
+composite_019_far_48p_template_12.png,seat_35,Jamie Foxx,Chris Hemsworth,62.63541658684096,0.5889112324044815,wrong,31,12,"[1605, 611, 1646, 661]","[1592, 605, 1651, 664]",True,,62.89094316933633
+composite_019_far_48p_template_12.png,seat_36,Angela Lansbury,Natalie Portman,59.69524286076006,0.5377765010054582,wrong,30,55,"[1784, 604, 1820, 656]","[1776, 599, 1835, 658]",True,,62.98567637639943
+composite_019_far_48p_template_12.png,seat_37,Ko So-young,Lee Byung-hun,58.83214749466464,0.5663281009541398,wrong,33,30,"[1983, 622, 2023, 668]","[1970, 613, 2027, 670]",True,,62.14338998390278
+composite_019_far_48p_template_12.png,seat_38,Viola Davis,Taapsee Pannu,52.953011546943564,0.7144970414201184,wrong,45,38,"[2172, 614, 2214, 660]","[2169, 612, 2221, 664]",True,,53.64676726951546
+composite_019_far_48p_template_12.png,seat_39,Sean Connery,Shah Rukh Khan,61.945578720038775,0.6020710059171598,wrong,46,26,"[587, 546, 624, 590]","[578, 540, 630, 592]",True,,64.06933202105357
+composite_019_far_48p_template_12.png,seat_40,Liu Wen,Amy Adams,67.05456738894924,0.49983471074380165,wrong,38,8,"[758, 553, 794, 595]","[750, 545, 805, 600]",True,,67.16228199887364
+composite_019_far_48p_template_12.png,seat_41,Logan Lerman,Emma Watson,67.11220085986734,0.5246913580246914,wrong,40,54,"[928, 545, 962, 590]","[919, 539, 973, 593]",True,,67.94993546821506
+composite_019_far_48p_template_12.png,seat_42,Sunny Leone,Charlize Theron,58.24979507979852,0.6351606805293005,wrong,47,21,"[1092, 553, 1124, 595]","[1087, 550, 1133, 596]",True,,59.276867171630194
+composite_019_far_48p_template_12.png,seat_43,Anupam Kher,Paul Wesley,64.80962615715566,0.4897119341563786,wrong,41,35,"[1255, 548, 1289, 590]","[1242, 542, 1296, 596]",True,,66.82891086407993
+composite_019_far_48p_template_12.png,seat_44,Dustin Hoffman,Jackie Chan,61.2054703226808,0.543801652892562,wrong,36,30,"[1403, 540, 1438, 587]","[1395, 534, 1450, 589]",True,,65.16263727134498
+composite_019_far_48p_template_12.png,seat_45,Park Hyung Sik,Kim Soo Hyun,65.04799732855511,0.5236363636363637,wrong,37,11,"[1564, 546, 1600, 590]","[1557, 539, 1612, 594]",True,,65.90699665222496
+composite_019_far_48p_template_12.png,seat_46,Will Smith,Akshay Kumar,66.44901139557624,0.5022321428571429,wrong,34,16,"[1730, 542, 1765, 587]","[1716, 535, 1772, 591]",True,,66.79923106404304
+composite_019_far_48p_template_12.png,seat_47,Choi Soo Jong,Jackie Chan,58.400157462882106,0.5473251028806584,wrong,42,19,"[1902, 559, 1940, 601]","[1897, 550, 1951, 604]",True,,61.547314418955644
+composite_019_far_48p_template_12.png,seat_48,Robert Downey Jr,Daniel Radcliffe,64.93172370841451,0.5259504132231405,wrong,39,8,"[2069, 549, 2106, 592]","[2060, 545, 2115, 600]",True,,65.57127749578609
+composite_019_far_48p_template_12.png,,,Morgan Freeman,68.75834608051804,,false_detection,19,6,,"[896, 1443, 963, 1510]",,,71.31610936763056
+composite_019_far_48p_template_12.png,,,Robert Redford,68.46103670950684,,false_detection,22,11,,"[504, 1278, 570, 1344]",,,71.4924738398836

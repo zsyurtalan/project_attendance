@@ -1,0 +1,49 @@
+{
+  "models": {
+    "base": {
+      "file": "results/lbph.yml.gz",
+      "sha256": "eb86b3d2824c5f8c424216938a785224088ac6e36d749af233d99ba7f57c9a20",
+      "config": [
+        112,
+        112,
+        1,
+        8
+      ]
+    },
+    "low80": {
+      "file": "optimization/results/models/low80.yml.gz",
+      "sha256": "5a1607073793d1bfba05a638ce44ca26872130443a8848178dd55b239a93039a",
+      "config": [
+        80,
+        112,
+        1,
+        8
+      ]
+    },
+    "C": {
+      "file": "optimization/results/models/C.yml.gz",
+      "sha256": "627d7ca2ca6b22f44caf6e529a5a6429a01f0f56eaf316c0bc1587c5642b7b7d",
+      "config": [
+        112,
+        112,
+        3,
+        6
+      ]
+    }
+  },
+  "selected": {
+    "0": [
+      "base"
+    ],
+    "1": [
+      "low80"
+    ],
+    "3": [
+      "C"
+    ],
+    "4": [
+      "mean3"
+    ]
+  },
+  "labels_sha256": "895330287774a10f137e599857809e50c44b1323279fc9a0d19dcf769aa993c9"
+}
